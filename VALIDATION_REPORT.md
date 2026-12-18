@@ -2,6 +2,23 @@
 
 Built and checked on 18 December 2026. This report says what was tested, what could not be tested, and why. Nothing here is estimated unless it says so.
 
+## First live run (GitHub Actions, 18 December 2026, 13:03 to 13:23 UTC)
+
+The pipeline now runs in the private repository wannabecoder45/phd-radar. The first full run tried 415 sources in 20 minutes with 1,942 requests:
+
+| Result | Sources |
+|---|---|
+| Working | 321 |
+| Failed (mostly university sites whose vacancy page could not be found automatically, plus a few broken links and timeouts) | 58 |
+| Refused automated access (bot checks or HTTP 403), not bypassed | 31 |
+| Disallowed by robots.txt, respected | 6 |
+| Known to block, switched off before the run | 14 |
+| Covered by another feed | 4 |
+
+It found 68 opportunities (12 checked by hand, 56 automated) and 424 researchers through recent publications. Review of those results led to stricter filters (menus and footers ignored, job titles and past rounds rejected, duplicates across portals merged), and a second full run applies them. The UKRI grants API timed out and the ECREA feed was too large for the default limit; both limits were raised.
+
+The rest of this report describes the build before the live run.
+
 ## The most important limitation
 
 The build environment could reach only package registries and GitHub. Every university site, job portal, funder page and research API was blocked by the environment's network proxy. So **no live source was run during the build**. The scrapers, the APIs and the scheduled workflows will run for the first time in your GitHub Actions. The first run's Source health page is the real test of which sources work.
