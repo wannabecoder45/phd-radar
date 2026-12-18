@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:03:31Z",
+ "generated_at": "2026-12-18T22:04:27Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -464,6 +464,76 @@
    "id": "disc-university-of-castilla-la-mancha",
    "title": "University of Castilla-La Mancha",
    "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-18T22:04:27Z",
+   "type": "changed",
+   "id": "opp-383c5addbc68",
+   "title": "PhD position in Responsible AI",
+   "fields": [
+    "funding/class",
+    "funding/annual_amount",
+    "funding/monthly_amount",
+    "funding/international_eligible",
+    "funding/international_fees_covered"
+   ],
+   "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
+  },
+  {
+   "at": "2026-12-18T22:04:27Z",
+   "type": "source_added",
+   "id": "disc-ecole-polytechnique-federale-de-lausanne",
+   "title": "École Polytechnique Fédérale de Lausanne",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-18T22:04:27Z",
+   "type": "source_added",
+   "id": "disc-observatorio-da-comunicacao",
+   "title": "Observatório da Comunicação",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-18T22:04:27Z",
+   "type": "source_added",
+   "id": "disc-universidad-carlos-iii-de-madrid",
+   "title": "Universidad Carlos III de Madrid",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-18T22:04:27Z",
+   "type": "source_added",
+   "id": "disc-universitat-pompeu-fabra",
+   "title": "Universitat Pompeu Fabra",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-18T22:04:27Z",
+   "type": "source_added",
+   "id": "disc-university-of-applied-sciences-utrecht",
+   "title": "University of Applied Sciences Utrecht",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-18T22:04:27Z",
+   "type": "source_added",
+   "id": "disc-university-of-the-basque-country",
+   "title": "University of the Basque Country",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-18T22:04:27Z",
+   "type": "source_added",
+   "id": "disc-nord-universitet",
+   "title": "Nord universitet",
+   "summary": "Added automatically because a relevant PhD advert found through a portal."
+  },
+  {
+   "at": "2026-12-18T22:04:27Z",
+   "type": "source_added",
+   "id": "disc-oxford-brookes-university",
+   "title": "Oxford Brookes University",
+   "summary": "Added automatically because a relevant PhD advert found through a portal."
   }
  ]
 }

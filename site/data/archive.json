@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:03:31Z",
+ "generated_at": "2026-12-18T22:04:27Z",
  "count": 6,
  "items": [
   {
@@ -80,11 +80,11 @@
    "status": "closed",
    "content_hash": "b11b06840503b89c",
    "competition_id": "comp-wgsss-2028",
-   "first_seen": "2026-12-18T13:03:31Z",
-   "last_seen": "2026-12-18T13:03:31Z",
+   "first_seen": "2026-12-18T22:04:27Z",
+   "last_seen": "2026-12-18T22:04:27Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-18T13:03:31Z"
+   "archived_at": "2026-12-18T22:04:27Z"
   },
   {
    "id": "opp-2acb8a23b161",
@@ -164,11 +164,11 @@
    "status": "closed",
    "content_hash": "b11b06840503b89c",
    "competition_id": "comp-senss-2028",
-   "first_seen": "2026-12-18T13:03:31Z",
-   "last_seen": "2026-12-18T13:03:31Z",
+   "first_seen": "2026-12-18T22:04:27Z",
+   "last_seen": "2026-12-18T22:04:27Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-18T13:03:31Z"
+   "archived_at": "2026-12-18T22:04:27Z"
   },
   {
    "id": "opp-8e752040e800",
@@ -207,7 +207,7 @@
     "evidence": [
      {
       "field": "money",
-      "note": "l Sciences (SENSS) Location: Cranfield, Essex, Lincoln, London, Norwich Salary: £21,805 to £23,805 per annum Date Placed: 01 Oct"
+      "note": "or Social Sciences (SENSS) Location: Cranfield, Essex, Lincoln, London, Norwich £21,805 to £23,805 per annum Date Placed: 01 Oct SENSS ESRC Studentships 2027/28 (for a"
      }
     ],
     "monthly_amount": 1817
@@ -237,7 +237,7 @@
     "notes": "The SENSS 2027 round closed on 11 December 2026. The next round is expected in late 2027.",
     "override": true
    },
-   "discovered_via": "jobs.ac.uk Politics & Government PhDs",
+   "discovered_via": "GlobalOpp Radar: jobs.ac.uk Politics & Government PhDs",
    "source_ids": [
     "globalopp-feed",
     "gor-jobs-ac-uk-politics-government-phds",
@@ -254,11 +254,11 @@
    "status": "closed",
    "content_hash": "b11b06840503b89c",
    "competition_id": "comp-senss-2028",
-   "first_seen": "2026-12-18T13:03:31Z",
-   "last_seen": "2026-12-18T13:03:31Z",
+   "first_seen": "2026-12-18T22:04:27Z",
+   "last_seen": "2026-12-18T22:04:27Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-18T13:03:31Z"
+   "archived_at": "2026-12-18T22:04:27Z"
   },
   {
    "id": "opp-067723f19a15",
@@ -345,11 +345,11 @@
    "status": "closed",
    "content_hash": "b11b06840503b89c",
    "competition_id": "comp-wgsss-2028",
-   "first_seen": "2026-12-18T13:03:31Z",
-   "last_seen": "2026-12-18T13:03:31Z",
+   "first_seen": "2026-12-18T22:04:27Z",
+   "last_seen": "2026-12-18T22:04:27Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-18T13:03:31Z"
+   "archived_at": "2026-12-18T22:04:27Z"
   },
   {
    "id": "opp-057fb70830f3",
@@ -443,11 +443,11 @@
    "status": "closed",
    "content_hash": "b11b06840503b89c",
    "competition_id": "comp-wgsss-2028",
-   "first_seen": "2026-12-18T13:03:31Z",
-   "last_seen": "2026-12-18T13:03:31Z",
+   "first_seen": "2026-12-18T22:04:27Z",
+   "last_seen": "2026-12-18T22:04:27Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-18T13:03:31Z"
+   "archived_at": "2026-12-18T22:04:27Z"
   },
   {
    "id": "opp-836dc5d36f35",

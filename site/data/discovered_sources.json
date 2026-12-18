@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T13:03:31Z",
- "candidates_waiting": 42,
+ "generated_at": "2026-12-18T22:04:27Z",
+ "candidates_waiting": 33,
  "sources": [
   {
    "id": "disc-universidade-de-santiago-de-compostela",
@@ -151,6 +151,141 @@
     "sup-oa-a5037222695"
    ],
    "added_at": "2026-12-18T13:03:31Z"
+  },
+  {
+   "id": "disc-ecole-polytechnique-federale-de-lausanne",
+   "name": "École Polytechnique Fédérale de Lausanne",
+   "institution": "École Polytechnique Fédérale de Lausanne",
+   "country": "CH",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5012965551",
+    "sup-oa-a5012612308",
+    "sup-oa-a5137236840"
+   ],
+   "added_at": "2026-12-18T22:04:27Z"
+  },
+  {
+   "id": "disc-observatorio-da-comunicacao",
+   "name": "Observatório da Comunicação",
+   "institution": "Observatório da Comunicação",
+   "country": "PT",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5019950772",
+    "sup-oa-a5046588917"
+   ],
+   "added_at": "2026-12-18T22:04:27Z"
+  },
+  {
+   "id": "disc-universidad-carlos-iii-de-madrid",
+   "name": "Universidad Carlos III de Madrid",
+   "institution": "Universidad Carlos III de Madrid",
+   "country": "ES",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5083541431",
+    "sup-oa-a5053576265"
+   ],
+   "added_at": "2026-12-18T22:04:27Z"
+  },
+  {
+   "id": "disc-universitat-pompeu-fabra",
+   "name": "Universitat Pompeu Fabra",
+   "institution": "Universitat Pompeu Fabra",
+   "country": "ES",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5051666532",
+    "sup-oa-a5075589422"
+   ],
+   "added_at": "2026-12-18T22:04:27Z"
+  },
+  {
+   "id": "disc-university-of-applied-sciences-utrecht",
+   "name": "University of Applied Sciences Utrecht",
+   "institution": "University of Applied Sciences Utrecht",
+   "country": "NL",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5059853277",
+    "sup-oa-a5049939263"
+   ],
+   "added_at": "2026-12-18T22:04:27Z"
+  },
+  {
+   "id": "disc-university-of-the-basque-country",
+   "name": "University of the Basque Country",
+   "institution": "University of the Basque Country",
+   "country": "ES",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5135832144",
+    "sup-oa-a5026896049"
+   ],
+   "added_at": "2026-12-18T22:04:27Z"
+  },
+  {
+   "id": "disc-nord-universitet",
+   "name": "Nord universitet",
+   "institution": "Nord universitet",
+   "country": "NO",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a relevant PhD advert found through a portal.",
+   "origin_records": [
+    "opp-bbe337c5e920"
+   ],
+   "added_at": "2026-12-18T22:04:27Z"
+  },
+  {
+   "id": "disc-oxford-brookes-university",
+   "name": "Oxford Brookes University",
+   "institution": "Oxford Brookes University",
+   "country": "GB",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a relevant PhD advert found through a portal.",
+   "origin_records": [
+    "opp-8f2caf4f834e"
+   ],
+   "added_at": "2026-12-18T22:04:27Z"
   }
  ]
 }
