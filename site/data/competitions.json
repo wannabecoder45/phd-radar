@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:32:05Z",
+ "generated_at": "2026-12-18T13:03:31Z",
  "count": 18,
  "items": [
   {
@@ -65,7 +65,15 @@
    "expected_deadline": "2027-12",
    "basis": "Annual cycle (prediction; check which deadline your department uses)",
    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
-   "next_check": "2027-09-15"
+   "next_check": "2027-09-15",
+   "watch": {
+    "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+    "checked_at": "2026-12-18T13:03:31Z",
+    "changed": false,
+    "new_dates": [],
+    "opening_words": false,
+    "deadline": null
+   }
   },
   {
    "id": "comp-us-northwestern-mts-2028",
@@ -216,7 +224,15 @@
    "expected_deadline": "2028-01",
    "basis": "Annual call (prediction)",
    "url": "https://www.eui.eu/departmentsandcentres/politicalandsocialsciences/doctoralprogramme",
-   "next_check": "2027-10-15"
+   "next_check": "2027-10-15",
+   "watch": {
+    "url": "https://www.eui.eu/departmentsandcentres/politicalandsocialsciences/doctoralprogramme",
+    "checked_at": "2026-12-18T13:03:31Z",
+    "changed": false,
+    "new_dates": [],
+    "opening_words": false,
+    "deadline": null
+   }
   },
   {
    "id": "comp-liss-2028",
@@ -277,7 +293,15 @@
    "basis": "Official call timeline; recruitment window is a prediction",
    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-doctoral-networks-2026",
    "next_check": "2027-05-01",
-   "eligibility_note": "MSCA mobility rule: you must not have lived or worked mainly in the host country for more than 12 months in the 3 years before recruitment. UK-hosted posts in late 2027 are likely to fail this for you; posts hosted elsewhere should pass."
+   "eligibility_note": "MSCA mobility rule: you must not have lived or worked mainly in the host country for more than 12 months in the 3 years before recruitment. UK-hosted posts in late 2027 are likely to fail this for you; posts hosted elsewhere should pass.",
+   "watch": {
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-doctoral-networks-2026",
+    "checked_at": "2026-12-18T13:03:31Z",
+    "changed": false,
+    "new_dates": [],
+    "opening_words": false,
+    "deadline": null
+   }
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T01:32:05Z",
- "count": 5,
+ "generated_at": "2026-12-18T13:03:31Z",
+ "count": 6,
  "items": [
   {
    "id": "opp-e608f462a2f0",
@@ -80,11 +80,11 @@
    "status": "closed",
    "content_hash": "b11b06840503b89c",
    "competition_id": "comp-wgsss-2028",
-   "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z",
+   "first_seen": "2026-12-18T13:03:31Z",
+   "last_seen": "2026-12-18T13:03:31Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-18T01:32:05Z"
+   "archived_at": "2026-12-18T13:03:31Z"
   },
   {
    "id": "opp-2acb8a23b161",
@@ -164,11 +164,11 @@
    "status": "closed",
    "content_hash": "b11b06840503b89c",
    "competition_id": "comp-senss-2028",
-   "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z",
+   "first_seen": "2026-12-18T13:03:31Z",
+   "last_seen": "2026-12-18T13:03:31Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-18T01:32:05Z"
+   "archived_at": "2026-12-18T13:03:31Z"
   },
   {
    "id": "opp-8e752040e800",
@@ -207,7 +207,7 @@
     "evidence": [
      {
       "field": "money",
-      "note": "or Social Sciences (SENSS) Location: Cranfield, Essex, Lincoln, London, Norwich £21,805 to £23,805 per annum Date Placed: 01 Oct £21,805 to £23,805 per annum SENSS ESR"
+      "note": "l Sciences (SENSS) Location: Cranfield, Essex, Lincoln, London, Norwich Salary: £21,805 to £23,805 per annum Date Placed: 01 Oct"
      }
     ],
     "monthly_amount": 1817
@@ -237,9 +237,15 @@
     "notes": "The SENSS 2027 round closed on 11 December 2026. The next round is expected in late 2027.",
     "override": true
    },
-   "discovered_via": "GlobalOpp Radar: jobs.ac.uk Politics & Government PhDs",
+   "discovered_via": "jobs.ac.uk Politics & Government PhDs",
    "source_ids": [
-    "globalopp-feed"
+    "globalopp-feed",
+    "gor-jobs-ac-uk-politics-government-phds",
+    "gor-jobs-ac-uk-search-doctoral-studentship-social-science",
+    "gor-jobs-ac-uk-search-dtp-studentship",
+    "gor-jobs-ac-uk-search-esrc-studentship",
+    "gor-jobs-ac-uk-search-studentship-communication",
+    "gor-jobs-ac-uk-search-studentship-digital"
    ],
    "canonical_url": "https://jobs.ac.uk/job/DTC580/senss-esrc-studentships-2027-28-for-an-october-2027-start",
    "link_quality": "aggregator",
@@ -248,11 +254,11 @@
    "status": "closed",
    "content_hash": "b11b06840503b89c",
    "competition_id": "comp-senss-2028",
-   "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z",
+   "first_seen": "2026-12-18T13:03:31Z",
+   "last_seen": "2026-12-18T13:03:31Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-18T01:32:05Z"
+   "archived_at": "2026-12-18T13:03:31Z"
   },
   {
    "id": "opp-067723f19a15",
@@ -339,11 +345,11 @@
    "status": "closed",
    "content_hash": "b11b06840503b89c",
    "competition_id": "comp-wgsss-2028",
-   "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z",
+   "first_seen": "2026-12-18T13:03:31Z",
+   "last_seen": "2026-12-18T13:03:31Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-18T01:32:05Z"
+   "archived_at": "2026-12-18T13:03:31Z"
   },
   {
    "id": "opp-057fb70830f3",
@@ -437,11 +443,174 @@
    "status": "closed",
    "content_hash": "b11b06840503b89c",
    "competition_id": "comp-wgsss-2028",
-   "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z",
+   "first_seen": "2026-12-18T13:03:31Z",
+   "last_seen": "2026-12-18T13:03:31Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-18T01:32:05Z"
+   "archived_at": "2026-12-18T13:03:31Z"
+  },
+  {
+   "id": "opp-836dc5d36f35",
+   "title": "PhD Scholarship Call 2026 – School of Communications, DCU",
+   "institution": "Dublin City University",
+   "department": null,
+   "country": "IE",
+   "country_name": "Ireland",
+   "city": null,
+   "region_priority": 2,
+   "type": "studentship",
+   "topics": [
+    "ai companies and products",
+    "ai governance",
+    "communication and media",
+    "digital democracy",
+    "human-ai interaction",
+    "internet research",
+    "journalism and news",
+    "political communication",
+    "social media analytics"
+   ],
+   "relevance": {
+    "score": 30.0,
+    "hits": [
+     {
+      "tier": "tier1",
+      "label": "ai governance",
+      "where": "text",
+      "points": 5
+     },
+     {
+      "tier": "tier1",
+      "label": "journalism and news",
+      "where": "text",
+      "points": 5
+     },
+     {
+      "tier": "tier1",
+      "label": "political communication",
+      "where": "text",
+      "points": 5
+     },
+     {
+      "tier": "tier2",
+      "label": "digital democracy",
+      "where": "text",
+      "points": 2.5
+     },
+     {
+      "tier": "tier2",
+      "label": "social media analytics",
+      "where": "text",
+      "points": 2.5
+     },
+     {
+      "tier": "tier2",
+      "label": "internet research",
+      "where": "text",
+      "points": 2.5
+     },
+     {
+      "tier": "tier2",
+      "label": "human-ai interaction",
+      "where": "text",
+      "points": 2.5
+     },
+     {
+      "tier": "tier2",
+      "label": "communication and media",
+      "where": "text",
+      "points": 2.5
+     },
+     {
+      "tier": "dissertation",
+      "label": "ai companies and products",
+      "where": "text",
+      "points": 3
+     }
+    ]
+   },
+   "description": "PhD Scholarship Call 2026",
+   "funding": {
+    "class": "unconfirmed",
+    "currency": "EUR",
+    "annual_amount": 25000,
+    "amount_basis": "tax-free, from advert",
+    "international_eligible": null,
+    "international_fees_covered": null,
+    "mobility_rule": null,
+    "competitive": false,
+    "evidence": [
+     {
+      "field": "money",
+      "note": "hD scholarships (across a four-year duration). As well as a tax-free stipend of €25,000 plus fees, we also support our students with funding for conference travel and"
+     }
+    ],
+    "monthly_amount": 2083
+   },
+   "requirements": {
+    "evidence": [
+     {
+      "field": "min_ug",
+      "note": "2026. Eligibility Applicants must: Hold a relevant undergraduate degree at 2.1 or first-class honours level (or equivalent). Ideally, they should also hold a relevant Masters qualification. Candidates who are currently completing a Masters qualification"
+     }
+    ],
+    "min_ug": {
+     "level": "first",
+     "compulsory": false,
+     "text": "2026. Eligibility Applicants must: Hold a relevant undergraduate degree at 2.1 or first-class honours level (or equivalent). Ideally, they should also hold a relevant Masters qualification. Candidates who are currently completing a Masters qualification"
+    },
+    "current_masters_students_can_apply": true,
+    "subject_areas": [
+     "media",
+     "computer science"
+    ],
+    "subject_technical_only": false
+   },
+   "dates": {
+    "academic_deadline": {
+     "local": "2026-03-13T23:59",
+     "tz": "Europe/Dublin",
+     "time_stated": false,
+     "evidence": "experience as part of their career development. Funding amount: €25,000 pa plus fee waiver Duration: 4 years, full-time Deadline for applications: 13 March 2026 Start date: September 2026 The School of Communications at DCU is home to almost 1,000 students at…",
+     "utc": "2026-03-13T23:59:00Z"
+    },
+    "start": "2026-09-01",
+    "start_asap": false,
+    "start_flexible": false,
+    "start_text": "fee waiver Duration: 4 years, full-time Deadline for applications: 13 March 2026 Start date: September 2026 The School of Communications at DCU is home to almost 1,000 students at undergraduate, postgraduate and PhD levels. With a tradition stretching back mo…",
+    "earliest_utc": "2026-03-13T23:59:00Z",
+    "close_utc": "2026-03-13T23:59:00Z"
+   },
+   "application": {
+    "vacancy_url": "https://www.dcu.ie/communications/phd-scholarship-call-2026-school-communications-dcu",
+    "apply_url": "https://www.dcu.ie/communications/phd-scholarship-call-2026-school-communications-dcu",
+    "documents": [],
+    "discovered_url": null
+   },
+   "supervisors": [],
+   "verification": {
+    "method": "automated",
+    "verified_at": null,
+    "sources": [
+     "https://www.dcu.ie/communications/phd-scholarship-call-2026-school-communications-dcu"
+    ]
+   },
+   "discovered_via": "DCU School of Communications PhD programme and scholarship calls",
+   "source_ids": [
+    "dcu-comms-phd",
+    "dcu-hss-scholarships"
+   ],
+   "canonical_url": "https://dcu.ie/communications/phd-scholarship-call-2026-school-communications-dcu",
+   "link_quality": "official",
+   "published": null,
+   "own_project": false,
+   "status": "expired",
+   "content_hash": "fa68dc9bb96392f2",
+   "first_seen": "2026-12-18T13:03:31Z",
+   "last_seen": "2026-12-18T13:03:31Z",
+   "missing_runs": 0,
+   "changes": [],
+   "archived_at": "2026-12-18T13:03:31Z"
   }
  ]
 }

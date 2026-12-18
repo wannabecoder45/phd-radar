@@ -1,5 +1,156 @@
 {
- "generated_at": "2026-12-18T01:32:05Z",
- "candidates_waiting": 1,
- "sources": []
+ "generated_at": "2026-12-18T13:03:31Z",
+ "candidates_waiting": 42,
+ "sources": [
+  {
+   "id": "disc-universidade-de-santiago-de-compostela",
+   "name": "Universidade de Santiago de Compostela",
+   "institution": "Universidade de Santiago de Compostela",
+   "country": "ES",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5062872525",
+    "sup-oa-a5008920544",
+    "sup-oa-a5062614766",
+    "sup-oa-a5068323146",
+    "sup-oa-a5091706258"
+   ],
+   "added_at": "2026-12-18T13:03:31Z"
+  },
+  {
+   "id": "disc-universitat-hamburg",
+   "name": "Universität Hamburg",
+   "institution": "Universität Hamburg",
+   "country": "DE",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5031084511",
+    "sup-oa-a5007685841",
+    "sup-oa-a5111451722",
+    "sup-oa-a5116317323",
+    "sup-oa-a5040539135"
+   ],
+   "added_at": "2026-12-18T13:03:31Z"
+  },
+  {
+   "id": "disc-universidad-complutense-de-madrid",
+   "name": "Universidad Complutense de Madrid",
+   "institution": "Universidad Complutense de Madrid",
+   "country": "ES",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5019443584",
+    "sup-oa-a5013126438",
+    "sup-oa-a5076915589",
+    "sup-oa-a5084693764"
+   ],
+   "added_at": "2026-12-18T13:03:31Z"
+  },
+  {
+   "id": "disc-universitat-autonoma-de-barcelona",
+   "name": "Universitat Autònoma de Barcelona",
+   "institution": "Universitat Autònoma de Barcelona",
+   "country": "ES",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5076815635",
+    "sup-oa-a5064033181",
+    "sup-oa-a5114525042",
+    "sup-oa-a5079460474"
+   ],
+   "added_at": "2026-12-18T13:03:31Z"
+  },
+  {
+   "id": "disc-haw-hamburg",
+   "name": "HAW Hamburg",
+   "institution": "HAW Hamburg",
+   "country": "DE",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5120891732",
+    "sup-oa-a5040401957",
+    "sup-oa-a5119363572"
+   ],
+   "added_at": "2026-12-18T13:03:31Z"
+  },
+  {
+   "id": "disc-universidad-de-sevilla",
+   "name": "Universidad de Sevilla",
+   "institution": "Universidad de Sevilla",
+   "country": "ES",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5015741173",
+    "sup-oa-a5076350859",
+    "sup-oa-a5009100408"
+   ],
+   "added_at": "2026-12-18T13:03:31Z"
+  },
+  {
+   "id": "disc-universitat-de-valencia",
+   "name": "Universitat de València",
+   "institution": "Universitat de València",
+   "country": "ES",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5079689949",
+    "sup-oa-a5119739981",
+    "sup-oa-a5057122528"
+   ],
+   "added_at": "2026-12-18T13:03:31Z"
+  },
+  {
+   "id": "disc-university-of-castilla-la-mancha",
+   "name": "University of Castilla-La Mancha",
+   "institution": "University of Castilla-La Mancha",
+   "country": "ES",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5091247451",
+    "sup-oa-a5038420132",
+    "sup-oa-a5037222695"
+   ],
+   "added_at": "2026-12-18T13:03:31Z"
+  }
+ ]
 }

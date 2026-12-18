@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:32:05Z",
+ "generated_at": "2026-12-18T13:03:31Z",
  "count": 20,
  "items": [
   {
@@ -21,7 +21,8 @@
    "recruitment_evidence": null,
    "verification": "seed",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-vu-ccs",
@@ -40,7 +41,8 @@
    "recruitment_evidence": null,
    "verification": "seed",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-rug-cmjs",
@@ -58,7 +60,8 @@
    "recruitment_evidence": null,
    "verification": "seed",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-univie-comm",
@@ -79,7 +82,8 @@
    "verification": "verified",
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-oslomet-djrg",
@@ -100,7 +104,8 @@
    "recruitment_evidence": "OsloMet has advertised PhD fellowship positions in journalism and media studies.",
    "verification": "seed",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-uio-imk",
@@ -117,7 +122,8 @@
    "verification": "verified",
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-au-datalab",
@@ -136,7 +142,8 @@
    "recruitment_evidence": null,
    "verification": "seed",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-au-media-pay4play",
@@ -155,7 +162,8 @@
    "verification": "verified",
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-ku-comm",
@@ -173,7 +181,8 @@
    "verification": "verified",
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-dcu-fujo",
@@ -193,7 +202,8 @@
    "recruitment_evidence": "School of Communications runs annual PhD scholarship calls.",
    "verification": "seed",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-uzh-ikmz",
@@ -211,7 +221,8 @@
    "recruitment_evidence": "UZH hosts the new ERC project HIDDENPOL from January 2027.",
    "verification": "seed",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-vub-smit",
@@ -230,7 +241,8 @@
    "recruitment_evidence": null,
    "verification": "seed",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-lmu-ifkw",
@@ -248,7 +260,8 @@
    "recruitment_evidence": null,
    "verification": "seed",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-wzb-gorwa",
@@ -267,7 +280,8 @@
    "verification": "verified",
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-lse-mediacomm",
@@ -284,7 +298,8 @@
    "verification": "verified",
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-cardiff-jomec",
@@ -304,7 +319,8 @@
    "verification": "verified",
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-cardiff-djl",
@@ -320,7 +336,8 @@
    "recruitment_evidence": null,
    "verification": "seed",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-gold-mcc",
@@ -340,7 +357,8 @@
    "recruitment_evidence": "SENSS ESRC studentships (next round expected late 2027).",
    "verification": "seed",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-sheffield-journalism",
@@ -359,7 +377,8 @@
    "recruitment_evidence": "White Rose DTP studentships.",
    "verification": "seed",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   },
   {
    "id": "grp-lund-kom",
@@ -377,7 +396,8 @@
    "verification": "verified",
    "verified_at": "2026-12-18",
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T01:32:05Z"
+   "last_seen": "2026-12-18T13:03:31Z",
+   "source_ids": []
   }
  ]
 }
