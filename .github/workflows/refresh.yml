@@ -1,0 +1,85 @@
+name: Refresh opportunities
+
+# Every 6 hours (at 17 minutes past, to avoid the busy top of the hour). GitHub may start scheduled runs late.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run every source now, ignoring per-source schedules"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      PYTHONUNBUFFERED: "1"
+      # A public way to reach you, sent in the User-Agent so site owners can ask the bot to stop.
+      RADAR_CONTACT: ${{ vars.RADAR_CONTACT }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Restore HTTP cache and discovery state
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: radar-cache-${{ github.run_id }}
+          restore-keys: radar-cache-
+
+      - name: Run pipeline
+        shell: bash
+        run: python -m radar refresh ${{ inputs.force && '--force' || '' }} 2>&1 | tee radar.log
+
+      - name: Validate data and run the privacy check
+        run: python -m radar validate > validation.json || (cat validation.json; exit 1)
+
+      - name: Privacy guard
+        env:
+          RADAR_PRIVATE_TERMS: ${{ secrets.RADAR_PRIVATE_TERMS }}
+        run: python scripts/privacy_guard.py
+
+      - name: Job summary (public counts only)
+        run: python -m radar summary >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit data
+        shell: bash
+        run: |
+          git config user.name "phd-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data history
+          if git diff --cached --quiet; then echo "No data changes."; exit 0; fi
+          git commit -q -m "Data refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+          for attempt in 1 2 3; do
+            if git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
+            echo "Push failed (attempt ${attempt}); retrying."; sleep $((attempt * 15))
+          done
+          exit 1
+
+      - name: Keep the run log for two weeks
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: radar-log-${{ github.run_id }}
+          path: |
+            radar.log
+            validation.json
+          retention-days: 14
+          if-no-files-found: ignore

@@ -1,0 +1,58 @@
+# Research interests used by the public pipeline to decide what to keep.
+# These are topic keywords only. Personal details (grades, nationality, notes) never go here;
+# they live in your private profile, which the browser reads locally.
+#
+# Each term is a case-insensitive regular expression matched against title and text.
+# Weights: tier1 title 8 / text 5, tier2 title 4 / text 2.5, dissertation title 5 / text 3. Capped at 30.
+
+tier1:
+  computational journalism: ['computational journalism']
+  data journalism: ['data journalism', 'data[- ]driven journalism', 'data reporting']
+  ai and journalism: ['ai (?:and|in) (?:the )?(?:journalism|newsroom)', 'journalism and (?:ai|artificial intelligence)', 'artificial intelligence (?:and|in) journalism', 'generative ai.{0,30}news', 'newsroom ai']
+  automated journalism: ['automated journalism', 'automated news', 'news automation', 'robot journalism', 'algorithmic news']
+  algorithmic accountability: ['algorithmic accountability', 'algorithm(?:ic)? audit', 'auditing algorithms', 'algorithmic transparency']
+  ai governance: ['ai governance', 'governance of (?:ai|artificial intelligence)', 'ai regulation', '\bai act\b', 'ai transparency', 'ai policy', 'ai alignment', 'responsible ai', 'trustworthy ai']
+  computational communication: ['computational communication', 'automated content analysis', 'computational text analysis', 'computational methods in communication']
+  misinformation: ['misinformation', 'disinformation', 'fake news', 'information disorder', 'fact[- ]?check', 'propaganda']
+  digital investigations: ['\bosint\b', 'open[- ]source intelligence', 'open[- ]source investigation', 'digital investigation']
+  journalism and news: ['journalis[mt]', 'newsroom', 'news media', 'news organi[sz]ations?', 'news industry', 'news production', 'news coverage']
+  political communication: ['political communication', 'election campaign', 'political news', 'political journalism']
+  platform governance: ['platform governance', 'content moderation', 'platform regulation', 'digital services act', 'platform power', 'platform accountability']
+
+tier2:
+  computational social science: ['computational social science', 'social data science']
+  digital sociology: ['digital sociology', 'sociology of (?:the )?digital']
+  digital democracy: ['digital democracy', 'democracy', 'democratic']
+  social media analytics: ['social media', 'online platforms?', 'platforms?']
+  media economics: ['media economics', 'media business', 'media management', 'media markets?']
+  technology policy: ['technology policy', 'tech policy', 'digital policy', 'internet governance']
+  data justice: ['data justice', 'datafication', 'surveillance']
+  information integrity: ['information integrity', 'information ecosystems?', 'trust in news']
+  digital humanities: ['digital humanities']
+  science and technology studies: ['science and technology studies', '\bsts\b']
+  political behaviour: ['political behaviou?r', 'polari[sz]ation', 'public opinion', 'elections?']
+  internet research: ['internet research', 'internet studies', 'digital media', 'new media', 'digital society', 'information society', 'technology and society', 'ict (?:&|and) (?:social|society)', 'social impact of (?:ict|technology|digital)', 'digital inequalit']
+  human-ai interaction: ['human[- ]ai interaction', 'human[- ]computer interaction', '\bhci\b', 'human[- ]centred ai']
+  business and financial journalism: ['business journalism', 'financial journalism', 'economic news']
+  digital regulation: ['digital regulation', 'digital markets', 'consumer protection', 'competition policy']
+  ai ethics: ['ai ethics', 'ethics of (?:ai|artificial intelligence)', 'algorithmic bias', 'fairness']
+  communication and media: ['communication science', 'media studies', 'media and communication', 'communication studies', 'mass communication']
+
+dissertation:
+  ai companies and products: ['ai compan(?:y|ies)', 'generative ai', 'chatgpt', 'large language models?', '\bllms?\b', 'ai products?', 'ai tools?']
+  paid access and pricing: ['subscriptions?', 'paid access', 'paywalls?', 'pricing', 'monetis', 'monetiz', 'usage limits?', 'freemium', 'tiers?']
+  corporate claims and coverage: ['press releases?', 'corporate communication', 'public relations', 'tech(?:nology)? journalism', 'tech(?:nology)? reporting', 'news sources?', 'sourcing']
+  transparency and terms: ['terms of service', 'transparency', 'disclosure', 'platform economics']
+
+# Words that usually mean a position is outside the target fields. A tier-1 match overrides them.
+negative: ['dementia', 'alzheimer', 'neural correlates', 'psychotic', 'psychiatr', 'neurolog', 'neurodegener', 'biochem', 'oncolog', 'molecular', 'clinical', 'catalys', 'chemistr', 'physics', 'geolog', 'neuroscience', 'veterinar', 'agricultur', 'electrical engineering', 'mechanical engineering', 'materials science', 'pharmac', 'genomic', 'protein', 'cardio', 'battery', 'quantum', 'hydrolog', 'atherosclero', 'oligonucleotide', 'power grid', 'thz']
+
+# Signals for the technical and methodological fit score.
+methods_positive: ['computational', 'data science', 'python', '\br\b programming', 'web scraping', 'scraping', 'text (?:analysis|mining|as data)', 'digital methods', 'mixed methods', 'quantitative', 'content analysis', 'data visuali[sz]ation', '\bapis?\b', 'natural language processing', '\bnlp\b', 'network analysis', 'osint', 'surveys?', 'experiments?']
+methods_heavy_math: ['strong (?:background|skills|knowledge) in (?:mathematics|statistics|machine learning|computer science)', 'deep learning', 'reinforcement learning', 'optimi[sz]ation', 'theoretical computer science', 'phd in computer science', 'signal processing', 'graph neural', 'formal methods', 'mathematical model', 'bachelor.{0,20}(?:computer science|mathematics|engineering)']
+
+# Signals for professional experience relevance.
+experience_signals: ['journalis', 'newsroom', 'news organi', 'editorial', 'reporting', 'media industry', 'practitioner', 'professional experience', 'industry experience', 'fact[- ]?check']
+
+# Minimum relevance (0-30 scale) for an automated record to be kept in the public feed.
+min_relevance: 5

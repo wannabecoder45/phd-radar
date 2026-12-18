@@ -1,0 +1,51 @@
+name: Deploy site to GitHub Pages
+
+# Data commits made by the refresh workflows use GITHUB_TOKEN, which does not trigger push events,
+# so this workflow also listens for those workflows finishing.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+  workflow_run:
+    workflows: ["Refresh opportunities", "Weekly deep run"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    # GitHub Pages needs a public repository on the free plan. While the repository is private this job is skipped;
+    # use Cloudflare Pages instead (see DEPLOYMENT.md), or make the repository public.
+    if: >-
+      github.event.repository.private == false &&
+      (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Privacy guard before publishing
+        env:
+          RADAR_PRIVATE_TERMS: ${{ secrets.RADAR_PRIVATE_TERMS }}
+        run: pip install -q -r requirements.txt && python scripts/privacy_guard.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

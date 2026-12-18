@@ -1,0 +1,49 @@
+name: Alert digest
+
+# Daily at 07:23 UTC. If your alert settings say "weekly", the script only sends on Mondays.
+# The digest is built from public data plus your private profile, which comes only from secrets.
+# Nothing personal is written to the log, the job summary or the repository.
+on:
+  schedule:
+    - cron: "23 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install email support only when SMTP is configured
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+        run: if [ -n "$SMTP_HOST" ]; then npm install --no-save --no-audit --no-fund nodemailer@6; fi
+      - name: Restore the sent-alerts state (hashed keys only)
+        uses: actions/cache@v4
+        with:
+          path: .cache/digest-sent.json
+          key: digest-state-${{ github.run_id }}
+          restore-keys: digest-state-
+      - name: Build and send the digest
+        env:
+          RADAR_PROFILE_JSON: ${{ secrets.RADAR_PROFILE_JSON }}
+          RADAR_ALERTS_JSON: ${{ secrets.RADAR_ALERTS_JSON }}
+          RADAR_SITE_URL: ${{ vars.RADAR_SITE_URL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_SERVER: ${{ vars.NTFY_SERVER }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          DIGEST_TO: ${{ secrets.DIGEST_TO }}
+          DIGEST_FROM: ${{ secrets.DIGEST_FROM }}
+        run: node scripts/digest.js

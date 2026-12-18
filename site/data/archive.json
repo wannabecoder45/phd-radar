@@ -1,0 +1,447 @@
+{
+ "generated_at": "2026-12-18T01:32:05Z",
+ "count": 5,
+ "items": [
+  {
+   "id": "opp-e608f462a2f0",
+   "title": "PhD Studentship: Politics, International Relations: ESRC Welsh Graduate School for the Social Sciences (WGSSS) Politics, International Relations and Area Studies",
+   "institution": "School of Social Sciences",
+   "department": null,
+   "country": "GB",
+   "country_name": "United Kingdom",
+   "city": null,
+   "region_priority": 1,
+   "type": "studentship",
+   "topics": [
+    "open competition in a relevant discipline"
+   ],
+   "relevance": {
+    "score": 5.0,
+    "hits": [
+     {
+      "tier": "tier2",
+      "label": "open competition in a relevant discipline",
+      "where": "title",
+      "points": 5
+     }
+    ]
+   },
+   "description": "PhD Studentship: Politics, International Relations: ESRC Welsh Graduate School for the Social Sciences (WGSSS) Politics, International Relations and Area Studies School of Social Sciences Swansea University Location: Swansea Salary:...",
+   "funding": {
+    "class": "unconfirmed",
+    "currency": "GBP",
+    "annual_amount": 21805,
+    "amount_basis": "from advert",
+    "international_eligible": null,
+    "international_fees_covered": null,
+    "mobility_rule": null,
+    "competitive": false,
+    "evidence": [
+     {
+      "field": "money",
+      "note": "udies School of Social Sciences Swansea University Location: Swansea Salary:... £21,805 PhD Studentship: Politics, International Relations: ESRC Welsh Graduate School"
+     }
+    ],
+    "monthly_amount": 1817
+   },
+   "requirements": {},
+   "dates": {
+    "start": null,
+    "start_asap": false,
+    "start_flexible": false,
+    "start_text": null,
+    "earliest_utc": null,
+    "close_utc": null
+   },
+   "application": {
+    "vacancy_url": "https://www.jobs.ac.uk/job/DTR725/phd-studentship-politics-international-relations-esrc-welsh-graduate-school-for-the-social-sciences-wgsss-politics-international-relations-and-area-studies",
+    "apply_url": null,
+    "documents": [],
+    "discovered_url": null
+   },
+   "supervisors": [],
+   "verification": {
+    "method": "automated",
+    "verified_at": null,
+    "sources": [
+     "https://www.jobs.ac.uk/job/DTR725/phd-studentship-politics-international-relations-esrc-welsh-graduate-school-for-the-social-sciences-wgsss-politics-international-relations-and-area-studies"
+    ],
+    "notes": "Part of the WGSSS 2027 round, which closed in December 2026.",
+    "override": true
+   },
+   "discovered_via": "GlobalOpp Radar: jobs.ac.uk Politics & Government PhDs",
+   "source_ids": [
+    "globalopp-feed"
+   ],
+   "canonical_url": "https://jobs.ac.uk/job/DTR725/phd-studentship-politics-international-relations-esrc-welsh-graduate-school-for-the-social-sciences-wgsss-politics-international-relations-and-area-studies",
+   "link_quality": "aggregator",
+   "published": "2026-12-02T15:42:21Z",
+   "own_project": true,
+   "status": "closed",
+   "content_hash": "b11b06840503b89c",
+   "competition_id": "comp-wgsss-2028",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z",
+   "missing_runs": 0,
+   "changes": [],
+   "archived_at": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "opp-2acb8a23b161",
+   "title": "(SENSS) (ESRC) Masters and PhD Studentships",
+   "institution": "University of Roehampton",
+   "department": null,
+   "country": "GB",
+   "country_name": "United Kingdom",
+   "city": null,
+   "region_priority": 1,
+   "type": "studentship",
+   "topics": [
+    "open competition in a relevant discipline"
+   ],
+   "relevance": {
+    "score": 5.0,
+    "hits": [
+     {
+      "tier": "tier2",
+      "label": "open competition in a relevant discipline",
+      "where": "title",
+      "points": 5
+     }
+    ]
+   },
+   "description": "(SENSS) (ESRC) Masters and PhD Studentships University of Roehampton Location: London Salary: £21,805 Date Placed: 14 Oct",
+   "funding": {
+    "class": "unconfirmed",
+    "currency": "GBP",
+    "annual_amount": 21805,
+    "amount_basis": "from advert",
+    "international_eligible": null,
+    "international_fees_covered": null,
+    "mobility_rule": null,
+    "competitive": false,
+    "evidence": [
+     {
+      "field": "money",
+      "note": ") (ESRC) Masters and PhD Studentships University of Roehampton Location: London £21,805 Date Placed: 14 Oct £21,805 (SENSS) (ESRC) Masters and PhD Studentships £21,805"
+     }
+    ],
+    "monthly_amount": 1817
+   },
+   "requirements": {},
+   "dates": {
+    "start": null,
+    "start_asap": false,
+    "start_flexible": false,
+    "start_text": null,
+    "earliest_utc": null,
+    "close_utc": null
+   },
+   "application": {
+    "vacancy_url": "https://www.jobs.ac.uk/job/DTE678/senss-esrc-masters-and-phd-studentships",
+    "apply_url": null,
+    "documents": [],
+    "discovered_url": null
+   },
+   "supervisors": [],
+   "verification": {
+    "method": "automated",
+    "verified_at": null,
+    "sources": [
+     "https://www.jobs.ac.uk/job/DTE678/senss-esrc-masters-and-phd-studentships"
+    ],
+    "notes": "Part of the SENSS 2027 round, which closed on 11 December 2026.",
+    "override": true
+   },
+   "discovered_via": "GlobalOpp Radar: jobs.ac.uk Media & Communications PhDs",
+   "source_ids": [
+    "globalopp-feed"
+   ],
+   "canonical_url": "https://jobs.ac.uk/job/DTE678/senss-esrc-masters-and-phd-studentships",
+   "link_quality": "aggregator",
+   "published": "2026-12-02T17:13:46Z",
+   "own_project": true,
+   "status": "closed",
+   "content_hash": "b11b06840503b89c",
+   "competition_id": "comp-senss-2028",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z",
+   "missing_runs": 0,
+   "changes": [],
+   "archived_at": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "opp-8e752040e800",
+   "title": "SENSS ESRC Studentships 2027/28 (for an October 2027 start)",
+   "institution": null,
+   "department": null,
+   "country": "GB",
+   "country_name": "United Kingdom",
+   "city": null,
+   "region_priority": 1,
+   "type": "studentship",
+   "topics": [
+    "open competition in a relevant discipline"
+   ],
+   "relevance": {
+    "score": 5.0,
+    "hits": [
+     {
+      "tier": "tier2",
+      "label": "open competition in a relevant discipline",
+      "where": "title",
+      "points": 5
+     }
+    ]
+   },
+   "description": "SENSS ESRC Studentships 2027/28 (for an October 2027 start) South and East Network for Social Sciences (SENSS) Location: Cranfield, Essex, Lincoln, London, Norwich Salary: £21,805 to £23,805 per annum Date Placed: 01 Oct",
+   "funding": {
+    "class": "unconfirmed",
+    "currency": "GBP",
+    "annual_amount": 21805,
+    "amount_basis": "starting figure of a range, from advert",
+    "international_eligible": null,
+    "international_fees_covered": null,
+    "mobility_rule": null,
+    "competitive": false,
+    "evidence": [
+     {
+      "field": "money",
+      "note": "or Social Sciences (SENSS) Location: Cranfield, Essex, Lincoln, London, Norwich £21,805 to £23,805 per annum Date Placed: 01 Oct £21,805 to £23,805 per annum SENSS ESR"
+     }
+    ],
+    "monthly_amount": 1817
+   },
+   "requirements": {},
+   "dates": {
+    "start": null,
+    "start_asap": false,
+    "start_flexible": false,
+    "start_text": null,
+    "earliest_utc": null,
+    "close_utc": null
+   },
+   "application": {
+    "vacancy_url": "https://www.jobs.ac.uk/job/DTC580/senss-esrc-studentships-2027-28-for-an-october-2027-start",
+    "apply_url": null,
+    "documents": [],
+    "discovered_url": null
+   },
+   "supervisors": [],
+   "verification": {
+    "method": "automated",
+    "verified_at": null,
+    "sources": [
+     "https://www.jobs.ac.uk/job/DTC580/senss-esrc-studentships-2027-28-for-an-october-2027-start"
+    ],
+    "notes": "The SENSS 2027 round closed on 11 December 2026. The next round is expected in late 2027.",
+    "override": true
+   },
+   "discovered_via": "GlobalOpp Radar: jobs.ac.uk Politics & Government PhDs",
+   "source_ids": [
+    "globalopp-feed"
+   ],
+   "canonical_url": "https://jobs.ac.uk/job/DTC580/senss-esrc-studentships-2027-28-for-an-october-2027-start",
+   "link_quality": "aggregator",
+   "published": "2026-12-02T15:42:21Z",
+   "own_project": true,
+   "status": "closed",
+   "content_hash": "b11b06840503b89c",
+   "competition_id": "comp-senss-2028",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z",
+   "missing_runs": 0,
+   "changes": [],
+   "archived_at": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "opp-067723f19a15",
+   "title": "PhD Studentship: Science and Technology: ESRC Welsh Graduate School for the Social Sciences (WGSSS) Sociology/Science and Technology Studies",
+   "institution": "Swansea University",
+   "department": null,
+   "country": "GB",
+   "country_name": "United Kingdom",
+   "city": null,
+   "region_priority": 1,
+   "type": "studentship",
+   "topics": [
+    "open competition in a relevant discipline",
+    "science and technology studies"
+   ],
+   "relevance": {
+    "score": 5.0,
+    "hits": [
+     {
+      "tier": "tier2",
+      "label": "science and technology studies",
+      "where": "title",
+      "points": 4
+     },
+     {
+      "tier": "tier2",
+      "label": "open competition in a relevant discipline",
+      "where": "title",
+      "points": 5
+     }
+    ]
+   },
+   "description": "PhD Studentship: Science and Technology: ESRC Welsh Graduate School for the Social Sciences (WGSSS) Sociology/Science and Technology Studies Faculty of Humanities and Social Sciences Swansea University Location: Swansea Salary: £21,805...",
+   "funding": {
+    "class": "unconfirmed",
+    "currency": "GBP",
+    "annual_amount": 21805,
+    "amount_basis": "from advert",
+    "international_eligible": null,
+    "international_fees_covered": null,
+    "mobility_rule": null,
+    "competitive": false,
+    "evidence": [
+     {
+      "field": "money",
+      "note": "of Humanities and Social Sciences Swansea University Location: Swansea Salary: £21,805... £21,805 PhD Studentship: Science and Technology: ESRC Welsh Graduate School"
+     }
+    ],
+    "monthly_amount": 1817
+   },
+   "requirements": {},
+   "dates": {
+    "start": null,
+    "start_asap": false,
+    "start_flexible": false,
+    "start_text": null,
+    "earliest_utc": null,
+    "close_utc": null
+   },
+   "application": {
+    "vacancy_url": "https://www.jobs.ac.uk/job/DTL966/phd-studentship-science-and-technology-esrc-welsh-graduate-school-for-the-social-sciences-wgsss-sociology-science-and-technology-studies",
+    "apply_url": null,
+    "documents": [],
+    "discovered_url": null
+   },
+   "supervisors": [],
+   "verification": {
+    "method": "automated",
+    "verified_at": null,
+    "sources": [
+     "https://www.jobs.ac.uk/job/DTL966/phd-studentship-science-and-technology-esrc-welsh-graduate-school-for-the-social-sciences-wgsss-sociology-science-and-technology-studies"
+    ],
+    "notes": "Part of the WGSSS 2027 round, which closed in December 2026.",
+    "override": true
+   },
+   "discovered_via": "GlobalOpp Radar: jobs.ac.uk Social Sciences PhDs",
+   "source_ids": [
+    "globalopp-feed"
+   ],
+   "canonical_url": "https://jobs.ac.uk/job/DTL966/phd-studentship-science-and-technology-esrc-welsh-graduate-school-for-the-social-sciences-wgsss-sociology-science-and-technology-studies",
+   "link_quality": "aggregator",
+   "published": "2026-12-02T15:42:21Z",
+   "own_project": true,
+   "status": "closed",
+   "content_hash": "b11b06840503b89c",
+   "competition_id": "comp-wgsss-2028",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z",
+   "missing_runs": 0,
+   "changes": [],
+   "archived_at": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "opp-057fb70830f3",
+   "title": "PhD Studentship: Journalism, Digital Media: ESRC Welsh Graduate School for the Social Sciences (WGSSS) - Journalism, Digital Media and Democracy",
+   "institution": "Swansea University",
+   "department": null,
+   "country": "GB",
+   "country_name": "United Kingdom",
+   "city": null,
+   "region_priority": 1,
+   "type": "studentship",
+   "topics": [
+    "digital democracy",
+    "internet research",
+    "journalism and news"
+   ],
+   "relevance": {
+    "score": 16.0,
+    "hits": [
+     {
+      "tier": "tier1",
+      "label": "journalism and news",
+      "where": "title",
+      "points": 8
+     },
+     {
+      "tier": "tier2",
+      "label": "digital democracy",
+      "where": "title",
+      "points": 4
+     },
+     {
+      "tier": "tier2",
+      "label": "internet research",
+      "where": "title",
+      "points": 4
+     }
+    ]
+   },
+   "description": "PhD Studentship: Journalism, Digital Media: ESRC Welsh Graduate School for the Social Sciences (WGSSS) - Journalism, Digital Media and Democracy Faculty of Humanities and Social Sciences Swansea University Location: Swansea Salary:...",
+   "funding": {
+    "class": "unconfirmed",
+    "currency": "GBP",
+    "annual_amount": 21805,
+    "amount_basis": "from advert",
+    "international_eligible": null,
+    "international_fees_covered": null,
+    "mobility_rule": null,
+    "competitive": false,
+    "evidence": [
+     {
+      "field": "money",
+      "note": "Humanities and Social Sciences Swansea University Location: Swansea Salary:... £21,805 PhD Studentship: Journalism, Digital Media: ESRC Welsh Graduate School for the"
+     }
+    ],
+    "monthly_amount": 1817
+   },
+   "requirements": {},
+   "dates": {
+    "start": null,
+    "start_asap": false,
+    "start_flexible": false,
+    "start_text": null,
+    "earliest_utc": null,
+    "close_utc": null
+   },
+   "application": {
+    "vacancy_url": "https://www.jobs.ac.uk/job/DTO491/phd-studentship-journalism-digital-media-esrc-welsh-graduate-school-for-the-social-sciences-wgsss-journalism-digital-media-and-democracy",
+    "apply_url": null,
+    "documents": [],
+    "discovered_url": null
+   },
+   "supervisors": [],
+   "verification": {
+    "method": "automated",
+    "verified_at": null,
+    "sources": [
+     "https://www.jobs.ac.uk/job/DTO491/phd-studentship-journalism-digital-media-esrc-welsh-graduate-school-for-the-social-sciences-wgsss-journalism-digital-media-and-democracy"
+    ],
+    "notes": "The WGSSS 2027 round closed in December 2026 (Swansea studentship deadline 6 December 2026). The next round is expected in late 2027.",
+    "override": true
+   },
+   "discovered_via": "GlobalOpp Radar: jobs.ac.uk Media & Communications PhDs",
+   "source_ids": [
+    "globalopp-feed"
+   ],
+   "canonical_url": "https://jobs.ac.uk/job/DTO491/phd-studentship-journalism-digital-media-esrc-welsh-graduate-school-for-the-social-sciences-wgsss-journalism-digital-media-and-democracy",
+   "link_quality": "aggregator",
+   "published": "2026-12-01T23:14:18Z",
+   "own_project": false,
+   "status": "closed",
+   "content_hash": "b11b06840503b89c",
+   "competition_id": "comp-wgsss-2028",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z",
+   "missing_runs": 0,
+   "changes": [],
+   "archived_at": "2026-12-18T01:32:05Z"
+  }
+ ]
+}

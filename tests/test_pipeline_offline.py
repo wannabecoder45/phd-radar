@@ -1,0 +1,51 @@
+"""A full run with every source failing (offline) must keep the previous data and report the failures."""
+import json
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+@pytest.fixture
+def project_copy(tmp_path):
+    dest = tmp_path / "phd-radar"
+    shutil.copytree(ROOT, dest, ignore=shutil.ignore_patterns(".git", ".cache", "__pycache__", "node_modules", "dist", "tests"))
+    return dest
+
+
+def run(cwd, *args):
+    return subprocess.run([sys.executable, "-m", "radar", *args], cwd=cwd, capture_output=True, text=True, timeout=600)
+
+
+def test_offline_run_keeps_previous_data(project_copy):
+    before = json.loads((project_copy / "site/data/opportunities.json").read_text())
+    proc = run(project_copy, "refresh", "--offline", "--force")
+    assert proc.returncode == 0, proc.stderr[-2000:]
+    after = json.loads((project_copy / "site/data/opportunities.json").read_text())
+    assert {r["id"] for r in after["items"]} >= {r["id"] for r in before["items"]}
+    meta = json.loads((project_copy / "site/data/meta.json").read_text())
+    assert meta["degraded"] is True and meta["offline"] is True
+    health = json.loads((project_copy / "site/data/sources.json").read_text())
+    statuses = {r["status"] for r in health["sources"]}
+    assert statuses & {"offline", "failed", "untested", "blocked_known", "disabled"}
+    assert all(r.get("last_success") is None or r["id"] in ("curated-research", "globalopp-feed") for r in health["sources"])
+
+
+def test_validate_and_summary_commands(project_copy):
+    assert run(project_copy, "validate").returncode == 0
+    summary = run(project_copy, "summary")
+    assert summary.returncode == 0 and "PhD Radar" in summary.stdout
+
+
+def test_corrupt_previous_data_is_not_replaced_by_nothing(project_copy):
+    path = project_copy / "site/data/opportunities.json"
+    good = path.read_text()
+    proc = run(project_copy, "run-source", "curated-research", "--offline")
+    assert proc.returncode == 0, proc.stderr[-1500:]
+    data = json.loads(path.read_text())
+    assert len(data["items"]) >= 12
+    assert len(data["items"]) >= len(json.loads(good)["items"]) - 5

@@ -1,0 +1,12 @@
+# Structured data sources: open APIs and local records.
+
+- {id: curated-research, name: "Curated research records (checked by hand)", category: curated, country: null, adapter: curated, url: null, schedule: six_hourly, status_hint: local, record_type: mixed}
+- {id: globalopp-feed, name: "GlobalOpp Radar public feed (your job radar)", category: aggregator, country: null, adapter: globalopp, url: "https://wannabecoder45.github.io/globalopp-radar/data/opportunities.json", schedule: six_hourly, status_hint: verified_globalopp, notes: "Reads the PhD and doctoral fellowship items your other radar already collects from about 400 sources."}
+- {id: ukri-gtr, name: "UKRI Gateway to Research (project awards)", category: grant_db, country: GB, adapter: gtr, url: "https://gtr.ukri.org/gtr/api/projects", record_type: grant, schedule: weekly, status_hint: unverified_url,
+   queries: ["journalism", "news media", "misinformation", "disinformation", "algorithmic accountability", "artificial intelligence journalism", "platform governance", "political communication", "AI governance", "computational social science"]}
+- {id: openaire-projects, name: "OpenAIRE Graph projects (Horizon Europe, ERC, MSCA, NWO, SNSF, FWF)", category: grant_db, country: EU, adapter: openaire, url: "https://api.openaire.eu/search/projects", record_type: grant, schedule: weekly, status_hint: unverified_url,
+   queries: ["journalism", "news media", "disinformation", "misinformation", "algorithmic", "platform governance", "political communication", "artificial intelligence democracy"], funders: ["EC", "NWO", "SNSF", "FWF", "UKRI"], start_year_from: 2025}
+- {id: openalex-supervisors, name: "OpenAlex recent publications (supervisor discovery)", category: supervisor_db, country: null, adapter: openalex, url: "https://api.openalex.org/works", record_type: supervisor, schedule: weekly, status_hint: unverified_url,
+   queries: ["computational journalism", "data journalism", "automated journalism", "artificial intelligence journalism", "algorithmic accountability", "misinformation news", "platform governance", "political communication digital", "news recommender", "generative AI news"],
+   countries: ["NL", "DE", "GB", "BE", "SE", "DK", "NO", "FI", "CH", "AT", "IE", "FR", "LU", "ES", "PT", "IT", "EE", "CZ"], since_years: 3}
+- {id: ecb-fx, name: "ECB euro reference exchange rates", category: api, country: EU, adapter: ecb, url: "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", record_type: fx, schedule: daily, status_hint: unverified_url}

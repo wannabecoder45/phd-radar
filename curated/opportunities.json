@@ -1,0 +1,935 @@
+{
+ "_readme": "Opportunities checked by hand against official pages. Facts are paraphrased with source links. The pipeline merges these with automated finds and re-checks links weekly. Edit freely; keep ids stable.",
+ "verified_at": "2026-12-18",
+ "items": [
+  {
+   "id": "cur-cardiff-ahrc-dla-2027",
+   "title": "AHRC Doctoral Landscape Award PhD studentships, October 2027 entry",
+   "institution": "Cardiff University",
+   "department": "Five schools, including the School of Journalism, Media and Culture (JOMEC)",
+   "country": "GB",
+   "city": "Cardiff",
+   "type": "studentship",
+   "status": "open",
+   "topics": [
+    "journalism",
+    "media studies",
+    "arts and humanities"
+   ],
+   "description": "Three fully funded AHRC studentships shared across five Cardiff schools. JOMEC is one of them. The topic is open within the arts and humanities, and collaboration with external partners is encouraged.",
+   "research_group": "School of Journalism, Media and Culture (JOMEC)",
+   "supervisors": [
+    {
+     "name": "Dr Tom Allbeson",
+     "role": "JOMEC postgraduate research contact named in Cardiff's DLA guidance",
+     "email": "AllbesonT@cardiff.ac.uk",
+     "profile_url": null
+    }
+   ],
+   "funding": {
+    "class": "fully_funded_international",
+    "competitive": true,
+    "currency": "GBP",
+    "annual_amount": 21805,
+    "amount_basis": "UKRI minimum stipend 2026/27, tax-free",
+    "duration_years": 3.67,
+    "international_eligible": true,
+    "international_fees_covered": true,
+    "fee_shortfall": "None. Cardiff covers the full difference between home and international fees.",
+    "research_expenses": "Research and training support funds included",
+    "relocation": "Visa, immigration health surcharge and relocation costs are not covered",
+    "guaranteed_with_admission": false,
+    "separate_competition": false,
+    "restrictions": "Only one of the three awards can go to an international candidate.",
+    "evidence": [
+     {
+      "field": "funding",
+      "note": "Page lists full fees, UKRI-rate stipend, extra research funds, 3 years 8 months, one international award with full fee difference covered.",
+      "url": "https://www.cardiff.ac.uk/study/postgraduate/research/funded-doctoral-centres/funding-opportunities-by-research-area/ahrc-algorithmic-grant/arts-and-humanities-research-council-ahrc-doctoral-landscape-awards-dla-scheme-phd-studentships"
+     }
+    ]
+   },
+   "requirements": {
+    "min_ug": {
+     "level": "pass",
+     "compulsory": true,
+     "text": "A completed undergraduate degree"
+    },
+    "masters_required": false,
+    "masters_can_supersede_ug": null,
+    "professional_experience_considered": true,
+    "current_masters_students_can_apply": null,
+    "english": {
+     "text": "Cardiff's standard English requirements apply (not stated on this page)",
+     "test_required": null
+    },
+    "notes": "Normally a master's or similar, but relevant professional or voluntary experience can substitute. People already doing a PhD, and full-time employees, are not eligible.",
+    "evidence": [
+     {
+      "field": "min_ug",
+      "note": "Eligibility section: completed undergraduate degree, normally with a master's; relevant professional or voluntary experience can be considered instead.",
+      "url": "https://www.cardiff.ac.uk/study/postgraduate/research/funded-doctoral-centres/funding-opportunities-by-research-area/ahrc-algorithmic-grant/arts-and-humanities-research-council-ahrc-doctoral-landscape-awards-dla-scheme-phd-studentships"
+     }
+    ]
+   },
+   "dates": {
+    "opens": "2026-10-01",
+    "academic_deadline": {
+     "local": "2027-01-08T23:59",
+     "tz": "Europe/London",
+     "time_stated": false
+    },
+    "start": "2027-10-01",
+    "start_text": "October 2027",
+    "start_flexible": false,
+    "interviews": "April 2027",
+    "outcome": "May 2027"
+   },
+   "application": {
+    "documents": [
+     "Application to the PhD programme through Cardiff's Direct Application Service",
+     "Cardiff DLA form: 300-word statement of potential",
+     "300-word statement of fit with the project and school",
+     "150-word statement from the lead supervisor"
+    ],
+    "proposal": "Research proposal through the PhD application; the DLA form adds two 300-word statements.",
+    "references": "As required by the Direct Application Service",
+    "supervisor_contact_required": true,
+    "supervisor_contact_note": "Contact the school's postgraduate research lead first. The lead supervisor must write a supporting statement, so make contact well before the deadline.",
+    "vacancy_url": "https://www.cardiff.ac.uk/study/postgraduate/research/funded-doctoral-centres/funding-opportunities-by-research-area/ahrc-algorithmic-grant/arts-and-humanities-research-council-ahrc-doctoral-landscape-awards-dla-scheme-phd-studentships",
+    "apply_url": "https://www.cardiff.ac.uk/__data/assets/pdf_file/0004/2978023/Cardiff-DLA-Application-form-Oct-2027-entry.pdf"
+   },
+   "competitiveness": "High: three awards across five schools, one open to international candidates.",
+   "verification": {
+    "method": "manual-web",
+    "verified_at": "2026-12-18",
+    "sources": [
+     "https://www.cardiff.ac.uk/study/postgraduate/research/funded-doctoral-centres/funding-opportunities-by-research-area/ahrc-algorithmic-grant/arts-and-humanities-research-council-ahrc-doctoral-landscape-awards-dla-scheme-phd-studentships",
+     "https://www.cardiff.ac.uk/__data/assets/pdf_file/0003/2978211/Cardiff-DLA-guidance-for-applicants-Dec-2025-updated.pdf"
+    ],
+    "notes": "Deadline time not stated on the page; treated as end of day UK time."
+   },
+   "own_project": true,
+   "short": "Cardiff AHRC DLA"
+  },
+  {
+   "id": "cur-liss-dtp-2027",
+   "title": "LISS DTP Open Competition ESRC studentships, October 2027 entry",
+   "institution": "King's College London, Queen Mary University of London and Imperial College London (LISS DTP)",
+   "department": "London Interdisciplinary Social Science Doctoral Training Partnership",
+   "country": "GB",
+   "city": "London",
+   "type": "studentship",
+   "status": "open",
+   "topics": [
+    "social science",
+    "digital society",
+    "politics"
+   ],
+   "description": "ESRC-funded social science studentships across three London universities, as a 3.5-year PhD or a master's year followed by a 3.5-year PhD.",
+   "funding": {
+    "class": "competitive_full_scholarship",
+    "competitive": true,
+    "currency": "GBP",
+    "annual_amount": 23805,
+    "amount_basis": "UKRI stipend with London weighting, 2026/27, tax-free",
+    "duration_years": 3.5,
+    "international_eligible": true,
+    "international_fees_covered": "limited",
+    "fee_shortfall": "Possible. Partner universities fund the home-international fee difference for a limited number of international students, and LISS says it cannot guarantee this for every international award.",
+    "guaranteed_with_admission": false,
+    "separate_competition": true,
+    "restrictions": "UKRI caps international awards at 30% of studentships.",
+    "visa_info": "Awards do not cover visa or travel costs.",
+    "evidence": [
+     {
+      "field": "funding",
+      "note": "LISS FAQ: 30% cap on international studentships; fee difference funded for a limited number of international students without a guarantee.",
+      "url": "https://liss-dtp.ac.uk/frequently-asked-questions/"
+     }
+    ]
+   },
+   "requirements": {
+    "min_ug": {
+     "level": "2:1",
+     "compulsory": null,
+     "text": "Successful applicants usually hold a first or strong 2:1 (secondary summary; confirm on the LISS academic eligibility page)"
+    },
+    "masters_required": false,
+    "masters_grade": {
+     "level": "high_merit",
+     "compulsory": null,
+     "text": "High merit or distinction expected for the PhD-only route (secondary summary)"
+    },
+    "research_methods_required": true,
+    "research_methods_text": "The PhD-only (+3.5) route expects prior research training that meets ESRC requirements.",
+    "current_masters_students_can_apply": true,
+    "notes": "Apply to LISS and, separately, for admission to the PhD programme at a partner university. A supervisor statement is part of the LISS application.",
+    "evidence": [
+     {
+      "field": "min_ug",
+      "note": "Academic expectations taken from a secondary summary of the 2027 competition; the official academic eligibility page was not read.",
+      "url": "https://scholarshipsforafricans.com/scholarships/london-interdisciplinary-social-science-dtp-open-competition"
+     }
+    ]
+   },
+   "dates": {
+    "academic_deadline": null,
+    "funding_deadline": {
+     "local": "2027-01-20T17:00",
+     "tz": "Europe/London",
+     "time_stated": true
+    },
+    "start": "2027-10-01",
+    "start_flexible": false
+   },
+   "application": {
+    "documents": [
+     "LISS DTP application form",
+     "Supervisor statement",
+     "References (submitted by the deadline)",
+     "Transcripts",
+     "Separate application for admission at KCL, QMUL or Imperial"
+    ],
+    "supervisor_contact_required": true,
+    "vacancy_url": "https://liss-dtp.ac.uk/",
+    "apply_url": "https://liss-dtp.ac.uk/applying-to-liss/open-competition"
+   },
+   "competitiveness": "High; international places capped at 30%.",
+   "verification": {
+    "method": "manual-web",
+    "verified_at": "2026-12-18",
+    "sources": [
+     "https://liss-dtp.ac.uk/",
+     "https://www.jobs.ac.uk/job/DTL180/liss-dtp-fully-funded-social-science-phd-studentships",
+     "https://liss-dtp.ac.uk/frequently-asked-questions/"
+    ],
+    "notes": "Deadline and funding from LISS and jobs.ac.uk; academic expectations from a secondary summary."
+   },
+   "own_project": true,
+   "short": "LISS DTP"
+  },
+  {
+   "id": "cur-mgs-dtp-2027",
+   "title": "Midlands Graduate School ESRC DTP studentships, October 2027 entry",
+   "institution": "Midlands Graduate School DTP (Aston, Birmingham, Leicester, Loughborough, De Montfort, Nottingham, Nottingham Trent, Warwick)",
+   "department": "ESRC Doctoral Training Partnership",
+   "country": "GB",
+   "city": "Coventry",
+   "type": "studentship",
+   "status": "open",
+   "topics": [
+    "social science",
+    "interdisciplinary pathways"
+   ],
+   "description": "Around 65 ESRC studentships a year across eight Midlands universities, linked to disciplinary and interdisciplinary training pathways. A master's is not a prerequisite.",
+   "funding": {
+    "class": "competitive_full_scholarship",
+    "competitive": true,
+    "currency": "GBP",
+    "annual_amount": 21805,
+    "amount_basis": "UKRI minimum stipend 2026/27, tax-free",
+    "international_eligible": null,
+    "international_fees_covered": null,
+    "fee_shortfall": "Unknown for 2027. The 2026 competition was open to home and international students; the 2027 jobs.ac.uk listing names UK students.",
+    "separate_competition": true,
+    "evidence": [
+     {
+      "field": "international_eligible",
+      "note": "MGS eligibility page described the 2026 competition as open to home and international students.",
+      "url": "https://warwick.ac.uk/fac/cross_fac/mgsdtp/studentships/eligibility"
+     }
+    ]
+   },
+   "requirements": {
+    "masters_required": false,
+    "notes": "Apply for a place at the chosen university first, then complete the MGS funding form. Choose a pathway and university.",
+    "evidence": [
+     {
+      "field": "masters_required",
+      "note": "MGS says a master's is not a prerequisite.",
+      "url": "https://warwick.ac.uk/fac/cross_fac/mgsdtp/studentships"
+     }
+    ]
+   },
+   "dates": {
+    "opens": "2026-10-01",
+    "funding_deadline": {
+     "local": "2027-01-12T23:59",
+     "tz": "Europe/London",
+     "time_stated": false
+    },
+    "start": "2027-10-01"
+   },
+   "application": {
+    "documents": [
+     "University PhD application",
+     "MGS ESRC funding application form (cannot be saved; complete in one go)",
+     "Two references"
+    ],
+    "vacancy_url": "https://warwick.ac.uk/fac/cross_fac/mgsdtp/studentships/howtoapply",
+    "apply_url": "https://warwick.ac.uk/fac/cross_fac/mgsdtp/studentships/howtoapply"
+   },
+   "verification": {
+    "method": "manual-web",
+    "verified_at": "2026-12-18",
+    "sources": [
+     "https://warwick.ac.uk/fac/cross_fac/mgsdtp/studentships/esrc-mgs-dtp-applicant-information-session.pdf",
+     "https://www.postgraduatestudentships.co.uk/opportunity/esrc-phd-studentships-in-the-social-sciences-in-the-midlands-graduate-school-2/112670"
+    ],
+    "notes": "Deadline 12 January 2027 from the MGS applicant session slides. The last cycle closed at midday, so treat the time as unconfirmed."
+   },
+   "match_urls": [
+    "https://www.jobs.ac.uk/job/DTE150/esrc-phd-studentships-in-the-social-sciences-in-the-midlands-graduate-school"
+   ],
+   "own_project": true,
+   "short": "Midlands Graduate School DTP"
+  },
+  {
+   "id": "cur-lse-phd-studentships-2027",
+   "title": "LSE PhD Studentships for 2027 entry",
+   "institution": "London School of Economics and Political Science",
+   "department": "All departments (Media and Communications, Government, Sociology and others)",
+   "country": "GB",
+   "city": "London",
+   "type": "scholarship",
+   "status": "open",
+   "topics": [
+    "media and communications",
+    "political communication",
+    "social science"
+   ],
+   "description": "Four-year studentships covering full fees and a stipend, open to all nationalities. Departments nominate candidates from complete PhD applications; there is no separate funding form.",
+   "funding": {
+    "class": "competitive_full_scholarship",
+    "competitive": true,
+    "currency": "GBP",
+    "annual_amount": 23805,
+    "amount_basis": "2026/27 stipend; the 2027/28 rate may change",
+    "duration_years": 4,
+    "international_eligible": true,
+    "international_fees_covered": true,
+    "fee_shortfall": "None. Studentships cover full fees.",
+    "guaranteed_with_admission": false,
+    "separate_competition": false,
+    "evidence": [
+     {
+      "field": "funding",
+      "note": "jobs.ac.uk advert and LSE studentship page: full fees plus annual stipend, all nationalities.",
+      "url": "https://www.jobs.ac.uk/job/DTL974/lse-phd-studentships-for-2027"
+     }
+    ]
+   },
+   "requirements": {
+    "masters_required": true,
+    "masters_grade": {
+     "level": "high_merit",
+     "percent": 68,
+     "compulsory": true,
+     "text": "Media and Communications MPhil/PhD: high merit (68%) in a taught master's and normally a distinction in the dissertation"
+    },
+    "dissertation_distinction_required": true,
+    "current_masters_students_can_apply": true,
+    "notes": "Entry figure for Media and Communications comes from an earlier year's programme page; confirm on the current page. Other departments set their own requirements.",
+    "evidence": [
+     {
+      "field": "masters_grade",
+      "note": "Programme page states the high merit (68%) minimum and normally a dissertation distinction.",
+      "url": "https://www.lse.ac.uk/study-at-lse/Graduate/degree-programmes-2021/MPhilPhD-Media-and-Communications"
+     }
+    ]
+   },
+   "dates": {
+    "academic_deadline": {
+     "local": "2027-05-27T23:59",
+     "tz": "Europe/London",
+     "time_stated": false
+    },
+    "funding_deadline": {
+     "local": "2027-01-13T23:59",
+     "tz": "Europe/London",
+     "time_stated": false
+    },
+    "internal_deadline": {
+     "local": "2026-12-03T23:59",
+     "tz": "Europe/London",
+     "time_stated": false,
+     "label": "Early funding deadline for some departments (check whether yours used it)"
+    },
+    "start": "2027-09-28",
+    "start_text": "September 2027"
+   },
+   "application": {
+    "documents": [
+     "Complete MPhil/PhD application including references by the funding deadline",
+     "Research proposal",
+     "Transcripts"
+    ],
+    "references": "Must be received by the funding deadline",
+    "vacancy_url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
+    "apply_url": "https://www.lse.ac.uk/study-at-lse/Graduate/Available-programmes"
+   },
+   "competitiveness": "Very high.",
+   "verification": {
+    "method": "manual-web",
+    "verified_at": "2026-12-18",
+    "sources": [
+     "https://www.jobs.ac.uk/job/DTL974/lse-phd-studentships-for-2027",
+     "https://www.lse.ac.uk/study-at-lse/Graduate/Available-programmes",
+     "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships"
+    ],
+    "notes": "Early-deadline departments closed on 3 December 2026; Media and Communications may be one of them. Start date shown is the typical late-September LSE start, not a stated date."
+   },
+   "own_project": true,
+   "short": "LSE studentships"
+  },
+  {
+   "id": "cur-eui-phd-2027",
+   "title": "EUI Doctoral Programme in Political and Social Sciences, 2027-28 (EUI Special Doctoral Fellowship route)",
+   "institution": "European University Institute",
+   "department": "Department of Political and Social Sciences",
+   "country": "IT",
+   "city": "Florence",
+   "type": "scholarship",
+   "status": "open",
+   "topics": [
+    "political science",
+    "sociology",
+    "political communication"
+   ],
+   "description": "Four-year funded PhD in Florence. Most grants come from member states and are limited to their nationals; Indian nationals can be considered for the EUI Special Doctoral Fellowship (one per department, the Hannah Arendt fellowship for Political and Social Sciences).",
+   "funding": {
+    "class": "competitive_full_scholarship",
+    "competitive": true,
+    "currency": "EUR",
+    "monthly_amount": 1685,
+    "amount_basis": "EUI Special Doctoral Fellowship monthly grant from 1 January 2027, plus family, travel and insurance allowances",
+    "duration_years": 4,
+    "international_eligible": true,
+    "international_fees_covered": true,
+    "fee_shortfall": "None stated; funded researchers are exempt from tuition fees.",
+    "health_insurance": "Insurance allowance included",
+    "separate_competition": false,
+    "nationality_allowed_note": "India is on the Special Doctoral Fellowship nationality list; EU member states are not.",
+    "evidence": [
+     {
+      "field": "international_eligible",
+      "note": "EUI Special Doctoral Fellowships page lists eligible nationalities including India; four fellowships, one per department; select the programme in the regular application.",
+      "url": "https://www.eui.eu/en/services/academic-service/doctoral-programme/funding-information/eui-special-doctoral-fellowships"
+     }
+    ]
+   },
+   "requirements": {
+    "masters_required": true,
+    "degree_required_by": "date:2027-08-31",
+    "notes": "The master's must be awarded before 31 August 2027. The Cardiff MSc will not be finished by then, so the qualifying degree would be the existing MA.",
+    "evidence": [
+     {
+      "field": "degree_required_by",
+      "note": "Special fellowship page: master's or equivalent required and awarded before 31 August.",
+      "url": "https://www.eui.eu/en/services/academic-service/doctoral-programme/funding-information/eui-special-doctoral-fellowships"
+     }
+    ]
+   },
+   "dates": {
+    "academic_deadline": {
+     "local": "2027-01-15T14:00",
+     "tz": "Europe/Rome",
+     "time_stated": true
+    },
+    "start": "2027-09-01",
+    "start_flexible": false
+   },
+   "application": {
+    "documents": [
+     "Online application with research proposal",
+     "Select 'EUI Special Doctoral Fellowship Programme' under Funding Authorities and state nationality in the justification field"
+    ],
+    "vacancy_url": "https://www.eui.eu/departmentsandcentres/politicalandsocialsciences/doctoralprogramme",
+    "apply_url": "https://eui.eu/phd"
+   },
+   "competitiveness": "Very high: one special fellowship for all eligible nationalities in this department.",
+   "verification": {
+    "method": "manual-web",
+    "verified_at": "2026-12-18",
+    "sources": [
+     "https://www.eui.eu/departmentsandcentres/politicalandsocialsciences/doctoralprogramme",
+     "https://www.eui.eu/en/services/academic-service/doctoral-programme/funding-information/eui-special-doctoral-fellowships"
+    ],
+    "notes": "The department page gives 14:00 CET; another EUI listing shows 23:59 CET. The earlier time is used."
+   },
+   "match_urls": [
+    "https://www.jobs.ac.uk/job/DTD355/phd-scholarships-in-economics-history-law-and-political-and-social-sciences"
+   ],
+   "own_project": true,
+   "short": "EUI PhD"
+  },
+  {
+   "id": "cur-uio-imk-2027",
+   "title": "Two Doctoral Research Fellowships in Media and Communication",
+   "institution": "University of Oslo",
+   "department": "Department of Media and Communication (IMK)",
+   "country": "NO",
+   "city": "Oslo",
+   "type": "salaried",
+   "status": "open",
+   "topics": [
+    "media and communication",
+    "digital media",
+    "political communication"
+   ],
+   "description": "Two three-year salaried fellowships (position code SKO 1017) linked to the department's research groups. Applicants propose their own project.",
+   "funding": {
+    "class": "salaried",
+    "competitive": true,
+    "currency": "NOK",
+    "annual_amount": null,
+    "amount_basis": "Norwegian state salary scale for doctoral research fellows (amount not captured)",
+    "duration_years": 3,
+    "international_eligible": true,
+    "international_fees_covered": true,
+    "fee_shortfall": "None. Norwegian public universities do not charge PhD tuition; fellows are employees.",
+    "benefits": "Norwegian state employment terms, including pension",
+    "evidence": [
+     {
+      "field": "class",
+      "note": "Advert describes full-time fixed-term fellowships (SKO 1017) for three years.",
+      "url": "https://www.icanstudent.com/doctoral-research-fellowships-in-media-and-communication/"
+     }
+    ]
+   },
+   "requirements": {
+    "masters_required": true,
+    "degree_required_by": "application",
+    "total_higher_ed_years_min": 5,
+    "thesis_min_ects": 30,
+    "subject_areas": [
+     "media and communication",
+     "relevant discipline"
+    ],
+    "english": {
+     "text": "Fluent written and oral English",
+     "test_required": null
+    },
+    "notes": "The master's must be completed, with the final grade available, by the application deadline. For an applicant still finishing a master's, only an already completed master's can count.",
+    "evidence": [
+     {
+      "field": "degree_required_by",
+      "note": "Advert summary: master's completed with final evaluation by the deadline; thesis of at least 30 ECTS; five years of higher education.",
+      "url": "https://www.icanstudent.com/doctoral-research-fellowships-in-media-and-communication/"
+     }
+    ]
+   },
+   "dates": {
+    "academic_deadline": {
+     "local": "2027-01-22T23:59",
+     "tz": "Europe/Oslo",
+     "time_stated": false
+    },
+    "start": null,
+    "start_text": "Not stated"
+   },
+   "application": {
+    "documents": [
+     "Application letter",
+     "CV",
+     "Research project proposal",
+     "English language documentation if applicable",
+     "Two or three reference persons"
+    ],
+    "vacancy_url": "https://www.jobbnorge.no/en/available-jobs/job/310425/doctoral-research-fellowships-in-media-and-communication",
+    "apply_url": "https://www.jobbnorge.no/en/available-jobs/job/310425/doctoral-research-fellowships-in-media-and-communication"
+   },
+   "verification": {
+    "method": "manual-web",
+    "verified_at": "2026-12-18",
+    "sources": [
+     "https://www.icanstudent.com/doctoral-research-fellowships-in-media-and-communication/",
+     "https://nordmedianetwork.org/latest/vacant-positions/doctoral-research-fellowships-in-media-and-communication"
+    ],
+    "notes": "Read through a listing that links to the official Jobbnorge advert; the Jobbnorge page itself could not be opened from here. Check salary and start date there."
+   },
+   "match_urls": [
+    "https://nordmedianetwork.org/latest/vacant-positions/doctoral-research-fellowships-in-media-and-communication"
+   ],
+   "own_project": true,
+   "short": "Oslo media PhD"
+  },
+  {
+   "id": "cur-ku-comm-2027",
+   "title": "PhD scholarships at the Department of Communication, Faculty of Humanities",
+   "institution": "University of Copenhagen",
+   "department": "Department of Communication (sections include Media Studies; Information, Technology and Connections; Tracking and Society)",
+   "country": "DK",
+   "city": "Copenhagen",
+   "type": "salaried",
+   "status": "open",
+   "topics": [
+    "media studies",
+    "information science",
+    "digital society"
+   ],
+   "description": "Three-year salaried PhD scholarships across the department's research sections, with an open call for project proposals. The department funds only small research costs (up to DKK 15,000 over the PhD).",
+   "funding": {
+    "class": "salaried",
+    "competitive": true,
+    "currency": "DKK",
+    "monthly_amount": 31242,
+    "amount_basis": "Starting salary in the previous call, plus 18.07% pension contribution",
+    "duration_years": 3,
+    "international_eligible": true,
+    "international_fees_covered": true,
+    "fee_shortfall": "None. PhD fellows are employees.",
+    "research_expenses": "Up to DKK 15,000 for the whole PhD, only in special circumstances",
+    "benefits": "Pension contribution of 18.07%; work duties of 840 hours",
+    "evidence": [
+     {
+      "field": "monthly_amount",
+      "note": "Previous call (deadline Feb 2026): about DKK 31,242 a month plus pension; terms from the state agreement.",
+      "url": "https://www.jobindex.dk/jobannonce/r13520163/phd-scholarships-at-the-department-of-communication-faculty-of-humanities-university-of-copenhagen"
+     }
+    ]
+   },
+   "requirements": {
+    "masters_required": true,
+    "degree_required_by": "start",
+    "notes": "Foreign degrees must be equivalent to a Danish two-year master's (or a three-year bachelor's plus assessed master's-level qualifications). Grades are assessed but no minimum is stated. High-level academic English required.",
+    "english": {
+     "text": "High-level written and spoken academic English",
+     "test_required": null
+    },
+    "evidence": [
+     {
+      "field": "masters_required",
+      "note": "Previous call: foreign degree must match a Danish two-year master's; assessed by the Danish agency.",
+      "url": "https://www.jobindex.dk/jobannonce/r13520163/phd-scholarships-at-the-department-of-communication-faculty-of-humanities-university-of-copenhagen"
+     }
+    ]
+   },
+   "dates": {
+    "academic_deadline": {
+     "local": "2027-01-24T23:59",
+     "tz": "Europe/Copenhagen",
+     "time_stated": false
+    },
+    "start": "2027-09-01",
+    "start_text": "Previous call: 1 September or as soon as possible after",
+    "start_flexible": true
+   },
+   "application": {
+    "documents": [
+     "CV (max two pages)",
+     "Cover letter (max 1,200 characters) naming a research environment",
+     "Diplomas, transcripts and grading scale",
+     "Project abstract (max 1,200 characters)",
+     "Project description (max 12,000 characters excluding bibliography)"
+    ],
+    "vacancy_url": "https://ecrea.eu/page-18206/13806776",
+    "apply_url": "https://ecrea.eu/page-18206/13806776"
+   },
+   "verification": {
+    "method": "manual-web",
+    "verified_at": "2026-12-18",
+    "sources": [
+     "https://ecrea.eu/page-18206/13806776",
+     "https://www.jobindex.dk/jobannonce/r13520163/phd-scholarships-at-the-department-of-communication-faculty-of-humanities-university-of-copenhagen"
+    ],
+    "notes": "Partly verified. The 24 January 2027 deadline comes from the ECREA listing found by GlobalOpp Radar on 10 Dec 2026. Salary, documents and start terms are from the previous call. Open the University of Copenhagen job portal to confirm."
+   },
+   "match_urls": [
+    "https://ecrea.eu/page-18206/13806776"
+   ],
+   "own_project": true,
+   "short": "Copenhagen communication PhD"
+  },
+  {
+   "id": "cur-lund-kom-2027",
+   "title": "Doctoral student in Media and Communication Studies (children and digital media)",
+   "institution": "Lund University",
+   "department": "Department of Communication",
+   "country": "SE",
+   "city": "Lund",
+   "type": "salaried",
+   "status": "open",
+   "topics": [
+    "media and communication",
+    "digital media",
+    "children and digital media"
+   ],
+   "description": "Salaried four-year doctoral studentship at Lund's Department of Communication, which covers media and communication studies, strategic communication and journalism with an emphasis on digital communication.",
+   "funding": {
+    "class": "salaried",
+    "currency": "SEK",
+    "annual_amount": null,
+    "amount_basis": "Swedish doctoral studentship salary scale (amount not captured)",
+    "duration_years": 4,
+    "international_eligible": true,
+    "international_fees_covered": true,
+    "fee_shortfall": "None. Doctoral students in Sweden are employees and pay no tuition."
+   },
+   "requirements": {
+    "masters_required": null,
+    "notes": "Swedish entry rules usually ask for a second-cycle degree (or 240 credits with 60 at advanced level) plus subject credits in media and communication or equivalent. Check this advert's own wording.",
+    "evidence": []
+   },
+   "dates": {
+    "academic_deadline": {
+     "local": "2027-02-28T23:59",
+     "tz": "Europe/Stockholm",
+     "time_stated": false
+    },
+    "start": null
+   },
+   "application": {
+    "documents": [
+     "See advert"
+    ],
+    "vacancy_url": "https://nordmedianetwork.org/latest/vacant-positions/doctoral-student-in-media-and-communication-children-and-digital-media",
+    "apply_url": null
+   },
+   "verification": {
+    "method": "manual-web",
+    "verified_at": "2026-12-18",
+    "sources": [
+     "https://nordmedianetwork.org/latest/vacant-positions/doctoral-student-in-media-and-communication-children-and-digital-media",
+     "https://se.linkedin.com/in/alessandra-sossini"
+    ],
+    "notes": "Partly verified: deadline from the department's announcement and the NordMedia listing. Entry requirements and start date not yet read from the Varbi advert."
+   },
+   "match_urls": [
+    "https://nordmedianetwork.org/latest/vacant-positions/doctoral-student-in-media-and-communication-children-and-digital-media"
+   ],
+   "short": "Lund communication PhD"
+  },
+  {
+   "id": "cur-fwo-fr-2027",
+   "title": "FWO PhD Fellowship Fundamental Research, 2027 call",
+   "institution": "Research Foundation Flanders (FWO), hosted at a Flemish university",
+   "department": "Any discipline; needs a supervisor (promotor) at a Flemish university such as VUB, Ghent, Antwerp or KU Leuven",
+   "country": "BE",
+   "city": "Brussels",
+   "type": "scholarship",
+   "status": "open",
+   "topics": [
+    "open topic",
+    "media and communication",
+    "digital society"
+   ],
+   "description": "Individual fellowship for an independent fundamental research project at a Flemish university. The supervisor co-prepares the application and writes a scored recommendation.",
+   "funding": {
+    "class": "competitive_full_scholarship",
+    "competitive": true,
+    "currency": "EUR",
+    "monthly_amount": 2700,
+    "amount_basis": "Starting grant at zero seniority (September 2026 index), plus EUR 3,720 bench fee a year",
+    "duration_years": 4,
+    "international_eligible": true,
+    "international_fees_covered": true,
+    "fee_shortfall": "None expected; check the host university's enrolment fee.",
+    "research_expenses": "EUR 3,720 bench fee a year",
+    "separate_competition": true,
+    "restrictions": "No nationality restriction is mentioned in the summaries read; confirm in the FWO regulations.",
+    "evidence": [
+     {
+      "field": "monthly_amount",
+      "note": "Summaries of the 2027 call: EUR 2,700 a month starting grant, EUR 3,720 bench fee, three or four years.",
+      "url": "https://grantsby.eu/grants/fwo-phd-fellowship-fundamental-research-2027-03"
+     }
+    ]
+   },
+   "requirements": {
+    "masters_required": true,
+    "max_years_since_masters": 2,
+    "current_masters_students_can_apply": null,
+    "notes": "Master's normally awarded no more than two years before the deadline (secondary summary). Maximum two applications in total. Interviews for shortlisted candidates in late August to September 2027.",
+    "evidence": [
+     {
+      "field": "max_years_since_masters",
+      "note": "Secondary summary of eligibility; read the FWO regulations before applying.",
+      "url": "https://scholarshipsforafricans.com/scholarships/fwo-phd-fellowship-fundamental-research-2027"
+     }
+    ]
+   },
+   "dates": {
+    "opens": "2026-12-03",
+    "funding_deadline": {
+     "local": "2027-03-01T17:00",
+     "tz": "Europe/Brussels",
+     "time_stated": true
+    },
+    "start": "2027-10-01",
+    "start_text": "Fellowships usually start on 1 October or 1 November after the call",
+    "start_flexible": true,
+    "interviews": "Invitations 29 June 2027; interviews 26 August to 30 September 2027"
+   },
+   "application": {
+    "documents": [
+     "FWO e-portal application prepared with the promotor",
+     "Promotor's scored recommendation letter",
+     "Research project description"
+    ],
+    "supervisor_contact_required": true,
+    "vacancy_url": "https://fwo.be/en/support-programmes/all-calls/phd/phd-fellowship-fundamental-research",
+    "apply_url": "https://fwo.be/en/support-programmes/all-calls/phd/phd-fellowship-fundamental-research"
+   },
+   "competitiveness": "High; panel ranking plus interview.",
+   "verification": {
+    "method": "manual-web",
+    "verified_at": "2026-12-18",
+    "sources": [
+     "https://fwo.be/en/support-programmes/all-calls/phd/phd-fellowship-fundamental-research",
+     "https://www.uhasselt.be/nl/oproepen-onderzoek",
+     "https://grantsby.eu/grants/fwo-phd-fellowship-fundamental-research-2027-03"
+    ],
+    "notes": "Deadline 1 March 2027 17:00 CET confirmed by a university research office listing and grant databases; start terms not confirmed."
+   },
+   "own_project": true,
+   "short": "FWO fellowship"
+  },
+  {
+   "id": "cur-uea-ahrc-dla-2027",
+   "title": "AHRC Doctoral Landscape Awards, 2027/28",
+   "institution": "University of East Anglia",
+   "department": "Faculty of Arts and Humanities",
+   "country": "GB",
+   "city": "Norwich",
+   "type": "studentship",
+   "status": "open",
+   "topics": [
+    "arts and humanities",
+    "media"
+   ],
+   "description": "Three fully funded AHRC studentships for a four-year PhD starting October 2027, open to students worldwide.",
+   "funding": {
+    "class": "fully_funded_international",
+    "competitive": true,
+    "currency": "GBP",
+    "annual_amount": 21805,
+    "amount_basis": "UKRI minimum stipend 2026/27 (rate assumed from UKRI; check the advert)",
+    "duration_years": 4,
+    "international_eligible": true,
+    "international_fees_covered": true,
+    "fee_shortfall": "Advert says fully funded for students worldwide."
+   },
+   "requirements": {
+    "notes": "Entry requirements not captured.",
+    "evidence": []
+   },
+   "dates": {
+    "academic_deadline": {
+     "local": "2027-02-08T23:59",
+     "tz": "Europe/London",
+     "time_stated": true
+    },
+    "start": "2027-10-01"
+   },
+   "application": {
+    "vacancy_url": "https://www.uea.ac.uk/course/phd-doctorate/phd-ahrc-doctoral-landscape-awards",
+    "apply_url": "https://www.uea.ac.uk/course/phd-doctorate/phd-ahrc-doctoral-landscape-awards"
+   },
+   "verification": {
+    "method": "manual-web",
+    "verified_at": "2026-12-18",
+    "sources": [
+     "https://www.uea.ac.uk/course/phd-doctorate/phd-ahrc-doctoral-landscape-awards"
+    ],
+    "notes": "Deadline stated as midnight UK time on 8 February 2027."
+   },
+   "own_project": true,
+   "short": "UEA AHRC DLA"
+  },
+  {
+   "id": "cur-shu-ahrc-dla-2027",
+   "title": "AHRC Doctoral Landscape Awards, October 2027",
+   "institution": "Sheffield Hallam University",
+   "department": "Arts and humanities, including Creative Technologies",
+   "country": "GB",
+   "city": "Sheffield",
+   "type": "studentship",
+   "status": "open",
+   "topics": [
+    "creative technologies",
+    "arts and humanities"
+   ],
+   "description": "Three AHRC-funded PhD studentships starting October 2027.",
+   "funding": {
+    "class": "unconfirmed",
+    "currency": "GBP",
+    "annual_amount": null,
+    "amount_basis": "Fees and stipend listed; international eligibility not captured",
+    "international_eligible": null,
+    "international_fees_covered": null
+   },
+   "requirements": {
+    "notes": "Students who have already started a PhD are not eligible.",
+    "evidence": []
+   },
+   "dates": {
+    "academic_deadline": {
+     "local": "2027-01-21T17:00",
+     "tz": "Europe/London",
+     "time_stated": true
+    },
+    "start": "2027-10-01"
+   },
+   "application": {
+    "vacancy_url": "https://www.shu.ac.uk/research/degrees/phd-scholarships/ahrc-doctoral-landscape-awards",
+    "apply_url": "https://www.shu.ac.uk/research/degrees/phd-scholarships/ahrc-doctoral-landscape-awards"
+   },
+   "verification": {
+    "method": "manual-web",
+    "verified_at": "2026-12-18",
+    "sources": [
+     "https://www.shu.ac.uk/research/degrees/phd-scholarships/ahrc-doctoral-landscape-awards"
+    ],
+    "notes": "Funding details and international eligibility not captured."
+   },
+   "own_project": true,
+   "short": "Sheffield Hallam AHRC DLA"
+  },
+  {
+   "id": "cur-dcu-empower-2027",
+   "title": "Research Ireland Empower PhD scholarships at DCU, September 2027",
+   "institution": "Dublin City University",
+   "department": "Several areas of research strength",
+   "country": "IE",
+   "city": "Dublin",
+   "type": "scholarship",
+   "status": "open",
+   "topics": [
+    "open across DCU research areas"
+   ],
+   "description": "DCU is accepting applications for PhD scholarships starting September 2027, funded by the new Research Ireland Empower programme. Scholars must live in Ireland full time for the four years.",
+   "funding": {
+    "class": "unconfirmed",
+    "currency": "EUR",
+    "annual_amount": null,
+    "international_eligible": null,
+    "international_fees_covered": null,
+    "duration_years": 4
+   },
+   "requirements": {
+    "notes": "Not captured. Check whether the School of Communications is one of the areas.",
+    "evidence": []
+   },
+   "dates": {
+    "academic_deadline": null,
+    "start": "2027-09-01"
+   },
+   "application": {
+    "vacancy_url": "https://www.dcu.ie/empower-signup",
+    "apply_url": "https://www.dcu.ie/empower-signup"
+   },
+   "verification": {
+    "method": "manual-web",
+    "verified_at": "2026-12-18",
+    "sources": [
+     "https://www.dcu.ie/empower-signup",
+     "https://www.dcu.ie/research/high-level-terms-conditions"
+    ],
+    "notes": "Deadline and eligibility not captured."
+   },
+   "short": "DCU Empower"
+  }
+ ]
+}

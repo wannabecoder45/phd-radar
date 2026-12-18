@@ -1,0 +1,264 @@
+# Universities with communication, journalism, media, political science, sociology, information science
+# or AI-and-society research. PhD Radar resolves each name to its official website through the ROR API,
+# finds the vacancy page, and harvests doctoral links that match your topics. Nothing here is a fixed URL,
+# so no address is guessed; failures show up on the Source Health page with the reason.
+# Institutions already covered by a verified feed (Lund, Uppsala, Stockholm, Copenhagen, Oslo, Helsinki,
+# Amsterdam, Utrecht, Groningen and others) are left out to avoid double monitoring.
+# US and Canadian PhD admissions run through programme applications, not vacancy pages, so they are
+# tracked as annual competitions instead (curated/competitions.json).
+defaults: {category: university, adapter: auto_discover, schedule: daily, status_hint: discovery}
+sources:
+  # United Kingdom
+  - {name: "London School of Economics and Political Science", country: GB, aliases: ["LSE", "London School of Economics"]}
+  - {name: "University of Oxford", country: GB}
+  - {name: "University College London", country: GB, aliases: ["UCL"]}
+  - {name: "City St George's, University of London", country: GB}
+  - {name: "Goldsmiths, University of London", country: GB}
+  - {name: "Queen Mary University of London", country: GB}
+  - {name: "Royal Holloway, University of London", country: GB}
+  - {name: "University of Westminster", country: GB}
+  - {name: "Birkbeck, University of London", country: GB}
+  - {name: "SOAS University of London", country: GB}
+  - {name: "University of Sheffield", country: GB}
+  - {name: "University of Manchester", country: GB}
+  - {name: "University of Liverpool", country: GB}
+  - {name: "Lancaster University", country: GB}
+  - {name: "Loughborough University", country: GB}
+  - {name: "University of Leicester", country: GB}
+  - {name: "University of Birmingham", country: GB}
+  - {name: "Birmingham City University", country: GB}
+  - {name: "University of Warwick", country: GB}
+  - {name: "Coventry University", country: GB}
+  - {name: "University of Bristol", country: GB}
+  - {name: "University of Bath", country: GB}
+  - {name: "University of Exeter", country: GB}
+  - {name: "University of Sussex", country: GB}
+  - {name: "University of Kent", country: GB, aliases: ["LASE (University of Kent)"]}
+  - {name: "University of East Anglia", country: GB}
+  - {name: "University of Essex", country: GB}
+  - {name: "Bournemouth University", country: GB}
+  - {name: "University of Glasgow", country: GB}
+  - {name: "University of Edinburgh", country: GB}
+  - {name: "University of Stirling", country: GB}
+  - {name: "University of Strathclyde", country: GB}
+  - {name: "Edinburgh Napier University", country: GB}
+  - {name: "Ulster University", country: GB}
+  - {name: "Queen's University Belfast", country: GB}
+  - {name: "Newcastle University", country: GB}
+  - {name: "Northumbria University", country: GB}
+  - {name: "Durham University", country: GB}
+  - {name: "University of Surrey", country: GB}
+  - {name: "Brunel University of London", country: GB}
+  - {name: "University of Huddersfield", country: GB}
+  - {name: "University of Salford", country: GB}
+  - {name: "Manchester Metropolitan University", country: GB}
+  - {name: "Aberystwyth University", country: GB}
+  - {name: "Bangor University", country: GB}
+  - {name: "University of South Wales", country: GB}
+  # Netherlands
+  - {name: "Leiden University", country: NL}
+  - {name: "Tilburg University", country: NL}
+  - {name: "Maastricht University", country: NL}
+  - {name: "Wageningen University & Research", country: NL}
+  - {name: "Delft University of Technology", country: NL}
+  - {name: "Eindhoven University of Technology", country: NL}
+  # Belgium
+  - {name: "KU Leuven", country: BE, aliases: ["Katholieke Universiteit Leuven"]}
+  - {name: "Ghent University", country: BE}
+  - {name: "University of Antwerp", country: BE}
+  - {name: "Vrije Universiteit Brussel", country: BE}
+  - {name: "Université libre de Bruxelles", country: BE}
+  - {name: "UCLouvain", country: BE}
+  - {name: "University of Liège", country: BE}
+  - {name: "Hasselt University", country: BE}
+  # Germany
+  - {name: "Ludwig Maximilian University of Munich", country: DE, aliases: ["LMU Munich", "LMU München", "Ludwig-Maximilians-Universität München"]}
+  - {name: "Technical University of Munich", country: DE, aliases: ["TUM", "TU München"]}
+  - {name: "University of Hamburg", country: DE}
+  - {name: "Free University of Berlin", country: DE, aliases: ["Freie Universität Berlin", "FU Berlin"]}
+  - {name: "Humboldt University of Berlin", country: DE, aliases: ["Humboldt-Universität zu Berlin", "HU Berlin"]}
+  - {name: "Technische Universität Berlin", country: DE}
+  - {name: "University of Mannheim", country: DE}
+  - {name: "University of Bremen", country: DE}
+  - {name: "University of Münster", country: DE}
+  - {name: "University of Hohenheim", country: DE}
+  - {name: "TU Dortmund University", country: DE}
+  - {name: "Johannes Gutenberg University Mainz", country: DE}
+  - {name: "Leipzig University", country: DE}
+  - {name: "Heinrich Heine University Düsseldorf", country: DE}
+  - {name: "University of Cologne", country: DE}
+  - {name: "University of Konstanz", country: DE}
+  - {name: "Goethe University Frankfurt", country: DE}
+  - {name: "University of Bamberg", country: DE}
+  - {name: "Friedrich-Alexander-Universität Erlangen-Nürnberg", country: DE}
+  - {name: "Technische Universität Ilmenau", country: DE}
+  - {name: "University of Erfurt", country: DE}
+  - {name: "University of Passau", country: DE}
+  - {name: "Ruhr University Bochum", country: DE}
+  - {name: "University of Duisburg-Essen", country: DE}
+  - {name: "University of Göttingen", country: DE}
+  - {name: "Heidelberg University", country: DE}
+  - {name: "University of Tübingen", country: DE}
+  - {name: "Karlsruhe Institute of Technology", country: DE}
+  - {name: "Bielefeld University", country: DE}
+  - {name: "European University Viadrina", country: DE}
+  - {name: "University of Stuttgart", country: DE}
+  # Sweden
+  - {name: "University of Gothenburg", country: SE}
+  - {name: "Södertörn University", country: SE}
+  - {name: "Malmö University", country: SE}
+  - {name: "Linnaeus University", country: SE}
+  - {name: "Chalmers University of Technology", country: SE}
+  - {name: "Mälardalen University", country: SE}
+  - {name: "Halmstad University", country: SE}
+  - {name: "Luleå University of Technology", country: SE}
+  # Denmark
+  - {name: "University of Southern Denmark", country: DK}
+  - {name: "Roskilde University", country: DK}
+  - {name: "Aalborg University", country: DK}
+  - {name: "IT University of Copenhagen", country: DK}
+  - {name: "Copenhagen Business School", country: DK}
+  - {name: "Technical University of Denmark", country: DK, aliases: ["DTU"]}
+  # Norway (most Norwegian employers are also covered by the Jobbnorge API)
+  - {name: "University of Bergen", country: NO}
+  - {name: "OsloMet – Oslo Metropolitan University", country: NO}
+  - {name: "University of Stavanger", country: NO}
+  - {name: "UiT The Arctic University of Norway", country: NO}
+  - {name: "Volda University College", country: NO}
+  - {name: "Kristiania University College", country: NO}
+  - {name: "BI Norwegian Business School", country: NO}
+  - {name: "University of Agder", country: NO}
+  - {name: "Nord University", country: NO}
+  - {name: "University of South-Eastern Norway", country: NO}
+  # Finland
+  - {name: "University of Jyväskylä", country: FI}
+  - {name: "University of Turku", country: FI}
+  - {name: "Åbo Akademi University", country: FI}
+  - {name: "University of Eastern Finland", country: FI}
+  - {name: "University of Oulu", country: FI}
+  - {name: "LUT University", country: FI}
+  - {name: "Hanken School of Economics", country: FI}
+  # Switzerland
+  - {name: "University of Zurich", country: CH, aliases: ["Universität Zürich", "UZH"]}
+  - {name: "University of Lucerne", country: CH}
+  - {name: "University of Bern", country: CH}
+  - {name: "University of Basel", country: CH}
+  - {name: "University of Geneva", country: CH}
+  - {name: "University of Lausanne", country: CH}
+  - {name: "University of Fribourg", country: CH}
+  - {name: "Università della Svizzera italiana", country: CH}
+  - {name: "University of St. Gallen", country: CH}
+  - {name: "University of Neuchâtel", country: CH}
+  - {name: "ZHAW Zurich University of Applied Sciences", country: CH}
+  # Austria
+  - {name: "University of Salzburg", country: AT}
+  - {name: "University of Klagenfurt", country: AT}
+  - {name: "University of Innsbruck", country: AT}
+  - {name: "University of Graz", country: AT}
+  - {name: "Vienna University of Economics and Business", country: AT}
+  - {name: "TU Wien", country: AT}
+  - {name: "Johannes Kepler University Linz", country: AT}
+  # Ireland
+  - {name: "University College Dublin", country: IE}
+  - {name: "Trinity College Dublin", country: IE, aliases: ["TCD"]}
+  - {name: "University of Galway", country: IE}
+  - {name: "University College Cork", country: IE}
+  - {name: "Maynooth University", country: IE}
+  - {name: "University of Limerick", country: IE}
+  # France
+  - {name: "Sciences Po", country: FR}
+  - {name: "Université Paris Cité", country: FR}
+  - {name: "Sorbonne Université", country: FR}
+  - {name: "Université Paris 1 Panthéon-Sorbonne", country: FR}
+  - {name: "Université Paris-Panthéon-Assas", country: FR}
+  - {name: "Université Grenoble Alpes", country: FR}
+  - {name: "Université de Lille", country: FR}
+  - {name: "Aix-Marseille Université", country: FR}
+  - {name: "Université de Strasbourg", country: FR}
+  - {name: "Université Côte d'Azur", country: FR}
+  - {name: "École des hautes études en sciences sociales", country: FR}
+  - {name: "Institut Polytechnique de Paris", country: FR}
+  # Luxembourg
+  - {name: "University of Luxembourg", country: LU}
+  # Spain
+  - {name: "Pompeu Fabra University", country: ES}
+  - {name: "Autonomous University of Barcelona", country: ES}
+  - {name: "University of Barcelona", country: ES}
+  - {name: "Universitat Oberta de Catalunya", country: ES}
+  - {name: "Complutense University of Madrid", country: ES}
+  - {name: "Charles III University of Madrid", country: ES}
+  - {name: "University of Navarra", country: ES}
+  - {name: "University of Valencia", country: ES}
+  - {name: "University of Granada", country: ES}
+  - {name: "University of Santiago de Compostela", country: ES}
+  - {name: "Rey Juan Carlos University", country: ES}
+  - {name: "University of Málaga", country: ES}
+  # Portugal
+  - {name: "University of Lisbon", country: PT}
+  - {name: "NOVA University Lisbon", country: PT}
+  - {name: "University of Porto", country: PT}
+  - {name: "University of Coimbra", country: PT}
+  - {name: "University of Minho", country: PT}
+  - {name: "ISCTE – University Institute of Lisbon", country: PT}
+  - {name: "Catholic University of Portugal", country: PT}
+  # Italy
+  - {name: "University of Milan", country: IT}
+  - {name: "University of Bologna", country: IT}
+  - {name: "Sapienza University of Rome", country: IT}
+  - {name: "University of Turin", country: IT}
+  - {name: "Bocconi University", country: IT}
+  - {name: "Scuola Normale Superiore", country: IT}
+  - {name: "University of Florence", country: IT}
+  - {name: "University of Padua", country: IT}
+  - {name: "LUISS Guido Carli University", country: IT}
+  - {name: "Ca' Foscari University of Venice", country: IT}
+  - {name: "University of Trento", country: IT}
+  - {name: "IULM University", country: IT}
+  - {name: "University of Pisa", country: IT}
+  # Estonia and Czechia
+  - {name: "University of Tartu", country: EE}
+  - {name: "Tallinn University", country: EE}
+  - {name: "Tallinn University of Technology", country: EE}
+  - {name: "Charles University", country: CZ}
+  - {name: "Masaryk University", country: CZ}
+  - {name: "Czech Technical University in Prague", country: CZ}
+  # Other European countries
+  - {name: "University of Warsaw", country: PL}
+  - {name: "Jagiellonian University", country: PL}
+  - {name: "SWPS University", country: PL}
+  - {name: "University of Ljubljana", country: SI}
+  - {name: "University of Iceland", country: IS}
+  - {name: "National and Kapodistrian University of Athens", country: GR}
+  - {name: "Aristotle University of Thessaloniki", country: GR}
+  - {name: "Vilnius University", country: LT}
+  - {name: "University of Latvia", country: LV}
+  - {name: "Babeș-Bolyai University", country: RO}
+  - {name: "University of Zagreb", country: HR}
+  - {name: "Corvinus University of Budapest", country: HU}
+  - {name: "University of Malta", country: MT}
+  - {name: "University of Cyprus", country: CY}
+  - {name: "Comenius University Bratislava", country: SK}
+  # Australia, New Zealand, Singapore (scholarships are often advertised on university job boards)
+  - {name: "University of Melbourne", country: AU}
+  - {name: "University of Sydney", country: AU}
+  - {name: "Australian National University", country: AU}
+  - {name: "University of Queensland", country: AU}
+  - {name: "Queensland University of Technology", country: AU}
+  - {name: "RMIT University", country: AU}
+  - {name: "Monash University", country: AU}
+  - {name: "University of Technology Sydney", country: AU}
+  - {name: "University of Canberra", country: AU}
+  - {name: "Western Sydney University", country: AU}
+  - {name: "La Trobe University", country: AU}
+  - {name: "Deakin University", country: AU}
+  - {name: "Macquarie University", country: AU}
+  - {name: "Swinburne University of Technology", country: AU}
+  - {name: "University of Auckland", country: NZ}
+  - {name: "Victoria University of Wellington", country: NZ}
+  - {name: "University of Otago", country: NZ}
+  - {name: "University of Canterbury", country: NZ}
+  - {name: "Auckland University of Technology", country: NZ}
+  - {name: "Massey University", country: NZ}
+  - {name: "National University of Singapore", country: SG}
+  - {name: "Nanyang Technological University", country: SG}
+  - {name: "Singapore Management University", country: SG}

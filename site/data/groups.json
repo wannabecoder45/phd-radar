@@ -1,0 +1,383 @@
+{
+ "generated_at": "2026-12-18T01:32:05Z",
+ "count": 20,
+ "items": [
+  {
+   "id": "grp-uva-aim4dem",
+   "name": "AI, Media and Democracy Lab",
+   "institution": "University of Amsterdam",
+   "country": "NL",
+   "url": "https://www.aim4dem.nl/",
+   "people": [
+    "Claes de Vreese",
+    "Natali Helberger",
+    "Hannes Cools"
+   ],
+   "topics": [
+    "ai and journalism",
+    "ai governance",
+    "political communication"
+   ],
+   "recruitment_evidence": null,
+   "verification": "seed",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-vu-ccs",
+   "name": "Computational communication science at VU Amsterdam",
+   "institution": "Vrije Universiteit Amsterdam",
+   "country": "NL",
+   "url": null,
+   "people": [
+    "Wouter van Atteveldt"
+   ],
+   "topics": [
+    "computational communication",
+    "automated content analysis",
+    "journalism"
+   ],
+   "recruitment_evidence": null,
+   "verification": "seed",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-rug-cmjs",
+   "name": "Centre for Media and Journalism Studies",
+   "institution": "University of Groningen",
+   "country": "NL",
+   "url": null,
+   "people": [
+    "Marcel Broersma"
+   ],
+   "topics": [
+    "journalism studies",
+    "digital journalism"
+   ],
+   "recruitment_evidence": null,
+   "verification": "seed",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-univie-comm",
+   "name": "Department of Communication",
+   "institution": "University of Vienna",
+   "country": "AT",
+   "url": "https://vds-sosci.univie.ac.at/de/admission/open-positions/",
+   "people": [
+    "Hajo Boomgaarden",
+    "Sophie Lecheler"
+   ],
+   "topics": [
+    "computational communication",
+    "political communication",
+    "journalism studies"
+   ],
+   "recruitment_evidence": "Predoc positions advertised in 2025 and 2026, including two at the Journalism Studies Center (deadline May 2026); the university-wide SSH call in March 2026.",
+   "verification": "verified",
+   "verified_at": "2026-12-18",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-oslomet-djrg",
+   "name": "Digital Journalism Research Group",
+   "institution": "OsloMet, Oslo Metropolitan University",
+   "country": "NO",
+   "url": "https://www.oslomet.no/en/work/job-openings/phd-fellowship-positions-in-journalism-and-media-studies",
+   "people": [
+    "Oscar Westlund",
+    "Steen Steensen",
+    "Bente Kalsnes"
+   ],
+   "topics": [
+    "digital journalism",
+    "platforms",
+    "misinformation"
+   ],
+   "recruitment_evidence": "OsloMet has advertised PhD fellowship positions in journalism and media studies.",
+   "verification": "seed",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-uio-imk",
+   "name": "Department of Media and Communication (IMK)",
+   "institution": "University of Oslo",
+   "country": "NO",
+   "url": "https://www.jobbnorge.no/en/available-jobs/job/310425/doctoral-research-fellowships-in-media-and-communication",
+   "people": [],
+   "topics": [
+    "media and communication",
+    "digital media"
+   ],
+   "recruitment_evidence": "Two doctoral research fellowships open, deadline 22 January 2027.",
+   "verification": "verified",
+   "verified_at": "2026-12-18",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-au-datalab",
+   "name": "DATALAB, Center for Digital Social Research",
+   "institution": "Aarhus University",
+   "country": "DK",
+   "url": "https://datalab.au.dk/",
+   "people": [
+    "Anja Bechmann"
+   ],
+   "topics": [
+    "platforms",
+    "misinformation",
+    "digital social research"
+   ],
+   "recruitment_evidence": null,
+   "verification": "seed",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-au-media-pay4play",
+   "name": "Media Studies (PAY4PLAY ERC project)",
+   "institution": "Aarhus University",
+   "country": "DK",
+   "url": "https://cc.au.dk/en/news-and-events/news/single-news/artikel/forskningsprojekt-om-digitale-platformes-onlinefaellesskaber",
+   "people": [
+    "Blake Hallinan"
+   ],
+   "topics": [
+    "platform monetisation",
+    "creator economy"
+   ],
+   "recruitment_evidence": "New ERC Starting Grant; recruitment predicted, not announced.",
+   "verification": "verified",
+   "verified_at": "2026-12-18",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-ku-comm",
+   "name": "Department of Communication",
+   "institution": "University of Copenhagen",
+   "country": "DK",
+   "url": "https://ecrea.eu/page-18206/13806776",
+   "people": [],
+   "topics": [
+    "media studies",
+    "information and technology",
+    "tracking and society"
+   ],
+   "recruitment_evidence": "Annual PhD scholarship calls (February 2026; January 2027).",
+   "verification": "verified",
+   "verified_at": "2026-12-18",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-dcu-fujo",
+   "name": "FuJo, Institute for Future Media, Democracy and Society",
+   "institution": "Dublin City University",
+   "country": "IE",
+   "url": "https://www.dcu.ie/communications/phd-programme.shtml",
+   "people": [
+    "Eileen Culloty",
+    "Jane Suiter"
+   ],
+   "topics": [
+    "misinformation",
+    "democracy",
+    "journalism"
+   ],
+   "recruitment_evidence": "School of Communications runs annual PhD scholarship calls.",
+   "verification": "seed",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-uzh-ikmz",
+   "name": "Department of Communication and Media Research (IKMZ)",
+   "institution": "University of Zurich",
+   "country": "CH",
+   "url": null,
+   "people": [
+    "Frank Esser"
+   ],
+   "topics": [
+    "political communication",
+    "journalism"
+   ],
+   "recruitment_evidence": "UZH hosts the new ERC project HIDDENPOL from January 2027.",
+   "verification": "seed",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-vub-smit",
+   "name": "imec-SMIT",
+   "institution": "Vrije Universiteit Brussel",
+   "country": "BE",
+   "url": null,
+   "people": [
+    "Ike Picone"
+   ],
+   "topics": [
+    "news use",
+    "digital media",
+    "media innovation"
+   ],
+   "recruitment_evidence": null,
+   "verification": "seed",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-lmu-ifkw",
+   "name": "Department of Media and Communication",
+   "institution": "LMU Munich",
+   "country": "DE",
+   "url": null,
+   "people": [
+    "Neil Thurman"
+   ],
+   "topics": [
+    "automated journalism",
+    "algorithmic news"
+   ],
+   "recruitment_evidence": null,
+   "verification": "seed",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-wzb-gorwa",
+   "name": "ALIGNING-AI (ERC project)",
+   "institution": "WZB Berlin Social Science Center",
+   "country": "DE",
+   "url": "https://erc.europa.eu/system/files/2026-09/erc-2026-stg-results-sh.pdf",
+   "people": [
+    "Robert Gorwa"
+   ],
+   "topics": [
+    "ai governance",
+    "platform governance"
+   ],
+   "recruitment_evidence": "New ERC Starting Grant; recruitment predicted, not announced.",
+   "verification": "verified",
+   "verified_at": "2026-12-18",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-lse-mediacomm",
+   "name": "Department of Media and Communications",
+   "institution": "London School of Economics",
+   "country": "GB",
+   "url": "https://www.lse.ac.uk/study-at-lse/graduate/mphilphd-media-and-communications",
+   "people": [],
+   "topics": [
+    "media and communications",
+    "technology and rights"
+   ],
+   "recruitment_evidence": "LSE PhD Studentships 2027.",
+   "verification": "verified",
+   "verified_at": "2026-12-18",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-cardiff-jomec",
+   "name": "School of Journalism, Media and Culture (JOMEC)",
+   "institution": "Cardiff University",
+   "country": "GB",
+   "url": "https://www.cardiff.ac.uk/journalism-media-and-culture",
+   "people": [
+    "Tom Allbeson"
+   ],
+   "topics": [
+    "journalism",
+    "political communication",
+    "media"
+   ],
+   "recruitment_evidence": "Part of the Cardiff AHRC Doctoral Landscape Award (deadline 8 January 2027) and the WGSSS pathway.",
+   "verification": "verified",
+   "verified_at": "2026-12-18",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-cardiff-djl",
+   "name": "Data Justice Lab",
+   "institution": "Cardiff University",
+   "country": "GB",
+   "url": "https://datajusticelab.org/",
+   "people": [],
+   "topics": [
+    "data justice",
+    "algorithmic accountability"
+   ],
+   "recruitment_evidence": null,
+   "verification": "seed",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-gold-mcc",
+   "name": "Department of Media, Communications and Cultural Studies",
+   "institution": "Goldsmiths, University of London",
+   "country": "GB",
+   "url": null,
+   "people": [
+    "Omega Douglas",
+    "Nate Tkacz"
+   ],
+   "topics": [
+    "media",
+    "digital culture",
+    "technology"
+   ],
+   "recruitment_evidence": "SENSS ESRC studentships (next round expected late 2027).",
+   "verification": "seed",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-sheffield-journalism",
+   "name": "Department of Journalism Studies",
+   "institution": "University of Sheffield",
+   "country": "GB",
+   "url": null,
+   "people": [
+    "Dani Madrid-Morales"
+   ],
+   "topics": [
+    "journalism",
+    "misinformation",
+    "global media"
+   ],
+   "recruitment_evidence": "White Rose DTP studentships.",
+   "verification": "seed",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  },
+  {
+   "id": "grp-lund-kom",
+   "name": "Department of Communication",
+   "institution": "Lund University",
+   "country": "SE",
+   "url": "https://www.iko.lu.se/en/research/doctoral-studies",
+   "people": [],
+   "topics": [
+    "media and communication",
+    "digital communication",
+    "journalism"
+   ],
+   "recruitment_evidence": "Doctoral student post open, deadline 28 February 2027.",
+   "verification": "verified",
+   "verified_at": "2026-12-18",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z"
+  }
+ ]
+}

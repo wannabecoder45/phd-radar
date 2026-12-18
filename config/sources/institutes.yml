@@ -1,0 +1,29 @@
+# Research institutes and labs. auto_discover finds the vacancy page from the homepage and then
+# harvests doctoral links. Addresses are believed correct but were not opened from the build workspace.
+defaults: {category: institute, adapter: auto_discover, schedule: daily, status_hint: unverified_url}
+sources:
+  - {id: weizenbaum, name: "Weizenbaum Institute for the Networked Society", country: DE, url: "https://www.weizenbaum-institut.de/en/"}
+  - {id: hiig, name: "Alexander von Humboldt Institute for Internet and Society (HIIG)", country: DE, url: "https://www.hiig.de/en/"}
+  - {id: leibniz-hbi, name: "Leibniz Institute for Media Research, Hans-Bredow-Institut", country: DE, url: "https://leibniz-hbi.de/en/"}
+  - {id: wzb, name: "WZB Berlin Social Science Center", country: DE, url: "https://wzb.eu/en"}
+  - {id: gesis, name: "GESIS Leibniz Institute for the Social Sciences", country: DE, url: "https://www.gesis.org/en/"}
+  - {id: mpib, name: "Max Planck Institute for Human Development", country: DE, url: "https://www.mpib-berlin.mpg.de/en"}
+  - {id: hertie, name: "Hertie School", country: DE, url: "https://www.hertie-school.org/en/"}
+  - {id: cais, name: "Center for Advanced Internet Studies (CAIS)", country: DE, url: "https://www.cais-research.de/en/"}
+  - {id: bidt, name: "Bavarian Research Institute for Digital Transformation (bidt)", country: DE, url: "https://www.bidt.digital/en/"}
+  - {id: einstein-digital-future, name: "Einstein Center Digital Future", country: DE, url: "https://www.digital-future.berlin/en/"}
+  - {id: csh-vienna, name: "Complexity Science Hub Vienna", country: AT, url: "https://csh.ac.at/"}
+  - {id: oeaw, name: "Austrian Academy of Sciences", country: AT, url: "https://www.oeaw.ac.at/en/"}
+  - {id: ceu, name: "Central European University", country: AT, url: "https://www.ceu.edu/"}
+  - {id: cnrs-emploi, name: "CNRS jobs (doctoral contracts)", country: FR, url: "https://emploi.cnrs.fr/"}
+  - {id: sciencespo-medialab, name: "Sciences Po medialab", country: FR, url: "https://medialab.sciencespo.fr/en/"}
+  - {id: uzh-dsi, name: "UZH Digital Society Initiative", country: CH, url: "https://www.dsi.uzh.ch/en.html"}
+  - {id: aim4dem, name: "AI, Media and Democracy Lab", country: NL, url: "https://www.aim4dem.nl/"}
+  - {id: dcu-fujo, name: "DCU FuJo Institute for Future Media, Democracy and Society", country: IE, url: "https://fujomedia.eu/"}
+  - {id: sodas, name: "Copenhagen Center for Social Data Science (SODAS)", country: DK, url: "https://sodas.ku.dk/"}
+  - {id: au-datalab, name: "Aarhus University DATALAB", country: DK, url: "https://datalab.au.dk/"}
+  - {id: mediafutures, name: "MediaFutures (University of Bergen)", country: NO, url: "https://mediafutures.no/"}
+  - {id: wasp-hs, name: "WASP-HS (AI, Autonomous Systems and Software, Humanities and Society)", country: SE, url: "https://wasp-hs.org/"}
+  - {id: data-justice-lab, name: "Data Justice Lab", country: GB, url: "https://datajusticelab.org/"}
+  - {id: eui-site, name: "European University Institute", country: IT, url: "https://www.eui.eu/"}
+  - {id: imec-smit, name: "imec-SMIT (VUB)", country: BE, url: "https://smit.research.vub.be/"}

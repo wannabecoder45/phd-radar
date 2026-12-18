@@ -1,0 +1,35 @@
+name: Tests
+
+on:
+  push:
+    paths-ignore:
+      - "site/data/**"
+      - "history/**"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: pip install -r requirements-dev.txt
+      - name: Python tests (offline; no network needed)
+        run: python -m pytest -q
+      - name: JavaScript tests
+        run: node --test tests/js/*.test.js
+      - name: Lint the workflow files
+        run: pip install actionlint-py && actionlint
+      - name: Privacy guard
+        run: python scripts/privacy_guard.py

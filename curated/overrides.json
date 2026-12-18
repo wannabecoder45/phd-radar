@@ -1,0 +1,35 @@
+{
+ "_readme": "Corrections applied to automated records. 'match' is a piece of the record's link (or set match_title). Use this when an advert has no machine-readable deadline but you know the round has closed, or to add a note. Each correction needs a reason.",
+ "items": [
+  {
+   "match": "jobs.ac.uk/job/DTO491",
+   "status": "closed",
+   "note": "The WGSSS 2027 round closed in December 2026 (Swansea studentship deadline 6 December 2026). The next round is expected in late 2027.",
+   "competition_id": "comp-wgsss-2028"
+  },
+  {
+   "match": "jobs.ac.uk/job/DTR725",
+   "status": "closed",
+   "note": "Part of the WGSSS 2027 round, which closed in December 2026.",
+   "competition_id": "comp-wgsss-2028"
+  },
+  {
+   "match": "jobs.ac.uk/job/DTL966",
+   "status": "closed",
+   "note": "Part of the WGSSS 2027 round, which closed in December 2026.",
+   "competition_id": "comp-wgsss-2028"
+  },
+  {
+   "match": "jobs.ac.uk/job/DTC580",
+   "status": "closed",
+   "note": "The SENSS 2027 round closed on 11 December 2026. The next round is expected in late 2027.",
+   "competition_id": "comp-senss-2028"
+  },
+  {
+   "match": "jobs.ac.uk/job/DTE678",
+   "status": "closed",
+   "note": "Part of the SENSS 2027 round, which closed on 11 December 2026.",
+   "competition_id": "comp-senss-2028"
+  }
+ ]
+}

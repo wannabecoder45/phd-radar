@@ -1,0 +1,26 @@
+{
+ "schema": "phd-radar-profile/1",
+ "_readme": "A fictional example showing the shape of a profile. Your real profile never goes in the repository: import it in the website under Settings (it stays in your browser) and, for alert digests, store it as the RADAR_PROFILE_JSON secret.",
+ "name": "Example Applicant",
+ "nationality": "IN",
+ "age": 30,
+ "current_country": "GB",
+ "residence_history": [{"country": "IN", "from": "1996-01", "to": "2026-08"}, {"country": "GB", "from": "2026-09", "to": null}],
+ "uk_fee_status": "international",
+ "languages": [{"language": "English", "level": "fluent"}],
+ "degrees": [
+  {"level": "bachelor", "subject": "Political Science", "institution": "Example University", "country": "IN", "completed": true, "grade_text": "60%", "grade_percent": 60, "uk_equivalent": null},
+  {"level": "master", "subject": "Journalism", "institution": "Example Institute", "country": "IN", "completed": true, "grade_text": "7.0/10 CGPA", "grade_cgpa": 7.0, "thesis": true, "ects": null, "uk_equivalent": null},
+  {"level": "master", "subject": "Data Journalism", "institution": "Example UK University", "country": "GB", "completed": false, "expected_completion": "2027-09-30", "interim_marks": [70], "research_methods": true, "taught_in_english": true}
+ ],
+ "subject_keywords": ["journalism", "media", "political science", "data journalism"],
+ "experience_years": 5,
+ "experience_areas": ["journalism", "data journalism"],
+ "employers": ["Example News"],
+ "skills": ["python", "data analysis"],
+ "portfolio": "https://example.org",
+ "dissertation": "An example dissertation topic.",
+ "earliest_start": "2027-10-01",
+ "institution_evidence": [],
+ "equivalence_evidence": []
+}

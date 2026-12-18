@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhD Radar</title>
+<meta name="description" content="Funded PhD discovery, eligibility checks and application tracking.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="PhD Radar: new and changed opportunities" href="data/feed.xml">
+<link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+<script>
+  try { var t = localStorage.getItem('phd-radar:theme'); if (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark'; document.documentElement.dataset.theme = t || 'light'; } catch (e) { /* storage blocked */ }
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="app">
+  <header class="topbar">
+    <button class="menu-btn" type="button" data-action="menu" aria-controls="nav" aria-label="Show sections">Menu</button>
+    <a class="brand" href="#/overview"><span class="brand-mark" aria-hidden="true"></span>PhD Radar</a>
+    <label class="search"><span class="visually-hidden">Search opportunities (press / to focus)</span><input id="q" type="search" placeholder="Search titles, universities, topics" autocomplete="off" spellcheck="false"></label>
+    <span id="data-stamp" class="stamp" aria-live="polite"></span>
+    <button id="theme-btn" class="icon-btn" type="button" data-action="theme" aria-label="Switch to dark theme"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><circle cx="9" cy="9" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 2a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button>
+  </header>
+  <nav id="nav" class="nav" aria-label="Sections">
+    <p class="nav-group">Find</p>
+    <a href="#/overview">Overview</a>
+    <a href="#/apply">Apply now <span class="nav-count" data-count="apply"></span></a>
+    <a href="#/funded">Fully funded PhDs <span class="nav-count" data-count="funded"></span></a>
+    <a href="#/salaried">Salaried PhDs <span class="nav-count" data-count="salaried"></span></a>
+    <a href="#/all">All opportunities <span class="nav-count" data-count="all"></span></a>
+    <a href="#/upcoming">Upcoming</a>
+    <p class="nav-group">Plan</p>
+    <a href="#/eligibility">Eligibility checker</a>
+    <a href="#/tracker">Application tracker <span class="nav-count" data-count="tracker"></span></a>
+    <a href="#/calendar">Deadline calendar</a>
+    <a href="#/funding">Funding comparison</a>
+    <a href="#/saved">Saved <span class="nav-count" data-count="saved"></span></a>
+    <p class="nav-group">Watch</p>
+    <a href="#/grants">Research grants <span class="nav-count" data-count="grants"></span></a>
+    <a href="#/supervisors">Supervisors</a>
+    <a href="#/groups">Research groups</a>
+    <a href="#/countries">Country explorer</a>
+    <p class="nav-group">System</p>
+    <a href="#/sources">Source health</a>
+    <a href="#/archive">Archive</a>
+    <a href="#/settings">Settings and private data</a>
+    <p class="nav-foot">Personal data stays in this browser. The public site holds no profile, notes or contacts.</p>
+  </nav>
+  <main id="main" tabindex="-1"><p class="empty">Loading PhD Radar…</p></main>
+</div>
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg-head"><h2 id="dlg-title"></h2><button type="button" class="icon-btn" data-action="dlg-close" aria-label="Close">×</button></div>
+  <div id="dlg-body"></div>
+</dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px">PhD Radar needs JavaScript to show opportunities. The raw data is in <a href="data/opportunities.json">data/opportunities.json</a>.</p></noscript>
+<script src="assets/engine.js"></script>
+<script src="assets/charts.js"></script>
+<script src="assets/store.js"></script>
+<script src="assets/exporters.js"></script>
+<script src="assets/drafts.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

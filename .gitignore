@@ -1,0 +1,21 @@
+# Personal and private data: never commit
+private/*
+!private/README.md
+*.private.json
+profile*.json
+!config/profile.example.json
+backups/
+.env
+.env.*
+# Caches and local build output
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+
+# run outputs
+*.log
+validation.json
+/dist/

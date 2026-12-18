@@ -1,0 +1,214 @@
+{
+ "generated_at": "2026-12-18T01:32:05Z",
+ "count": 6,
+ "items": [
+  {
+   "id": "grant-erc-aligning-ai",
+   "acronym": "ALIGNING-AI",
+   "title": "Governing Generative AI from the Inside and Out: The Politics and Practices of AI 'Alignment'",
+   "pi": "Robert Gorwa",
+   "institution": "WZB Berlin Social Science Center",
+   "country": "DE",
+   "funder": "European Research Council",
+   "scheme": "Starting Grant 2026 (panel SH2)",
+   "currency": "EUR",
+   "award_date": "2026-09",
+   "topics": [
+    "ai governance",
+    "platform governance",
+    "technology policy"
+   ],
+   "recruitment": {
+    "status": "predicted",
+    "evidence": null,
+    "window": {
+     "from": "2027-01",
+     "to": "2028-07"
+    },
+    "basis": "ERC teams are usually built during the first 18 months of the grant. Start date not known, so the window is estimated from the award date.",
+    "next_check": "2027-01-01"
+   },
+   "source_url": "https://erc.europa.eu/system/files/2026-09/erc-2026-stg-results-sh.pdf",
+   "notes": "Listed in the ERC 2026 Starting Grant results for social sciences and humanities.",
+   "source_ids": [
+    "curated-research"
+   ],
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z",
+   "relevance": 20.0
+  },
+  {
+   "id": "grant-erc-pay4play",
+   "acronym": "PAY4PLAY",
+   "title": "Entrepreneurial Organizing in the Platform Society",
+   "pi": "Blake Hallinan",
+   "institution": "Aarhus University, Media Studies",
+   "country": "DK",
+   "funder": "European Research Council",
+   "scheme": "Starting Grant",
+   "amount": 1500000,
+   "currency": "EUR",
+   "topics": [
+    "platform governance",
+    "creator economy",
+    "monetisation",
+    "media economics"
+   ],
+   "recruitment": {
+    "status": "predicted",
+    "evidence": null,
+    "window": {
+     "from": "2026-12",
+     "to": "2028-06"
+    },
+    "basis": "ERC teams are usually built during the first 18 months of the grant. Start date not known, so the window is estimated from the award date.",
+    "next_check": "2026-12-25"
+   },
+   "source_url": "https://cc.au.dk/en/news-and-events/news/single-news/artikel/forskningsprojekt-om-digitale-platformes-onlinefaellesskaber",
+   "notes": "Studies pay-for-play: how creators combine payments with social interaction on platforms. Close to questions about paid access and monetisation.",
+   "source_ids": [
+    "curated-research"
+   ],
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z",
+   "relevance": 14.5
+  },
+  {
+   "id": "grant-erc-hiddenpol",
+   "acronym": "HIDDENPOL",
+   "title": "The Hidden Politics of Everyday Media: A New Framework for Political Learning",
+   "institution": "University of Zurich",
+   "country": "CH",
+   "funder": "European Research Council",
+   "scheme": "Starting Grant 2026 (ERC-2026-STG)",
+   "amount": 2321462,
+   "currency": "EUR",
+   "award_date": "2026-09",
+   "start": "2027-01-01",
+   "duration_months": 60,
+   "topics": [
+    "political communication",
+    "computational communication",
+    "media effects"
+   ],
+   "recruitment": {
+    "status": "predicted",
+    "evidence": null,
+    "window": {
+     "from": "2027-01",
+     "to": "2028-07"
+    },
+    "basis": "ERC teams are usually built during the first 18 months of the grant.",
+    "next_check": "2027-01-01"
+   },
+   "source_url": "https://cordis.europa.eu/project/id/101296845",
+   "notes": "Measures political content in everyday media (entertainment, lifestyle, influencers) with large-scale computational analysis, plus surveys and experiments in the Netherlands, Spain and the US. The PI is not named on CORDIS; check the ERC results list.",
+   "source_ids": [
+    "curated-research"
+   ],
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z",
+   "relevance": 10.0
+  },
+  {
+   "id": "grant-erc-exgage",
+   "acronym": "EXGAGE",
+   "title": "Media Engagement with Extreme Political Actors",
+   "pi": "Florian Foos",
+   "institution": "London School of Economics, Department of Government",
+   "country": "GB",
+   "funder": "European Research Council",
+   "scheme": "Consolidator Grant (announced 10 December 2026)",
+   "currency": "EUR",
+   "award_date": "2026-12",
+   "topics": [
+    "political communication",
+    "journalism",
+    "news media"
+   ],
+   "recruitment": {
+    "status": "predicted",
+    "evidence": null,
+    "window": {
+     "from": "2027-04",
+     "to": "2028-10"
+    },
+    "basis": "ERC teams are usually built during the first 18 months of the grant. Start date not known, so the window is estimated from the award date.",
+    "next_check": "2027-01-17"
+   },
+   "source_url": "https://www.lse.ac.uk/news/lse-academics-awarded-european-research-council-consolidator-grants",
+   "source_ids": [
+    "curated-research"
+   ],
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z",
+   "relevance": 10.0
+  },
+  {
+   "id": "grant-erc-southampton-ai-authoritarianism",
+   "title": "AI and authoritarian politics (project title not captured)",
+   "pi": "Thomas Dekeyser",
+   "institution": "University of Southampton",
+   "country": "GB",
+   "funder": "European Research Council",
+   "scheme": "Starting Grant 2026",
+   "currency": "EUR",
+   "award_date": "2026-09",
+   "topics": [
+    "ai governance",
+    "ai and politics"
+   ],
+   "recruitment": {
+    "status": "predicted",
+    "evidence": null,
+    "window": {
+     "from": "2027-01",
+     "to": "2028-07"
+    },
+    "basis": "ERC teams are usually built during the first 18 months of the grant. Start date not known, so the window is estimated from the award date.",
+    "next_check": "2027-01-01"
+   },
+   "source_url": "https://www.southampton.ac.uk/news/2026/09/from-ai-authoritarianism-to-melting-glaciers-eu-grants-launch-new-research-projects.page",
+   "source_ids": [
+    "curated-research"
+   ],
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z",
+   "relevance": 5.0
+  },
+  {
+   "id": "grant-erc-compound",
+   "acronym": "COMPOUND",
+   "title": "Compound Exposure: How the Green and AI Transitions Reshape Politics in Advanced Economies",
+   "pi": "Liam Beiser-McGrath",
+   "institution": "London School of Economics, Department of Social Policy",
+   "country": "GB",
+   "funder": "European Research Council",
+   "scheme": "Consolidator Grant (announced 10 December 2026)",
+   "currency": "EUR",
+   "award_date": "2026-12",
+   "topics": [
+    "technology policy",
+    "political behaviour",
+    "ai and society"
+   ],
+   "recruitment": {
+    "status": "predicted",
+    "evidence": null,
+    "window": {
+     "from": "2027-04",
+     "to": "2028-10"
+    },
+    "basis": "ERC teams are usually built during the first 18 months of the grant. Start date not known, so the window is estimated from the award date.",
+    "next_check": "2027-01-17"
+   },
+   "source_url": "https://www.lse.ac.uk/news/lse-academics-awarded-european-research-council-consolidator-grants",
+   "source_ids": [
+    "curated-research"
+   ],
+   "first_seen": "2026-12-18T01:32:05Z",
+   "last_seen": "2026-12-18T01:32:05Z",
+   "relevance": 5.0
+  }
+ ]
+}
