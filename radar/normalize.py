@@ -26,6 +26,9 @@ OPEN_COMPETITION = re.compile(
     r"(\besrc\b|\bahrc\b|\bdtp\b|doctoral training|doctoral landscape|landscape award|\bdla\b|graduate school for the social sciences|"
     r"studentships? in (?:the )?(?:arts|humanities|social sciences?)|social sciences?|\bpolitics\b|political (?:science|sciences|and social)|"
     r"international relations|sociology|media studies|communication studies|journalism|humanities)", re.I)
+# Bump when the relevance or filtering rules change: the next run then re-reads every advert in full,
+# so records kept under older rules are checked again.
+RULES_VERSION = "2026-12-18.2"
 FUNDED_WORDS = re.compile(r"(fully[- ]funded|studentships?|scholarships?|stipend|funded|bursar)", re.I)
 # Titles naming a field outside the brief, even inside an AHRC or ESRC scheme.
 OFF_TOPIC_TITLE = re.compile(r"\b(?:epsrc|bbsrc|nerc|mrc|stfc|engineering|physical sciences|architect\w*|education|nursing|health|medic\w*|"

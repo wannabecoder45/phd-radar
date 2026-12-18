@@ -18,7 +18,7 @@ from .discover import candidates as discover_candidates, link_recruitment, updat
 from .grants import enrich_grants
 from .health import SourceRun, due, outcome_for_merge, update_health
 from .http import FetchError, PoliteFetcher, describe_error
-from .normalize import apply_overrides, from_curated, from_grant, from_raw
+from .normalize import RULES_VERSION, apply_overrides, from_curated, from_grant, from_raw
 from .sources import load_registry, summary as registry_summary
 from .store import DegradedRun, guard_counts, load_items, merge_opportunities, merge_simple, snapshot, write_dataset
 from .supervisors import prepare as prepare_supervisors
@@ -121,6 +121,9 @@ def run(mode: str = "refresh", *, offline: bool | None = None, only: list[str] |
                             min_delay=float(os.environ.get("RADAR_MIN_DELAY", "3")))
     seen = {canonical_url((r.get("application") or {}).get("vacancy_url")) for r in existing_opps + archive}
     seen |= {canonical_url((r.get("application") or {}).get("discovered_url")) for r in existing_opps if (r.get("application") or {}).get("discovered_url")}
+    rules_changed = prev_meta.get("rules_version") != RULES_VERSION and not offline
+    if rules_changed:
+        seen = set()  # re-read every advert once under the new rules
     ctx = Context(now=now, fetcher=fetcher, topics=topics, seen_urls=seen, discovery=discovery, watch=watch_state,
                   contact=config.contact(), log=log, root=config.ROOT)
     adapters = adapter_registry()
@@ -143,7 +146,7 @@ def run(mode: str = "refresh", *, offline: bool | None = None, only: list[str] |
     # Local records (hand-checked research) always go first.
     selected.sort(key=lambda src: (src.get("adapter") not in ("curated", "ecb"),
                                    (health_rows.get(src["id"]) or {}).get("last_run") or "", src["id"]))
-    log.info("run_start", mode=mode, offline=offline, selected=len(selected), registry=len(registry),
+    log.info("run_start", mode=mode, offline=offline, selected=len(selected), registry=len(registry), rules_changed=rules_changed,
              budget_min=round(time_budget_seconds(mode) / 60))
 
     results: list[tuple[dict, SourceRun, AdapterResult | None]] = []
@@ -274,6 +277,7 @@ def run(mode: str = "refresh", *, offline: bool | None = None, only: list[str] |
     meta_counts = _counts(active, archive, grants_all, supervisors_all, groups_all, competitions_all, now)
     meta = {
         "generated_at": iso(now), "mode": mode, "tracking_since": prev_meta.get("tracking_since") or iso(now),
+        "rules_version": RULES_VERSION if (rules_changed and not degraded) or prev_meta.get("rules_version") == RULES_VERSION else prev_meta.get("rules_version"),
         "pipeline_version": PIPELINE_VERSION, "offline": offline, "degraded": degraded,
         "last_success_at": iso(now) if any_ok else prev_meta.get("last_success_at"),
         "last_curated_merge_at": iso(now),
