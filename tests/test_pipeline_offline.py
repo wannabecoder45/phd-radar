@@ -49,3 +49,16 @@ def test_corrupt_previous_data_is_not_replaced_by_nothing(project_copy):
     data = json.loads(path.read_text())
     assert len(data["items"]) >= 12
     assert len(data["items"]) >= len(json.loads(good)["items"]) - 5
+
+
+def test_sources_past_the_time_budget_are_skipped_not_failed():
+    from datetime import datetime, timezone
+
+    from radar.adapters import Context
+    from radar.pipeline import run_source, time_budget_seconds
+
+    ctx = Context(now=datetime(2026, 12, 18, tzinfo=timezone.utc), fetcher=None, topics={})
+    called = []
+    run, result = run_source({"id": "s", "adapter": "x"}, ctx, {"x": lambda s, c: called.append(1)}, deadline=0.0)
+    assert run.status == "skipped" and result is None and not called
+    assert time_budget_seconds("refresh") < 55 * 60 and time_budget_seconds("deep") < 150 * 60

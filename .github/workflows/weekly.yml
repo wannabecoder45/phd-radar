@@ -20,7 +20,7 @@ jobs:
     timeout-minutes: 150
     env:
       PYTHONUNBUFFERED: "1"
-      RADAR_CONTACT: ${{ vars.RADAR_CONTACT }}
+      RADAR_CONTACT: ${{ vars.RADAR_CONTACT || format('https://github.com/{0}', github.repository_owner) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

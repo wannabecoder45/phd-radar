@@ -25,7 +25,7 @@ jobs:
     env:
       PYTHONUNBUFFERED: "1"
       # A public way to reach you, sent in the User-Agent so site owners can ask the bot to stop.
-      RADAR_CONTACT: ${{ vars.RADAR_CONTACT }}
+      RADAR_CONTACT: ${{ vars.RADAR_CONTACT || format('https://github.com/{0}', github.repository_owner) }}
     steps:
       - uses: actions/checkout@v4
 

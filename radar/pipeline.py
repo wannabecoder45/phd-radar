@@ -36,8 +36,11 @@ def next_refresh(now: datetime) -> datetime:
     return candidate
 
 
-def run_source(src: dict, ctx: Context, adapters: dict) -> tuple[SourceRun, AdapterResult | None]:
+def run_source(src: dict, ctx: Context, adapters: dict, deadline: float | None = None) -> tuple[SourceRun, AdapterResult | None]:
     started = time.monotonic()
+    if deadline is not None and started > deadline:
+        # Out of time for this run: the source stays due and runs first next time.
+        return SourceRun(src["id"], "skipped", notes=["time budget reached"]), None
     fn = adapters[src["adapter"]]
     try:
         result = fn(src, ctx)
@@ -83,10 +86,22 @@ def rss_feed(items: list[dict], now: datetime, site_url: str = "") -> str:
     return "\n".join(parts)
 
 
+def time_budget_seconds(mode: str) -> float:
+    """How long a run may start new sources: RADAR_TIME_BUDGET_MIN, else 38 minutes (refresh) or 120 (deep).
+    Workflows stop jobs at 55 and 150 minutes, so a run always has time left to merge and write its data."""
+    raw = os.environ.get("RADAR_TIME_BUDGET_MIN", "").strip()
+    try:
+        minutes = float(raw) if raw else (120.0 if mode == "deep" else 38.0)
+    except ValueError:
+        minutes = 120.0 if mode == "deep" else 38.0
+    return max(1.0, minutes) * 60
+
+
 def run(mode: str = "refresh", *, offline: bool | None = None, only: list[str] | None = None, force: bool = False,
         now: datetime | None = None, max_workers: int = 6, log: Log | None = None, write: bool = True) -> dict:
     log = log or Log()
     started = time.monotonic()
+    deadline = started + time_budget_seconds(mode)
     now = now or now_utc()
     offline = config.offline() if offline is None else offline
     registry = load_registry()
@@ -124,11 +139,16 @@ def run(mode: str = "refresh", *, offline: bool | None = None, only: list[str] |
             runs.append(SourceRun(src["id"], "skipped"))
             continue
         selected.append(src)
-    log.info("run_start", mode=mode, offline=offline, selected=len(selected), registry=len(registry))
+    # Oldest first, so that when time runs short every source still gets its turn over a few runs.
+    # Local records (hand-checked research) always go first.
+    selected.sort(key=lambda src: (src.get("adapter") not in ("curated", "ecb"),
+                                   (health_rows.get(src["id"]) or {}).get("last_run") or "", src["id"]))
+    log.info("run_start", mode=mode, offline=offline, selected=len(selected), registry=len(registry),
+             budget_min=round(time_budget_seconds(mode) / 60))
 
     results: list[tuple[dict, SourceRun, AdapterResult | None]] = []
     with ThreadPoolExecutor(max_workers=max_workers) as pool:
-        futures = {pool.submit(run_source, src, ctx, adapters): src for src in selected}
+        futures = {pool.submit(run_source, src, ctx, adapters, deadline): src for src in selected}
         for fut in as_completed(futures):
             src = futures[fut]
             source_run, result = fut.result()

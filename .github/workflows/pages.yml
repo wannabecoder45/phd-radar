@@ -23,10 +23,10 @@ concurrency:
 
 jobs:
   deploy:
-    # GitHub Pages needs a public repository on the free plan. While the repository is private this job is skipped;
-    # use Cloudflare Pages instead (see DEPLOYMENT.md), or make the repository public.
+    # GitHub Pages needs a public repository on the free plan, so this job is skipped while the repository is private.
+    # With GitHub Pro (free for students), set the repository variable DEPLOY_PAGES to true to deploy from a private one.
     if: >-
-      github.event.repository.private == false &&
+      (github.event.repository.private == false || vars.DEPLOY_PAGES == 'true') &&
       (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     environment:
