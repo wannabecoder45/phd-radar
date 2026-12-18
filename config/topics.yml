@@ -23,7 +23,7 @@ tier2:
   computational social science: ['computational social science', 'social data science']
   digital sociology: ['digital sociology', 'sociology of (?:the )?digital']
   digital democracy: ['digital democracy', 'democracy', 'democratic']
-  social media analytics: ['social media', 'online platforms?', 'platforms?']
+  social media analytics: ['social media (?:analytics|research|data|platforms?|use|content|discourse)', 'online platforms?', 'digital platforms?', 'platform (?:economy|society|companies|work|labou?r|studies|power)']
   media economics: ['media economics', 'media business', 'media management', 'media markets?']
   technology policy: ['technology policy', 'tech policy', 'digital policy', 'internet governance']
   data justice: ['data justice', 'datafication', 'surveillance']
@@ -39,8 +39,8 @@ tier2:
   communication and media: ['communication science', 'media studies', 'media and communication', 'communication studies', 'mass communication']
 
 dissertation:
-  ai companies and products: ['ai compan(?:y|ies)', 'generative ai', 'chatgpt', 'large language models?', '\bllms?\b', 'ai products?', 'ai tools?']
-  paid access and pricing: ['subscriptions?', 'paid access', 'paywalls?', 'pricing', 'monetis', 'monetiz', 'usage limits?', 'freemium', 'tiers?']
+  ai companies and products: ['ai compan(?:y|ies)', 'generative ai (?:and|in|for) (?:society|news|media|journalism|the public|democracy)', 'chatgpt', 'ai products?', 'ai tools? (?:in|for) (?:news|journalism|media)']
+  paid access and pricing: ['subscription (?:models?|economy|services|tiers?|journalism|news)', 'paid access', 'paywalls?', 'ai pricing', 'pricing of (?:ai|digital|online|news)', 'monetis', 'monetiz', 'usage limits?', 'freemium']
   corporate claims and coverage: ['press releases?', 'corporate communication', 'public relations', 'tech(?:nology)? journalism', 'tech(?:nology)? reporting', 'news sources?', 'sourcing']
   transparency and terms: ['terms of service', 'transparency', 'disclosure', 'platform economics']
 
@@ -56,3 +56,8 @@ experience_signals: ['journalis', 'newsroom', 'news organi', 'editorial', 'repor
 
 # Minimum relevance (0-30 scale) for an automated record to be kept in the public feed.
 min_relevance: 5
+
+# Groups whose words also turn up in page menus and footers ("follow us on social media"). A match in these
+# counts only when the title or a tier-1 group also matches.
+weak_groups: ['social media analytics', 'digital democracy', 'political behaviour', 'internet research', 'ai companies and products',
+              'paid access and pricing', 'transparency and terms', 'corporate claims and coverage', 'digital regulation', 'ai ethics']

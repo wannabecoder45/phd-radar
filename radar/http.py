@@ -194,7 +194,10 @@ class PoliteFetcher:
 
     # -- fetching ------------------------------------------------------
     def get(self, url: str, *, params: dict | None = None, headers: dict | None = None, method: str = "GET",
-            json_body: Any = None, use_cache: bool = True, check_robots: bool = True) -> FetchResult:
+            json_body: Any = None, use_cache: bool = True, check_robots: bool = True,
+            timeout: float | None = None, max_bytes: int | None = None) -> FetchResult:
+        """timeout and max_bytes override the fetcher's defaults for one request (slow APIs, large feeds)."""
+        timeout = float(timeout or self.timeout)
         if self.offline:
             raise FetchError("offline", "offline mode: network requests are disabled", url=url)
         prepared = requests.Request(method, url, params=params).prepare()
@@ -222,9 +225,9 @@ class PoliteFetcher:
                 started = self.clock()
                 try:
                     resp = self.session.request(method, full_url, headers=req_headers, json=json_body,
-                                                timeout=self.timeout, allow_redirects=True, stream=True)
+                                                timeout=timeout, allow_redirects=True, stream=True)
                 except requests.Timeout:
-                    last_error = FetchError("timeout", f"no response within {self.timeout:.0f}s", url=full_url)
+                    last_error = FetchError("timeout", f"no response within {timeout:.0f}s", url=full_url)
                     resp = None
                 except requests.RequestException as exc:
                     last_error = FetchError("network", f"connection failed ({type(exc).__name__})", url=full_url)
@@ -243,7 +246,7 @@ class PoliteFetcher:
                 self._backoff(attempt, resp.headers.get("Retry-After"))
                 continue
 
-            text = self._read(resp, full_url)
+            text = self._read(resp, full_url, max_bytes or self.max_bytes)
             lowered = text[:6000].lower()
             mitigated = (resp.headers.get("cf-mitigated") or "").lower() == "challenge"
             if mitigated or (status in (401, 403, 503) and any(m in lowered for m in BLOCK_MARKERS)):
@@ -261,7 +264,8 @@ class PoliteFetcher:
         assert last_error is not None
         raise last_error
 
-    def _read(self, resp: Any, url: str) -> str:
+    def _read(self, resp: Any, url: str, limit: int | None = None) -> str:
+        limit = int(limit or self.max_bytes)
         chunks: list[bytes] = []
         size = 0
         iterator = getattr(resp, "iter_content", None)
@@ -271,8 +275,8 @@ class PoliteFetcher:
             if not chunk:
                 continue
             size += len(chunk)
-            if size > self.max_bytes:
-                raise FetchError("too_large", f"response larger than {self.max_bytes} bytes", url=url)
+            if size > limit:
+                raise FetchError("too_large", f"response larger than {limit} bytes", url=url)
             chunks.append(chunk)
         raw = b"".join(chunks)
         encoding = getattr(resp, "encoding", None) or "utf-8"

@@ -26,6 +26,7 @@
     if (n === -1) return 'yesterday';
     return n > 0 ? 'in ' + n + ' days' : Math.abs(n) + ' days ago';
   }
+  function clip(text, n) { text = String(text || ''); return text.length > n ? text.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : text; }
   function sentence(s) { s = String(s || '').toLowerCase(); return s.charAt(0).toUpperCase() + s.slice(1); }
   function money(amount, cur) {
     if (amount == null) return 'Not captured';
@@ -306,18 +307,30 @@
     const q = query();
     const contactsByName = {};
     Object.values(state.contacts).forEach((c) => { contactsByName[(c.supervisor_id || '') || ''] = c; contactsByName[String(c.name || '').toLowerCase()] = c; });
-    const list = items('supervisors').filter((s) => !q || [s.name, s.institution, (s.interests || []).join(' '), s.group].join(' ').toLowerCase().includes(q));
+    const f = filtersFor('supervisors');
+    if (f.fit === undefined) { f.fit = '50'; }
+    const all = items('supervisors');
+    const fitOf = (s) => (s.compatibility || {}).score || 0;
+    const list = all.filter((s) => (!q || [s.name, s.institution, (s.interests || []).join(' '), s.group].join(' ').toLowerCase().includes(q)) &&
+      (s.verification !== 'openalex' || fitOf(s) >= +(f.fit || 0)) && (!f.country || s.country === f.country))
+      .sort((a, b) => (a.verification === 'openalex') - (b.verification === 'openalex') || fitOf(b) - fitOf(a) || a.name.localeCompare(b.name));
+    const sc = Array.from(new Set(all.map((s) => s.country).filter(Boolean))).sort((a, b) => countryName(a).localeCompare(countryName(b)));
+    const opt = (v, l, cur) => '<option value="' + esc(v) + '"' + (String(cur) === String(v) ? ' selected' : '') + '>' + esc(l) + '</option>';
+    const filterForm = '<form class="filters" data-filters="supervisors"><label>Minimum fit for researchers found automatically<select name="fit">' +
+      ['0', '30', '50', '70', '90'].map((v) => opt(v, v === '0' ? 'Show all' : v + ' or more', f.fit)).join('') + '</select></label>' +
+      '<label>Country<select name="country">' + opt('', 'All countries', f.country || '') + sc.map((c) => opt(c, countryName(c), f.country || '')).join('') + '</select></label></form>' +
+      '<p class="count small muted">' + list.length + ' of ' + all.length + ' shown. People from your own lists come first; others were found through recent publications (OpenAlex) and are sorted by fit.</p>';
     const extra = Object.values(state.contacts).filter((c) => !items('supervisors').some((s) => s.id === c.supervisor_id || s.name.toLowerCase() === String(c.name || '').toLowerCase()));
     const rows = list.map((s) => {
       const c = contactsByName[s.id] || contactsByName[s.name.toLowerCase()];
-      return '<tr><td><strong>' + esc(s.name) + '</strong>' + (s.verification === 'seed' ? '<p class="small muted">From your earlier target list; check the official profile</p>' : '') + '</td><td>' + esc(s.institution || '') + '<br><span class="small muted">' + esc(s.group || '') + '</span></td>' +
+      return '<tr><td><strong>' + esc(s.name) + '</strong>' + (s.verification === 'seed' ? '<p class="small muted">From your earlier target list; check the official profile</p>' : s.verification === 'openalex' ? '<p class="small muted">Found through recent publications</p>' : '') + '</td><td>' + esc(s.institution || '') + '<br><span class="small muted">' + esc(s.group || '') + '</span></td>' +
         '<td class="num">' + ((s.compatibility || {}).score || 0) + '</td><td class="small">' + esc((s.interests || []).join(', ')) + ((s.grants || []).length ? '<br><span class="tag">Grant: ' + esc(s.grants.join(', ').replace(/grant-erc-/g, '')) + '</span>' : '') + '</td>' +
         '<td class="small">' + (c ? esc(c.status || '') + (c.last_contacted ? '<br>Last contact ' + esc(fmtShort(c.last_contacted)) : '') + (c.follow_up ? '<br>Follow up ' + esc(fmtShort(c.follow_up)) : '') : '<span class="muted">No contact logged</span>') + '</td>' +
         '<td class="actions-cell"><button type="button" class="btn-quiet" data-action="log-contact" data-sup="' + esc(s.id) + '">Log contact</button><button type="button" class="btn-quiet" data-action="draft-email" data-sup="' + esc(s.id) + '">Draft email</button></td></tr>';
     }).join('');
     const extraRows = extra.map((c) => '<tr><td><strong>' + esc(c.name) + '</strong></td><td>' + esc(c.institution || '') + '</td><td class="num">-</td><td class="small muted">Private contact</td><td class="small">' + esc(c.status || '') + (c.follow_up ? '<br>Follow up ' + esc(fmtShort(c.follow_up)) : '') + '</td><td class="actions-cell"><button type="button" class="btn-quiet" data-action="log-contact" data-contact="' + esc(c.id) + '">Edit</button></td></tr>').join('');
     return '<header class="page-head"><h1>Supervisor intelligence</h1><p class="lede">Researchers working on your topics. Fit scores compare their public work with your interests. Contact history is private to this browser. Emails are drafts only; nothing is sent automatically.</p></header>' +
-      '<div class="table-wrap"><table><thead><tr><th>Name</th><th>Institution</th><th>Fit</th><th>Research interests</th><th>Your contact</th><th><span class="visually-hidden">Actions</span></th></tr></thead><tbody>' + rows + extraRows + '</tbody></table></div>';
+      filterForm + '<div class="table-wrap"><table><thead><tr><th>Name</th><th>Institution</th><th>Fit</th><th>Research interests</th><th>Your contact</th><th><span class="visually-hidden">Actions</span></th></tr></thead><tbody>' + rows + extraRows + '</tbody></table></div>';
   };
 
   VIEWS.groups = function () {
@@ -528,8 +541,8 @@
     const tone = { ok: 'good', failed: 'risk', blocked: 'warn', untested: 'neutral' };
     const rows = list.slice(0, 600).map((r) => { const st = statusOf(r); const hint = { verified_globalopp: 'Worked in GlobalOpp Radar', verified_web: 'Address checked by hand', unverified_url: 'Address not yet confirmed', discovery: 'Website found through ROR', blocked_known: 'Known to refuse automated access', covered: 'Covered by another feed', local: 'Local records', untested: 'Not tested', auto_added: 'Added automatically', auto_disabled: 'Switched off after repeated failures' }[r.status_hint] || '';
       return '<tr><td>' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.name) + '</a>' : esc(r.name)) + (r.discovered_url ? '<br><span class="small muted">Vacancy page: ' + esc(r.discovered_url) + '</span>' : '') + '</td>' +
-        '<td>' + esc(r.category) + '</td><td>' + esc(r.country || '-') + '</td><td>' + esc(r.adapter) + '</td><td><span class="badge tone-' + tone[st] + '">' + label[st] + '</span><br><span class="small muted">' + esc(hint) + '</span></td>' +
-        '<td>' + esc(r.last_success ? fmtShort(r.last_success) : 'Never') + '</td><td>' + esc(r.last_run ? fmtShort(r.last_run) : 'Never') + '</td><td class="num">' + (r.items_last || 0) + '</td><td class="small">' + esc(r.error || r.notes || '') + '</td></tr>'; }).join('');
+        '<td>' + esc(r.category) + '</td><td>' + esc(r.country || '-') + '</td><td>' + esc(r.adapter) + '</td><td><span class="badge tone-' + tone[st] + '">' + label[st] + '</span>' + (r.last_run && !['blocked_known', 'covered', 'auto_added', 'auto_disabled'].includes(r.status_hint) ? '' : '<br><span class="small muted">' + esc(hint) + '</span>') + '</td>' +
+        '<td>' + esc(r.last_success ? fmtShort(r.last_success) : 'Never') + '</td><td>' + esc(r.last_run ? fmtShort(r.last_run) : 'Never') + '</td><td class="num">' + (r.items_last || 0) + '</td><td class="small" title="' + esc(r.error || r.notes || '') + '">' + esc(clip(r.error || r.notes || '', 140)) + '</td></tr>'; }).join('');
     const opt = (v, l, cur) => '<option value="' + esc(v) + '"' + (cur === v ? ' selected' : '') + '>' + esc(l) + '</option>';
     return '<header class="page-head"><h1>Source health</h1><p class="lede">Every monitored source, whether it worked on its last run, and why it failed. A failed source never removes records it found earlier.</p></header>' +
       section('Status', C.statusBar(segs) + '<p class="small muted">' + doc.sources.length + ' sources registered, ' + ((doc.summary || {}).enabled || 0) + ' enabled. Last checked ' + esc(fmtDate(doc.generated_at)) + '.</p>') +
@@ -790,7 +803,7 @@
         const view = form.dataset.filters; const f = filtersFor(view);
         const fd = new FormData(form);
         Object.keys(f).forEach((k) => { if (k === 'hideHard') f[k] = !!fd.get('hideHard'); else if (fd.has(k)) f[k] = fd.get(k); });
-        ['status', 'category'].forEach((k) => { if (fd.has(k)) f[k] = fd.get(k); });
+        ['status', 'category', 'fit', 'country'].forEach((k) => { if (fd.has(k)) f[k] = fd.get(k); });
         saveFilters(); render();
       }
       if (t.id === 'checker-opp' && t.value) { const o = oppById(t.value); $('#checker-out').innerHTML = eligibilityPanel(o, evalOf(o)) + '<p><a href="#/opp/' + encodeURIComponent(o.id) + '">Open the full record</a></p>'; }

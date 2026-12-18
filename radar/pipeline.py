@@ -165,6 +165,8 @@ def run(mode: str = "refresh", *, offline: bool | None = None, only: list[str] |
     watch_items: list[dict] = []
     historical: list[dict] = []
     fx = None
+    still_listed: set[str] = set()
+    rejected_urls: set[str] = set()
     for src, source_run, result in results:
         if result is None:
             continue
@@ -190,6 +192,9 @@ def run(mode: str = "refresh", *, offline: bool | None = None, only: list[str] |
                 if rec:
                     opps.append(apply_overrides(rec, overrides))
                     relevant += 1
+                else:
+                    keys = {canonical_url(u) for u in (raw.get("url"), raw.get("official_url")) if u}
+                    (still_listed if raw.get("already_known") else rejected_urls).update(keys)
         elif result.record_type in ("grant", "grant_signal"):
             for raw in result.items:
                 if result.record_type == "grant":
@@ -217,7 +222,11 @@ def run(mode: str = "refresh", *, offline: bool | None = None, only: list[str] |
     events: list[dict] = []
     opps_written = False
     try:
-        active, newly_archived, events = merge_opportunities(existing_opps, opps, outcomes, now, degraded=degraded)
+        accepted = {canonical_url(u) for r in opps for u in ((r.get("application") or {}).get("vacancy_url"),
+                                                              (r.get("application") or {}).get("apply_url")) if u}
+        active, newly_archived, events = merge_opportunities(existing_opps, opps, outcomes, now, degraded=degraded,
+                                                             still_listed=still_listed - accepted,
+                                                             rejected=set() if degraded else rejected_urls - accepted)
         legit = len(newly_archived) + sum(1 for r in existing_opps if r.get("status") == "expired")
         guard_counts(len([r for r in existing_opps if r.get("status") not in ("expired",)]), len(active), legit_drop=legit)
         archive = _merge_archive(archive, newly_archived + [{**h, "archived_at": h.get("archived_at") or iso(now)} for h in historical])

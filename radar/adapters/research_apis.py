@@ -50,7 +50,8 @@ def gtr(source: dict, ctx: Context) -> AdapterResult:
     headers = {"Accept": GTR_ACCEPT}
     candidates: dict[str, dict] = {}
     for term in source.get("queries") or ["journalism"]:
-        page = ctx.fetcher.get(source["url"], params={"q": term, "s": 25, "p": 1, "sf": "pro.sd", "so": "D"}, headers=headers)
+        page = ctx.fetcher.get(source["url"], params={"q": term, "s": 25, "p": 1, "sf": "pro.sd", "so": "D"}, headers=headers,
+                               timeout=source.get("timeout"))
         result.pages += 1
         for proj in _as_list(page.json().get("project")):
             if proj.get("grantCategory") in ("Studentship",):
@@ -74,14 +75,14 @@ def gtr(source: dict, ctx: Context) -> AdapterResult:
             start, end = _epoch_to_date(fund.get("start")), _epoch_to_date(fund.get("end"))
         try:
             if links.get("PI_PER", {}).get("href"):
-                person = ctx.fetcher.get(links["PI_PER"]["href"], headers=headers).json()
+                person = ctx.fetcher.get(links["PI_PER"]["href"], headers=headers, timeout=source.get("timeout")).json()
                 pi_name = " ".join(p for p in (person.get("firstName"), person.get("surname")) if p)
                 result.pages += 1
             if links.get("LEAD_ORG", {}).get("href"):
-                org_name = ctx.fetcher.get(links["LEAD_ORG"]["href"], headers=headers).json().get("name")
+                org_name = ctx.fetcher.get(links["LEAD_ORG"]["href"], headers=headers, timeout=source.get("timeout")).json().get("name")
                 result.pages += 1
             if fund and fund.get("href"):
-                fund_doc = ctx.fetcher.get(fund["href"], headers=headers).json()
+                fund_doc = ctx.fetcher.get(fund["href"], headers=headers, timeout=source.get("timeout")).json()
                 amount = (fund_doc.get("valuePounds") or {}).get("amount")
                 start = start or _epoch_to_date(fund_doc.get("start"))
                 end = end or _epoch_to_date(fund_doc.get("end"))

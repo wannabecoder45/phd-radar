@@ -136,6 +136,7 @@
   institution: Jönköping University
   url: https://ju.varbi.com/what:rssfeed/
 - id: gor-ecrea-phd-and-research-positions-in-communication-rss
+  max_bytes: 25000000  # the feed carries every past post and is larger than the default limit
   name: 'ECREA: PhD and research positions in communication (RSS)'
   category: portal
   country: null

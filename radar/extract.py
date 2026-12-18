@@ -521,9 +521,31 @@ NOT_PHD = re.compile(r"(post-?doc|postdoctoral|post-doctoral|lecturer|professor|
 REQUIRES_PHD = re.compile(r"(?:with|holding|having|requires?|required)\s+(?:a\s+)?(?:completed\s+)?ph\.?\s?d\b|\bph\.?d\.?\s+(?:holder|required|graduate)", re.I)
 
 
+# Job titles that ask for a PhD rather than offer one ("Generative AI Associate (PhD)"), and generic page links.
+JOB_TITLE = re.compile(r"\b(?:associate|annotator|contractor|consultant|tutor|trainer|engineer|developer|analyst|manager|specialist|"
+                       r"lecturer|professor|fellow(?!ship)|coordinator|officer|assistant professor|technician)\b|flexible hours", re.I)
+PHD_ROLE = re.compile(r"(?:ph\.?d|doctoral|doctorate)[ -](?:candidate|student|position|studentship|researcher|fellowship|scholarship|project|vacanc)|"
+                      r"studentships?|doktorand|promovend|stipendiat|doctorant|dottorato|ph\.?d (?:in|on|at)\b", re.I)
+GENERIC_TITLE = re.compile(r"^(?:open positions?|offene stellen|vacanc(?:y|ies)|jobs?|careers?|work with us|join us|apply(?: now)?|how to apply|"
+                           r"(?:our )?(?:funded )?(?:phd|doctoral|research) (?:degrees?|programmes?|programs?|study|studies|opportunities)|"
+                           r"funded doctoral training programmes?|doctoral (?:school|education|training programmes?)|"
+                           r"\d+ \w+ doctoral training partnerships|postgraduate research|research degrees?|study with us)\.?$", re.I)
+
+
+def stale_title(title: str, now_year: int, month: int) -> bool:
+    """True for a link to a past round, such as "PhD Scholarships Call for 2025" seen in 2026."""
+    years = [int(y) for y in re.findall(r"\b(20\d\d)\b", title or "")]
+    if not years or re.search(r"20\d\d\s*[/-]\s*(?:20)?\d\d", title or ""):
+        return False
+    latest = max(years)
+    return latest < now_year or (latest == now_year and month >= 10 and re.search(r"\bcall\b|\bround\b", title or "", re.I) is not None)
+
+
 def is_phd(title: str, text: str = "") -> bool:
     title = title or ""
-    if REQUIRES_PHD.search(title):
+    if REQUIRES_PHD.search(title) or GENERIC_TITLE.search(title.strip()):
+        return False
+    if JOB_TITLE.search(title) and not PHD_ROLE.search(title):
         return False
     if NOT_PHD.search(title) and not re.search(r"ph\.?d|doctoral|studentship", title, re.I):
         return False
@@ -591,10 +613,22 @@ def _compile(terms: list[str]) -> list[re.Pattern]:
     return [re.compile(t, re.I) for t in terms]
 
 
+BOILERPLATE = re.compile(
+    r"(?:information |news )?for (?:the )?(?:press|journalists|media)\b|journalists and (?:the )?press|press (?:and|&) (?:media|journalists)|"
+    r"press (?:office|room|releases?|contacts?)|media (?:relations|enquiries|contacts?|centre|center)|follow us(?: on [a-z ,&]{0,60})?|"
+    r"(?:share|find us) on [a-z ,&]{0,60}|social media (?:links|channels|accounts|icons)|subscribe to (?:our )?(?:newsletter|updates)|"
+    r"newsletter sign[- ]?up|sign up (?:for|to) (?:our )?newsletter|cookie (?:policy|settings|preferences)|privacy (?:policy|notice|statement)|"
+    r"accessibility statement|modern slavery statement|freedom of information", re.I)
+
+
 def relevance(title: str, text: str, topics: dict) -> dict:
-    """Transparent keyword score on a 0-30 scale with the matched terms."""
+    """Transparent keyword score on a 0-30 scale with the matched terms.
+
+    Menu and footer phrases ("information for journalists", "follow us on social media") are removed first. Groups listed
+    as weak in topics.yml count only when the title or a tier-1 group also matches, because their words are common in
+    page furniture and in unrelated fields."""
     title = title or ""
-    body = text or ""
+    body = BOILERPLATE.sub(" ", text or "")
     hits: list[dict] = []
     score = 0.0
     weights = {"tier1": (8, 5), "tier2": (4, 2.5), "dissertation": (5, 3)}
@@ -609,6 +643,13 @@ def relevance(title: str, text: str, topics: dict) -> dict:
             elif in_body:
                 score += w_body
                 hits.append({"tier": tier, "label": label, "where": "text", "points": w_body})
+    weak = set(topics.get("weak_groups") or [])
+    corroborated = any(h["where"] == "title" for h in hits) or any(h["tier"] == "tier1" for h in hits)
+    if weak and not corroborated:
+        dropped = [h for h in hits if h["label"] in weak]
+        if dropped:
+            hits = [h for h in hits if h["label"] not in weak]
+            score -= sum(h["points"] for h in dropped)
     negative = [n for n in (topics.get("negative") or []) if re.search(n, f"{title} {body[:2000]}", re.I)]
     has_tier1 = any(h["tier"] == "tier1" for h in hits)
     if negative and not has_tier1:

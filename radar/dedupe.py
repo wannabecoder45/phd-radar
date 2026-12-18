@@ -90,4 +90,22 @@ def dedupe(items: list[dict], threshold: float = 0.88) -> list[dict]:
             else:
                 kept.append(rec)
         result.extend(kept)
-    return result
+    # Second pass across institutions: the same advert from two portals can carry different or missing institution
+    # names. Merge when the titles are near-identical (long enough to be specific), countries do not conflict,
+    # and deadlines agree.
+    merged: list[dict] = []
+    for rec in sorted(result, key=_rank, reverse=True):
+        title = norm_title(rec.get("title") or "")
+        for i, other in enumerate(merged):
+            other_title = norm_title(other.get("title") or "")
+            if min(len(title), len(other_title)) < 24:
+                continue
+            countries_ok = not rec.get("country") or not other.get("country") or rec.get("country") == other.get("country")
+            if countries_ok and _same_deadline(rec, other) and (
+                    title == other_title or SequenceMatcher(None, title, other_title).ratio() >= 0.95
+                    or (len(title) >= 30 and (other_title.startswith(title) or title.startswith(other_title)))):
+                merged[i] = merge_pair(other, rec)
+                break
+        else:
+            merged.append(rec)
+    return merged

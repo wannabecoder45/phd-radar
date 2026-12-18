@@ -43,6 +43,24 @@ def _flatten(value) -> str:
     return str(value)
 
 
+INSTITUTION_IN_TEXT = re.compile(
+    r"((?:The )?University of [A-Z][\w\-' ]+?|[A-Z][\w\-']+(?: [A-Z][\w\-']+){0,3} University(?: of [A-Z][\w\-]+)?|"
+    r"[A-Z][\w\-']+(?: [A-Z][\w\-']+){0,3} (?:Institute|College|School of [A-Z][\w ]+))(?=[\s,.;:]|$)")
+
+
+def clean_institution(org):
+    """The feed's organisation field is sometimes a sentence ("At Aalto University, curiosity moves..."). Keep the name only."""
+    org = clean_text(org or "", 200)
+    if not org:
+        return None
+    sentence_like = len(org) > 70 or re.match(r"^(?:at|we|our|join|the [a-z]+ (?:at|in)|are you)\b", org, re.I) \
+        or re.search(r"\b(?:is|are|moves?|tackles?|seeks?|offers?|looking)\b", org, re.I)
+    if not sentence_like:
+        return org
+    m = INSTITUTION_IN_TEXT.search(org)
+    return re.sub(r"^(?:At|In|From|The)\s+", "", m.group(1)).strip() if m else None
+
+
 def globalopp(source: dict, ctx: Context) -> AdapterResult:
     """Read PhD items from GlobalOpp Radar's public feed (or a local copy for testing)."""
     result = AdapterResult()
@@ -70,7 +88,7 @@ def globalopp(source: dict, ctx: Context) -> AdapterResult:
                 break
         result.items.append({
             "title": title, "url": url, "official_url": official, "apply_url": apply_url,
-            "institution": it.get("org"), "country": it.get("country") or None, "city": it.get("location"),
+            "institution": clean_institution(it.get("org")), "country": it.get("country") or None, "city": it.get("location"),
             "deadline": it.get("deadline"), "salary": it.get("salary"), "intl": it.get("intl"),
             "summary": clean_text(it.get("summary"), 2500),
             "extra": clean_text(_flatten(it.get("clauses")) + " " + _flatten(it.get("evidence")), 4000),

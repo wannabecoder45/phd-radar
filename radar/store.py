@@ -14,7 +14,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from .normalize import MATERIAL, content_hash, dig, status_for
-from .util import atomic_write_json, iso, parse_iso, write_gzip_json
+from .util import canonical_url, atomic_write_json, iso, parse_iso, write_gzip_json
 
 MISSING_RUNS_TO_FLAG = 3
 ARCHIVE_GRACE_DAYS = 3
@@ -61,13 +61,24 @@ def describe_changes(fields: list[str]) -> str:
     return "Changed: " + ", ".join(labels)
 
 
+def _record_urls(rec: dict) -> set[str]:
+    app = rec.get("application") or {}
+    return {canonical_url(u) for u in (app.get("vacancy_url"), app.get("apply_url"), app.get("discovered_url")) if u}
+
+
 def merge_opportunities(existing: list[dict], incoming: list[dict], source_outcomes: dict[str, str],
-                        now: datetime, *, degraded: bool = False) -> tuple[list[dict], list[dict], list[dict]]:
+                        now: datetime, *, degraded: bool = False, still_listed: set[str] | None = None,
+                        rejected: set[str] | None = None) -> tuple[list[dict], list[dict], list[dict]]:
     """Merge a run's records into the existing set.
 
     source_outcomes maps source id -> 'ok' | 'empty_suspicious' | 'failed' | 'skipped'.
+    still_listed: links a source still lists but that were not re-read this run (known links skip the detail page),
+    so their records count as seen. rejected: links read in full this run that the current rules turn down; their
+    automated records are removed (they were kept under older, looser rules).
     Returns (active_items, newly_archived_items, change_events).
     """
+    still_listed = still_listed or set()
+    rejected = rejected or set()
     stamp = iso(now)
     old_by_id = {r["id"]: r for r in existing}
     new_by_id = {r["id"]: r for r in incoming}
@@ -112,7 +123,15 @@ def merge_opportunities(existing: list[dict], incoming: list[dict], source_outco
     for rid, old in old_by_id.items():
         if rid in out:
             continue
+        urls = _record_urls(old)
+        if not old.get("curated") and urls & rejected:
+            continue  # turned down by the current rules: drop quietly, it was never a relevant position
         rec = dict(old)
+        if not old.get("curated") and urls & still_listed:
+            rec["last_seen"] = stamp
+            rec["missing_runs"] = 0
+            out[rid] = rec
+            continue
         sources = rec.get("source_ids") or []
         auto_sources = [s for s in sources if s != "curated-research"]
         all_ok = bool(auto_sources) and all(source_outcomes.get(s) == "ok" for s in auto_sources)

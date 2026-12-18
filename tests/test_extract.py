@@ -114,3 +114,33 @@ def test_relevance_scores_topic_terms(topics):
     hi = relevance("PhD position: AI and journalism in the newsroom", "Platform governance and news organisations", topics)
     lo = relevance("PhD in organic chemistry", "Catalysis and synthesis", topics)
     assert hi["score"] >= 10 > lo["score"]
+
+
+def test_page_furniture_does_not_make_an_advert_relevant(topics):
+    footer = "Information for journalists. Follow us on social media. Subscribe to our newsletter. Privacy policy."
+    rel = relevance("PhD position on reference processing in autism", "A project in psycholinguistics. " + footer, topics)
+    assert rel["score"] < 5
+
+
+def test_weak_words_alone_are_not_enough(topics):
+    rel = relevance("PhD candidate in Operations Management", "Online platforms and democratic institutions in supply chains.", topics)
+    assert rel["score"] < 5
+    rel2 = relevance("PhD position: platform governance", "Online platforms and democratic institutions.", topics)
+    assert rel2["score"] >= 10
+
+
+def test_job_titles_and_menu_links_are_not_phd_positions():
+    assert not is_phd("Generative AI Associate (PhD) - Flexible Hours")
+    assert not is_phd("Offene Stellen")
+    assert not is_phd("PhD degrees")
+    assert not is_phd("Funded doctoral training programmes")
+    assert is_phd("Doktorandtjänst i medie- och kommunikationsvetenskap")
+    assert is_phd("PhD Studentship: AI and the newsroom")
+
+
+def test_past_rounds_are_stale():
+    from radar.extract import stale_title
+    assert stale_title("Our current PhD Scholarships Call for 2026 is here", 2026, 12)
+    assert stale_title("PhD studentship 2025 entry", 2026, 3)
+    assert not stale_title("PhD studentships for 2027 entry", 2026, 12)
+    assert not stale_title("Doctoral programme 2026/27", 2026, 12)

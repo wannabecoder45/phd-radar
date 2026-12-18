@@ -109,3 +109,24 @@ def test_snapshots_are_weekly(tmp_path, now):
     third = snapshot(tmp_path, [{"id": "a"}], now + timedelta(days=8))
     assert first and second is None and third
     assert len(list(tmp_path.glob("*.json.gz"))) == 2
+
+
+def test_still_listed_links_count_as_seen_and_rejected_ones_are_dropped(now):
+    a = rec("a", application={"vacancy_url": "https://uni.test/jobs/1"})
+    b = rec("b", application={"vacancy_url": "https://uni.test/jobs/2"})
+    existing, _, _ = merge_opportunities([], [a, b], {"src-a": "ok"}, now)
+    for i in range(1, 5):
+        existing, _, _ = merge_opportunities(existing, [], {"src-a": "ok"}, now + timedelta(hours=6 * i),
+                                             still_listed={"https://uni.test/jobs/1"})
+    by_id = {r["id"]: r for r in existing}
+    assert by_id["a"]["status"] == "open" and by_id["a"]["missing_runs"] == 0
+    assert by_id["b"]["status"] == "possibly_closed"
+    active, _, _ = merge_opportunities(existing, [], {"src-a": "ok"}, now + timedelta(days=2), rejected={"https://uni.test/jobs/2"})
+    assert {r["id"] for r in active} == {"a"}
+
+
+def test_curated_records_are_never_dropped_by_rules(now):
+    cur = rec("cur-1", curated=True, application={"vacancy_url": "https://uni.test/jobs/9"})
+    existing, _, _ = merge_opportunities([], [cur], {}, now)
+    active, _, _ = merge_opportunities(existing, [], {"src-a": "ok"}, now, rejected={"https://uni.test/jobs/9"})
+    assert active[0]["id"] == "cur-1"

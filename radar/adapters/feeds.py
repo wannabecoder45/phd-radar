@@ -64,6 +64,9 @@ def _harvest_links(html: str, base: str, link_pattern: str | None, scope_css: st
         if not href.startswith("http"):
             continue
         label = clean_text(a.get_text(" "), 300)
+        heading = a.find(["h1", "h2", "h3", "h4", "h5", "strong"])
+        if heading is not None and len(clean_text(heading.get_text(" "), 300)) >= 10:
+            label = clean_text(heading.get_text(" "), 300)  # cards often wrap a title and a teaser in one link
         if pattern:
             if not pattern.search(href):
                 continue
@@ -114,7 +117,8 @@ def _follow(items: list[dict], source: dict, ctx: Context, result: AdapterResult
 def rss(source: dict, ctx: Context) -> AdapterResult:
     result = AdapterResult()
     for url in source.get("urls") or [source["url"]]:
-        page = ctx.fetcher.get(url, headers={"Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.5"})
+        page = ctx.fetcher.get(url, headers={"Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.5"},
+                               max_bytes=source.get("max_bytes"), timeout=source.get("timeout"))
         result.pages += 1
         feed = feedparser.parse(page.text)
         if feed.bozo and not feed.entries:

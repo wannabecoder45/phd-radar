@@ -23,6 +23,7 @@ def run(cwd, *args):
 
 def test_offline_run_keeps_previous_data(project_copy):
     before = json.loads((project_copy / "site/data/opportunities.json").read_text())
+    health_before = {r["id"]: r.get("last_success") for r in json.loads((project_copy / "site/data/sources.json").read_text())["sources"]}
     proc = run(project_copy, "refresh", "--offline", "--force")
     assert proc.returncode == 0, proc.stderr[-2000:]
     after = json.loads((project_copy / "site/data/opportunities.json").read_text())
@@ -32,7 +33,9 @@ def test_offline_run_keeps_previous_data(project_copy):
     health = json.loads((project_copy / "site/data/sources.json").read_text())
     statuses = {r["status"] for r in health["sources"]}
     assert statuses & {"offline", "failed", "untested", "blocked_known", "disabled"}
-    assert all(r.get("last_success") is None or r["id"] in ("curated-research", "globalopp-feed") for r in health["sources"])
+    # an offline run records failures but never a new success for a remote source
+    changed = [r["id"] for r in health["sources"] if r.get("last_success") != health_before.get(r["id"]) and r["adapter"] not in ("curated", "globalopp")]
+    assert not changed, changed[:5]
 
 
 def test_validate_and_summary_commands(project_copy):

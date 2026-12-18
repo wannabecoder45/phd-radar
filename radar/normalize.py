@@ -10,7 +10,7 @@ import json
 import re
 from datetime import datetime
 
-from .extract import (COUNTRY_TZ, classify_funding, detect_country, extract_deadlines, extract_requirements,
+from .extract import (stale_title, COUNTRY_TZ, classify_funding, detect_country, extract_deadlines, extract_requirements,
                       extract_start, institution_country, is_phd, relevance, to_utc)
 from .util import canonical_url, clean_text, host_of, iso, parse_iso, sha1
 
@@ -27,6 +27,19 @@ OPEN_COMPETITION = re.compile(
     r"studentships? in (?:the )?(?:arts|humanities|social sciences?)|social sciences?|\bpolitics\b|political (?:science|sciences|and social)|"
     r"international relations|sociology|media studies|communication studies|journalism|humanities)", re.I)
 FUNDED_WORDS = re.compile(r"(fully[- ]funded|studentships?|scholarships?|stipend|funded|bursar)", re.I)
+# Titles naming a field outside the brief, even inside an AHRC or ESRC scheme.
+OFF_TOPIC_TITLE = re.compile(r"\b(?:epsrc|bbsrc|nerc|mrc|stfc|engineering|physical sciences|architect\w*|education|nursing|health|medic\w*|"
+                             r"biolog\w*|chemi\w*|physic\w*|genetic\w*|materials?|climate|environment\w*|archaeolog\w*|music|theatre|"
+                             r"classics|law\b|economics|psycholog\w*|geograph\w*)", re.I)
+
+
+def tidy_title(title: str) -> str:
+    """Cleans titles harvested from listing pages: repeated words and a description run into the title."""
+    t = re.sub(r"^(ph\.?d)\s+\1\b", r"\1", title or "", flags=re.I)
+    cut = re.search(r"\s(?:We (?:invite|are|offer|seek|look)|You will|The (?:position|project|successful)|Are you|Do you)\b", t)
+    if cut and cut.start() >= 20:
+        t = t[:cut.start()]
+    return t.strip(" .,:;-–")
 
 MATERIAL = (
     ("dates", "academic_deadline", "utc"), ("dates", "funding_deadline", "utc"), ("dates", "internal_deadline", "utc"),
@@ -169,16 +182,18 @@ def from_curated(rec: dict, now: datetime, countries: dict, topics: dict | None 
 
 def from_raw(raw: dict, source: dict, now: datetime, topics: dict, countries: dict) -> dict | None:
     """Build a public record from an adapter item, or return None when it is not a relevant PhD."""
-    title = clean_text(raw.get("title"), 300)
+    title = tidy_title(clean_text(raw.get("title"), 300))
     text = clean_text(" ".join(str(raw.get(k) or "") for k in ("summary", "text", "salary", "extra")), 30000)
     url = raw.get("official_url") or raw.get("url")
     if not title or not url:
         return None
     if not source.get("trust_phd") and not is_phd(title, text):
         return None
+    if stale_title(title, now.year, now.month):
+        return None
     rel = relevance(title, text, topics)
     if rel["score"] < float(topics.get("min_relevance", 5)) and OPEN_COMPETITION.search(title) and not rel["negative"] \
-            and FUNDED_WORDS.search(f"{title} {text[:1500]}"):
+            and not OFF_TOPIC_TITLE.search(title) and FUNDED_WORDS.search(f"{title} {text[:1500]}"):
         rel["hits"].append({"tier": "tier2", "label": "open competition in a relevant discipline", "where": "title", "points": 5})
         rel["score"] = max(rel["score"], 5.0)
         raw = {**raw, "own_project": True}
