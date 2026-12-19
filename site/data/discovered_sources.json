@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T22:04:27Z",
- "candidates_waiting": 33,
+ "generated_at": "2026-12-19T05:20:21Z",
+ "candidates_waiting": 25,
  "sources": [
   {
    "id": "disc-universidade-de-santiago-de-compostela",
@@ -286,6 +286,134 @@
     "opp-8f2caf4f834e"
    ],
    "added_at": "2026-12-18T22:04:27Z"
+  },
+  {
+   "id": "disc-agence-france-presse",
+   "name": "Agence France-Presse",
+   "institution": "Agence France-Presse",
+   "country": "FR",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5106876292"
+   ],
+   "added_at": "2026-12-19T05:20:21Z"
+  },
+  {
+   "id": "disc-bath-spa-university",
+   "name": "Bath Spa University",
+   "institution": "Bath Spa University",
+   "country": "GB",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5010785703"
+   ],
+   "added_at": "2026-12-19T05:20:21Z"
+  },
+  {
+   "id": "disc-carl-von-ossietzky-universitat-oldenburg",
+   "name": "Carl von Ossietzky Universität Oldenburg",
+   "institution": "Carl von Ossietzky Universität Oldenburg",
+   "country": "DE",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5069432042"
+   ],
+   "added_at": "2026-12-19T05:20:21Z"
+  },
+  {
+   "id": "disc-centre-national-de-la-recherche-scientifique",
+   "name": "Centre National de la Recherche Scientifique",
+   "institution": "Centre National de la Recherche Scientifique",
+   "country": "FR",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5049289161"
+   ],
+   "added_at": "2026-12-19T05:20:21Z"
+  },
+  {
+   "id": "disc-deutsche-welle",
+   "name": "Deutsche Welle",
+   "institution": "Deutsche Welle",
+   "country": "DE",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5054303204"
+   ],
+   "added_at": "2026-12-19T05:20:21Z"
+  },
+  {
+   "id": "disc-friedrich-schiller-university-jena",
+   "name": "Friedrich Schiller University Jena",
+   "institution": "Friedrich Schiller University Jena",
+   "country": "DE",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5058005849"
+   ],
+   "added_at": "2026-12-19T05:20:21Z"
+  },
+  {
+   "id": "disc-german-sport-university-cologne",
+   "name": "German Sport University Cologne",
+   "institution": "German Sport University Cologne",
+   "country": "DE",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5000258396"
+   ],
+   "added_at": "2026-12-19T05:20:21Z"
+  },
+  {
+   "id": "disc-hamburg-media-school",
+   "name": "Hamburg Media School",
+   "institution": "Hamburg Media School",
+   "country": "DE",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5074423018"
+   ],
+   "added_at": "2026-12-19T05:20:21Z"
   }
  ]
 }

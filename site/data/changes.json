@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:04:27Z",
+ "generated_at": "2026-12-19T05:20:21Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -534,6 +534,68 @@
    "id": "disc-oxford-brookes-university",
    "title": "Oxford Brookes University",
    "summary": "Added automatically because a relevant PhD advert found through a portal."
+  },
+  {
+   "at": "2026-12-19T05:20:21Z",
+   "type": "possibly_closed",
+   "id": "opp-a5e8d368faa3",
+   "title": "PhD position in Responsible AI"
+  },
+  {
+   "at": "2026-12-19T05:20:21Z",
+   "type": "source_added",
+   "id": "disc-agence-france-presse",
+   "title": "Agence France-Presse",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-19T05:20:21Z",
+   "type": "source_added",
+   "id": "disc-bath-spa-university",
+   "title": "Bath Spa University",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-19T05:20:21Z",
+   "type": "source_added",
+   "id": "disc-carl-von-ossietzky-universitat-oldenburg",
+   "title": "Carl von Ossietzky Universität Oldenburg",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-19T05:20:21Z",
+   "type": "source_added",
+   "id": "disc-centre-national-de-la-recherche-scientifique",
+   "title": "Centre National de la Recherche Scientifique",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-19T05:20:21Z",
+   "type": "source_added",
+   "id": "disc-deutsche-welle",
+   "title": "Deutsche Welle",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-19T05:20:21Z",
+   "type": "source_added",
+   "id": "disc-friedrich-schiller-university-jena",
+   "title": "Friedrich Schiller University Jena",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-19T05:20:21Z",
+   "type": "source_added",
+   "id": "disc-german-sport-university-cologne",
+   "title": "German Sport University Cologne",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-19T05:20:21Z",
+   "type": "source_added",
+   "id": "disc-hamburg-media-school",
+   "title": "Hamburg Media School",
+   "summary": "Added automatically because a potential supervisor works there."
   }
  ]
 }

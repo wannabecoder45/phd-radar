@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:04:27Z",
+ "generated_at": "2026-12-19T05:20:21Z",
  "count": 6,
  "items": [
   {
@@ -34,7 +34,7 @@
     "curated-research"
    ],
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T22:04:27Z",
+   "last_seen": "2026-12-19T05:20:21Z",
    "relevance": 20.0
   },
   {
@@ -62,7 +62,7 @@
      "to": "2028-06"
     },
     "basis": "ERC teams are usually built during the first 18 months of the grant. Start date not known, so the window is estimated from the award date.",
-    "next_check": "2026-12-25"
+    "next_check": "2026-12-26"
    },
    "source_url": "https://cc.au.dk/en/news-and-events/news/single-news/artikel/forskningsprojekt-om-digitale-platformes-onlinefaellesskaber",
    "notes": "Studies pay-for-play: how creators combine payments with social interaction on platforms. Close to questions about paid access and monetisation.",
@@ -70,7 +70,7 @@
     "curated-research"
    ],
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T22:04:27Z",
+   "last_seen": "2026-12-19T05:20:21Z",
    "relevance": 14.5
   },
   {
@@ -107,7 +107,7 @@
     "curated-research"
    ],
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T22:04:27Z",
+   "last_seen": "2026-12-19T05:20:21Z",
    "relevance": 10.0
   },
   {
@@ -134,14 +134,14 @@
      "to": "2028-10"
     },
     "basis": "ERC teams are usually built during the first 18 months of the grant. Start date not known, so the window is estimated from the award date.",
-    "next_check": "2027-01-17"
+    "next_check": "2027-01-18"
    },
    "source_url": "https://www.lse.ac.uk/news/lse-academics-awarded-european-research-council-consolidator-grants",
    "source_ids": [
     "curated-research"
    ],
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T22:04:27Z",
+   "last_seen": "2026-12-19T05:20:21Z",
    "relevance": 10.0
   },
   {
@@ -173,7 +173,7 @@
     "curated-research"
    ],
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T22:04:27Z",
+   "last_seen": "2026-12-19T05:20:21Z",
    "relevance": 5.0
   },
   {
@@ -200,14 +200,14 @@
      "to": "2028-10"
     },
     "basis": "ERC teams are usually built during the first 18 months of the grant. Start date not known, so the window is estimated from the award date.",
-    "next_check": "2027-01-17"
+    "next_check": "2027-01-18"
    },
    "source_url": "https://www.lse.ac.uk/news/lse-academics-awarded-european-research-council-consolidator-grants",
    "source_ids": [
     "curated-research"
    ],
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-18T22:04:27Z",
+   "last_seen": "2026-12-19T05:20:21Z",
    "relevance": 5.0
   }
  ]
