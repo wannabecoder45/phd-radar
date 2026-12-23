@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:07:46Z",
+ "generated_at": "2026-12-23T13:55:19Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1550,6 +1550,24 @@
    "title": "Research in Germany (doctoral funding portal)",
    "summary": "The page changed; new dates: 2026-12-21",
    "url": "https://www.research-in-germany.org/en/"
+  },
+  {
+   "at": "2026-12-23T13:55:19Z",
+   "type": "new",
+   "id": "opp-9ad80c905d1d",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2026-12-23T13:55:19Z",
+   "type": "new",
+   "id": "opp-a5e8d368faa3",
+   "title": "PhD position in Responsible AI"
+  },
+  {
+   "at": "2026-12-23T13:55:19Z",
+   "type": "new",
+   "id": "opp-1119197621db",
+   "title": "AHRC Doctoral Focal Award - A Golden Thread"
   }
  ]
 }
