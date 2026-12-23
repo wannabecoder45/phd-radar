@@ -35,6 +35,51 @@ def main_text(html: str, limit: int = 30000) -> str:
     return clean_text(node.get_text(" "), limit)
 
 
+# A link counts as the employer's own advert only when its address looks like one: not a brochure, staff list or homepage.
+ADVERT_URL = re.compile(r"job|vacan|vacatur|position|career|recruit|stelle|phd|doctora|studentship|scholarship|opening|apply|tender|\d{4,}", re.I)
+NOT_ADVERT_URL = re.compile(r"brochure|faculty$|/about|/contact|/people|/staff|/news/|privacy|cookie|\.pdf$|/media/", re.I)
+
+SHORT_MONTHS = ("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec")
+CARD_CLOSES = re.compile(r"\bcloses?\s*:?\s*(\d{1,2})(?:st|nd|rd|th)?\s+([a-z]{3})[a-z]*\b(?:\s+(20\d\d))?", re.I)
+INSTITUTION_LINE = re.compile(r"\b(?:Universit|College|Institut|School of|UCL|LSE|SOAS|Academy|Museum|Partnership|DTP)", re.I)
+
+
+def jobs_ac_uk_card(anchor, pattern, base: str, today) -> dict:
+    """jobs.ac.uk prints 'Location', 'Salary' and 'Closes 11 Jan' (no year) in one result box."""
+    box = anchor
+    for _ in range(8):
+        up = box.parent
+        if up is None or len({canonical_url(urljoin(base, x["href"])) for x in up.find_all("a", href=True) if pattern.search(urljoin(base, x["href"]))}) > 1:
+            break
+        box = up
+    lines = [clean_text(x, 200) for x in box.get_text("\n", strip=True).split("\n")]
+    text = " ".join(x for x in lines if x)
+    title = clean_text(anchor.get_text(" "), 300)
+    above = []
+    for line in lines:
+        if line.lower().startswith("location"):
+            break
+        if line and line not in title:
+            above.append(line)
+    named = [x for x in above if INSTITUTION_LINE.search(x)]
+    out = {"summary": clean_text(text, 900), "institution": (named or above or [None])[-1]}
+    place = re.search(r"Location\s*:?\s*(.*?)\s*(?:Salary|Date Placed|Closes)", text)
+    if place and place.group(1):
+        out["location"] = place.group(1)
+    m = CARD_CLOSES.search(text)
+    if m and m.group(2).lower() in SHORT_MONTHS:
+        try:
+            day = today.replace(month=SHORT_MONTHS.index(m.group(2).lower()) + 1, day=1).replace(day=int(m.group(1)))
+            if m.group(3):
+                day = day.replace(year=int(m.group(3)))
+            elif (today - day).days > 14:
+                day = day.replace(year=today.year + 1)
+            out["deadline"] = day.isoformat()
+        except ValueError:
+            pass
+    return out
+
+
 def outbound_official_link(html: str, base: str) -> str | None:
     """On aggregator pages, find the employer's own advert or apply link."""
     soup = _soup(html)
@@ -45,6 +90,9 @@ def outbound_official_link(html: str, base: str) -> str | None:
         host = host_of(href)
         if not host or host == base_host or not href.startswith("https://"):
             continue
+        path = urlsplit(href).path + "?" + urlsplit(href).query
+        if not ADVERT_URL.search(path) or NOT_ADVERT_URL.search(urlsplit(href).path):
+            continue
         label = clean_text(a.get_text(" "), 120).lower()
         if re.search(r"apply|application|more information|full (?:advert|details)|vacancy|job description|official|further details", label):
             return href
@@ -53,7 +101,7 @@ def outbound_official_link(html: str, base: str) -> str | None:
     return best
 
 
-def _harvest_links(html: str, base: str, link_pattern: str | None, scope_css: str | None = None) -> list[dict]:
+def _harvest_links(html: str, base: str, link_pattern: str | None, scope_css: str | None = None, today=None) -> list[dict]:
     soup = _soup(html)
     root = soup.select_one(scope_css) if scope_css else soup
     root = root or soup
@@ -80,6 +128,8 @@ def _harvest_links(html: str, base: str, link_pattern: str | None, scope_css: st
         key = canonical_url(href)
         if key not in found:
             found[key] = {"title": label, "url": href, "summary": summary}
+            if today and pattern and host_of(base).endswith("jobs.ac.uk"):
+                found[key].update({k: v for k, v in jobs_ac_uk_card(a, pattern, base, today).items() if v})
     return list(found.values())
 
 
@@ -144,7 +194,7 @@ def html_links(source: dict, ctx: Context) -> AdapterResult:
         params = {source.get("query_param", "q"): query} if query else None
         page = ctx.fetcher.get(source["url"], params=params)
         result.pages += 1
-        for item in _harvest_links(page.text, page.final_url, source.get("link_pattern"), source.get("scope_css")):
+        for item in _harvest_links(page.text, page.final_url, source.get("link_pattern"), source.get("scope_css"), ctx.now.date()):
             item.setdefault("institution", source.get("institution"))
             item.setdefault("country", source.get("country"))
             result.items.append(item)

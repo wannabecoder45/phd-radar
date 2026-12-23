@@ -3,11 +3,20 @@ import json
 import shutil
 import subprocess
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 import pytest
 
+from radar import config
+from radar.normalize import still_fits
+
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def fitting(items):
+    """Records that today's title and topic rules keep: old ones that no longer fit are removed on purpose."""
+    return [r for r in items if still_fits(r, config.topics(), datetime.now(timezone.utc))]
 
 
 @pytest.fixture
@@ -27,7 +36,7 @@ def test_offline_run_keeps_previous_data(project_copy):
     proc = run(project_copy, "refresh", "--offline", "--force")
     assert proc.returncode == 0, proc.stderr[-2000:]
     after = json.loads((project_copy / "site/data/opportunities.json").read_text())
-    assert {r["id"] for r in after["items"]} >= {r["id"] for r in before["items"]}
+    assert {r["id"] for r in after["items"]} >= {r["id"] for r in fitting(before["items"])}
     meta = json.loads((project_copy / "site/data/meta.json").read_text())
     assert meta["degraded"] is True and meta["offline"] is True
     health = json.loads((project_copy / "site/data/sources.json").read_text())
@@ -47,11 +56,12 @@ def test_validate_and_summary_commands(project_copy):
 def test_corrupt_previous_data_is_not_replaced_by_nothing(project_copy):
     path = project_copy / "site/data/opportunities.json"
     good = path.read_text()
+    kept = fitting(json.loads(good)["items"])
     proc = run(project_copy, "run-source", "curated-research", "--offline")
     assert proc.returncode == 0, proc.stderr[-1500:]
     data = json.loads(path.read_text())
     assert len(data["items"]) >= 12
-    assert len(data["items"]) >= len(json.loads(good)["items"]) - 5
+    assert len(data["items"]) >= len(kept) - 5
 
 
 def test_sources_past_the_time_budget_are_skipped_not_failed():

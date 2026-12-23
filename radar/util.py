@@ -108,7 +108,31 @@ def slug(text: str, n: int = 60) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:n].rstrip("-")
 
 
+# Adverts sometimes print a contact's personal email or mobile. Those are removed before anything is saved, so one
+# advert can never stop a whole update at the privacy check (as happened from 19 to 23 December 2026).
+_PERSONAL = (
+    (re.compile(r"[A-Za-z0-9._%+-]+@(?:gmail|googlemail|yahoo|hotmail|outlook|live|icloud|proton(?:mail)?)\.[a-z.]+", re.I), "[email in the advert]"),
+    (re.compile(r"(?:\+44\s?7\d{3}|\b07\d{3})\s?\d{3}\s?\d{3}\b"), "[phone in the advert]"),
+    (re.compile(r"\+91[\s-]?\d{5}[\s-]?\d{5}"), "[phone in the advert]"),
+)
+
+
+def redact_personal(obj: Any) -> Any:
+    """Copy of obj with personal email addresses and mobile numbers removed from every string."""
+    if isinstance(obj, str):
+        if "@" in obj or re.search(r"\d{3}", obj):
+            for pattern, label in _PERSONAL:
+                obj = pattern.sub(label, obj)
+        return obj
+    if isinstance(obj, dict):
+        return {k: redact_personal(v) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [redact_personal(v) for v in obj]
+    return obj
+
+
 def atomic_write_json(path: Path, obj: Any, *, compact: bool = False) -> None:
+    obj = redact_personal(obj)
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(prefix=".tmp-", dir=str(path.parent))
     try:

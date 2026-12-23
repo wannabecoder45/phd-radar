@@ -1,6 +1,7 @@
 """Merge duplicate records: exact canonical-URL matches first, then near-identical titles at the same institution."""
 from __future__ import annotations
 
+import re
 from difflib import SequenceMatcher
 
 from .util import canonical_url, norm_title
@@ -32,6 +33,21 @@ def merge_pair(a: dict, b: dict) -> dict:
     if also:
         merged["also_listed_at"] = sorted(set(merged.get("also_listed_at") or []) | also)
     return merged
+
+
+TRANSLATED = (("medie och kommunikationsvetenskap", "media communication studies"), ("media communication studies", "media communication studies"),
+              ("medie og kommunikasjonsvitenskap", "media communication studies"), ("barn digitala medier", "children digital media"), ("barn och digitala medier", "children digital media"),
+              ("statsvetenskap", "political science"), ("journalistik", "journalism"), ("sociologi", "sociology"))
+ROLE = re.compile(r"\b(?:doktorandtj[äa]nst|doktorand(?:er)?|stipendiat(?:er)?|promovend(?:us)?|doctoral (?:student|researcher|candidate)s?|"
+                  r"phd (?:position|student|candidate|researcher|fellowship)s?|minst en|one|two|a)\b|\bi\b|\bin\b", re.I)
+
+
+def _title(rec: dict) -> str:
+    """Comparable title: role words out and the common Nordic subject names in English, so a Swedish advert matches its translation."""
+    text = f" {norm_title(rec.get('title') or '')} "
+    for local, english in TRANSLATED:
+        text = text.replace(local, english)
+    return " ".join(ROLE.sub(" ", text).split()) or norm_title(rec.get("title") or "")
 
 
 def _same_deadline(a: dict, b: dict) -> bool:
@@ -83,7 +99,8 @@ def dedupe(items: list[dict], threshold: float = 0.88) -> list[dict]:
         for rec in sorted(group, key=_rank, reverse=True):
             title = norm_title(rec.get("title") or "")
             for i, other in enumerate(kept):
-                ratio = SequenceMatcher(None, title, norm_title(other.get("title") or "")).ratio()
+                ratio = max(SequenceMatcher(None, title, norm_title(other.get("title") or "")).ratio(),
+                            0.9 if len(_title(rec)) >= 12 and _title(rec) == _title(other) else 0)
                 if ratio >= threshold and _same_deadline(rec, other):
                     kept[i] = merge_pair(other, rec)
                     break

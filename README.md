@@ -98,6 +98,13 @@ Old vacancies are imported as historical and are never shown as open. Running th
 
 `.github/workflows/digest.yml` sends a daily or weekly digest of new exceptional matches, new funded positions, relevant grants, eligibility and funding changes, newly opened or reopened calls, deadlines at 30, 14, 7, 3 and 1 days, and follow-ups. Each item is sent once. Channels: ntfy (free app), a Telegram bot, or email over SMTP. Set-up steps are in `DEPLOYMENT.md`. The calendar export (`.ics`) in the website also gives you reminders 14, 7 and 1 day before deadlines, without any setup.
 
+## Fixed on 23 December 2026
+
+- From 19 to 23 December every refresh was thrown away: one advert contained a contact's Gmail address and the privacy check refused the whole update. Personal emails and mobile numbers are now removed from adverts before saving; the check still runs as a second line of defence.
+- Records kept from earlier runs are checked against today's rules, so menu links and off-topic adverts no longer linger.
+- jobs.ac.uk cards give their deadline ("Closes 11 Jan"), university and place. Links to brochures and staff pages no longer replace the advert.
+- New sources in `config/sources/december_2026.yml`: Times Higher Education, Nature Careers, academics.com and Sweden's public job service.
+
 ## Limits to know about
 
 - The first live run happens in your GitHub Actions. Until then, the source health page shows most sources as "not yet run". Expect some sources to fail on the first runs; the page shows why.

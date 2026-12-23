@@ -28,12 +28,33 @@ OPEN_COMPETITION = re.compile(
     r"international relations|sociology|media studies|communication studies|journalism|humanities)", re.I)
 # Bump when the relevance or filtering rules change: the next run then re-reads every advert in full,
 # so records kept under older rules are checked again.
-RULES_VERSION = "2026-12-18.2"
+RULES_VERSION = "2026-12-23.1"
 FUNDED_WORDS = re.compile(r"(fully[- ]funded|studentships?|scholarships?|stipend|funded|bursar)", re.I)
 # Titles naming a field outside the brief, even inside an AHRC or ESRC scheme.
 OFF_TOPIC_TITLE = re.compile(r"\b(?:epsrc|bbsrc|nerc|mrc|stfc|engineering|physical sciences|architect\w*|education|nursing|health|medic\w*|"
                              r"biolog\w*|chemi\w*|physic\w*|genetic\w*|materials?|climate|environment\w*|archaeolog\w*|music|theatre|"
-                             r"classics|law\b|economics|psycholog\w*|geograph\w*)", re.I)
+                             r"classics|law\b|economics|psycholog\w*|geograph\w*|operations management|marketing|quantitative finance|autis\w*|"
+                             r"detonation|circuits?|decarboni\w*|astronom\w*|seismolog\w*|crypto\w*|robotics|mechanic\w*|photonic\w*|energy)", re.I)
+
+
+def off_topic(title: str, rel: dict) -> bool:
+    """A title naming another field ("Genetic Circuits", "Operations Management") is out, unless it also names one of ours."""
+    return bool(OFF_TOPIC_TITLE.search(title)) and not any(h.get("where") == "title" and h.get("label") != OPEN_LABEL for h in rel.get("hits") or [])
+
+
+def still_fits(rec: dict, topics: dict, now: datetime) -> bool:
+    """Today's title and topic rules applied to a record kept from an earlier run. Hand-checked records always stay."""
+    if rec.get("curated"):
+        return True
+    title, rel = rec.get("title") or "", rec.get("relevance") or {}
+    if not is_phd(title, rec.get("description") or "") or stale_title(title, now.year, now.month) or off_topic(title, rel):
+        return False
+    weak = set(topics.get("weak_groups") or [])
+    hits = rel.get("hits") or []
+    return not hits or any(h.get("where") == "title" or h.get("tier") == "tier1" or h.get("label") not in weak for h in hits)
+
+
+OPEN_LABEL = "open competition in a relevant discipline"
 
 
 def tidy_title(title: str) -> str:
@@ -201,6 +222,8 @@ def from_raw(raw: dict, source: dict, now: datetime, topics: dict, countries: di
         rel["score"] = max(rel["score"], 5.0)
         raw = {**raw, "own_project": True}
     if rel["score"] < float(topics.get("min_relevance", 5)) and not source.get("keep_all"):
+        return None
+    if off_topic(title, rel) and not source.get("keep_all"):
         return None
     institution = clean_text(raw.get("institution") or raw.get("org") or source.get("institution") or "", 200)
     country = institution_country(institution) or raw.get("country") \

@@ -18,11 +18,11 @@ from .discover import candidates as discover_candidates, link_recruitment, updat
 from .grants import enrich_grants
 from .health import SourceRun, due, outcome_for_merge, update_health
 from .http import FetchError, PoliteFetcher, describe_error
-from .normalize import RULES_VERSION, apply_overrides, from_curated, from_grant, from_raw
+from .normalize import RULES_VERSION, apply_overrides, from_curated, from_grant, from_raw, still_fits
 from .sources import load_registry, summary as registry_summary
 from .store import DegradedRun, guard_counts, load_items, merge_opportunities, merge_simple, snapshot, write_dataset
 from .supervisors import prepare as prepare_supervisors
-from .util import Log, atomic_write_json, canonical_url, iso, now_utc, parse_iso
+from .util import Log, atomic_write_json, canonical_url, iso, now_utc, parse_iso, redact_personal
 
 FAILED_KINDS = {"blocked": "blocked", "robots": "robots", "offline": "offline"}
 
@@ -111,7 +111,7 @@ def run(mode: str = "refresh", *, offline: bool | None = None, only: list[str] |
     discovery = config.load_json(CACHE_DIR / "discovery.json", {}) or {}
     watch_doc = config.load_json(DATA_DIR / "watch.json", {}) or {}
     watch_state = {p["source_id"]: p for p in watch_doc.get("pages", [])}
-    existing_opps = load_items(DATA_DIR / "opportunities.json")
+    existing_opps = [r for r in load_items(DATA_DIR / "opportunities.json") if still_fits(r, config.topics(), now)]
     archive = load_items(DATA_DIR / "archive.json")
     topics = config.topics()
     countries = config.countries()
@@ -295,7 +295,7 @@ def run(mode: str = "refresh", *, offline: bool | None = None, only: list[str] |
         write_dataset(DATA_DIR / "opportunities.json", active, now)
         write_dataset(DATA_DIR / "archive.json", archive, now)
         snapshot(HISTORY_DIR, active, now)
-        (DATA_DIR / "feed.xml").write_text(rss_feed(active, now, os.environ.get("RADAR_SITE_URL", "")), "utf-8")
+        (DATA_DIR / "feed.xml").write_text(redact_personal(rss_feed(active, now, os.environ.get("RADAR_SITE_URL", ""))), "utf-8")
     write_dataset(DATA_DIR / "grants.json", grants_all, now)
     write_dataset(DATA_DIR / "supervisors.json", supervisors_all, now)
     write_dataset(DATA_DIR / "groups.json", groups_all, now)

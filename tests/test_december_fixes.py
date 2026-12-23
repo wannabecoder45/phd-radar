@@ -1,0 +1,53 @@
+from datetime import date, datetime, timezone
+
+import re
+from bs4 import BeautifulSoup
+
+from radar import config
+from radar.adapters.feeds import jobs_ac_uk_card, outbound_official_link
+from radar.dedupe import dedupe
+from radar.normalize import still_fits
+from radar.util import atomic_write_json, redact_personal
+from radar.validate import scan_text_for_private
+
+NOW = datetime(2026, 12, 23, tzinfo=timezone.utc)
+
+
+def test_personal_contact_in_an_advert_is_removed_not_fatal(tmp_path):
+    rec = {"items": [{"description": "Questions: " + "some.person" + "@" + "gmail.com or +44 7911" + " 123456", "email": "jobs@uni.ac.uk"}]}
+    path = tmp_path / "x.json"
+    atomic_write_json(path, rec)
+    text = path.read_text("utf-8")
+    assert not scan_text_for_private(text, "x") and "jobs@uni.ac.uk" in text
+    assert redact_personal(5) == 5
+
+
+def test_jobs_ac_uk_card_without_a_year():
+    html = """<div><div class=r><a href="/job/DTR322/x">AHRC PhD Studentship</a><p>AHSS</p><p>Oxford Brookes University</p>
+    <p>Location: Oxford</p><p>Salary: See advert</p><p>Closes</p><p>15 Jan</p></div><div><a href="/job/DTR323/y">Another one</a></div></div>"""
+    a = BeautifulSoup(html, "lxml").find("a")
+    out = jobs_ac_uk_card(a, re.compile(r"jobs\.ac\.uk/job/[A-Z0-9]+/"), "https://www.jobs.ac.uk/search/", date(2026, 12, 23))
+    assert out["deadline"] == "2027-01-15" and out["institution"] == "Oxford Brookes University" and out["location"] == "Oxford"
+
+
+def test_brochures_and_staff_pages_are_not_the_advert():
+    html = '<a href="https://www.eur.nl/en/media/2023-06-brochure-working">More information</a><a href="https://werkenbij.eur.nl/vacature/123456">Apply</a>'
+    assert outbound_official_link(html, "https://www.academictransfer.com/en/jobs/1") == "https://werkenbij.eur.nl/vacature/123456"
+
+
+def test_old_junk_is_rechecked():
+    topics = config.topics()
+    rec = lambda title, *hits: {"title": title, "description": "PhD", "relevance": {"hits": list(hits)}}
+    open_hit = {"tier": "tier2", "label": "open competition in a relevant discipline", "where": "title"}
+    assert not still_fits(rec("EPSRC DLA Studentship - Robust Genetic Circuits", open_hit), topics, NOW)
+    assert not still_fits(rec("PhD candidate in Operations Management", {"tier": "tier2", "label": "political behaviour", "where": "text"}), topics, NOW)
+    assert not still_fits(rec("PhD degrees", {"tier": "tier1", "label": "journalism and news", "where": "text"}), topics, NOW)
+    assert still_fits(rec("PhD in Media and Communication", {"tier": "tier2", "label": "communication and media", "where": "title"}), topics, NOW)
+    assert still_fits({**rec("Offene Stellen"), "curated": True}, topics, NOW)
+
+
+def test_swedish_advert_merges_with_its_translation():
+    base = {"institution": "Lund University", "country": "SE", "dates": {}, "application": {}, "link_quality": "official"}
+    out = dedupe([{**base, "id": "a", "title": "Doktorand i medie- och kommunikationsvetenskap (barn och digitala medier)"},
+                  {**base, "id": "b", "title": "Doctoral student in Media and Communication Studies (children and digital media)"}])
+    assert len(out) == 1
