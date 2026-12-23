@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:55:19Z",
+ "generated_at": "2026-12-23T23:03:37Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1568,6 +1568,32 @@
    "type": "new",
    "id": "opp-1119197621db",
    "title": "AHRC Doctoral Focal Award - A Golden Thread"
+  },
+  {
+   "at": "2026-12-23T23:03:37Z",
+   "type": "changed",
+   "id": "opp-383c5addbc68",
+   "title": "PhD position in Responsible AI",
+   "fields": [
+    "funding/class",
+    "funding/annual_amount",
+    "funding/monthly_amount",
+    "funding/international_eligible",
+    "funding/international_fees_covered"
+   ],
+   "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
+  },
+  {
+   "at": "2026-12-23T23:03:37Z",
+   "type": "possibly_closed",
+   "id": "opp-1a3625bac63d",
+   "title": "PhD Studentship - Postgraduate Research Training in Social Sciences (ESRC funded)"
+  },
+  {
+   "at": "2026-12-23T23:03:37Z",
+   "type": "possibly_closed",
+   "id": "opp-4ea95b4428e9",
+   "title": "Campbell PhD Studentship in Politics and International Relations"
   }
  ]
 }
