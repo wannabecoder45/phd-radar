@@ -103,7 +103,8 @@ Old vacancies are imported as historical and are never shown as open. Running th
 - From 19 to 23 December every refresh was thrown away: one advert contained a contact's Gmail address and the privacy check refused the whole update. Personal emails and mobile numbers are now removed from adverts before saving; the check still runs as a second line of defence.
 - Records kept from earlier runs are checked against today's rules, so menu links and off-topic adverts no longer linger.
 - jobs.ac.uk cards give their deadline ("Closes 11 Jan"), university and place. Links to brochures and staff pages no longer replace the advert.
-- New sources in `config/sources/december_2026.yml`: Times Higher Education, Nature Careers, academics.com and Sweden's public job service.
+- Notices published more than 120 days ago need a deadline still to come, so years-old mailing-list posts are not shown as open.
+- New sources in `config/sources/december_2026.yml`: Times Higher Education, academics.com and Sweden's public job service.
 
 ## Limits to know about
 

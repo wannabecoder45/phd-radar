@@ -57,7 +57,8 @@ def _same_deadline(a: dict, b: dict) -> bool:
 
 
 def _inst_key(rec: dict) -> str:
-    words = norm_title(rec.get("institution") or "").split()
+    name = re.sub(r"^(lund|göteborg|stockholm|uppsala|umeå|linköping|malmö|örebro|karlstad)s? universitet\b", r"\1 university", (rec.get("institution") or "").lower())
+    words = norm_title(name).split()
     return " ".join(words[:3])
 
 
@@ -115,6 +116,11 @@ def dedupe(items: list[dict], threshold: float = 0.88) -> list[dict]:
         title = norm_title(rec.get("title") or "")
         for i, other in enumerate(merged):
             other_title = norm_title(other.get("title") or "")
+            if len(_title(rec)) >= 18 and _title(rec) == _title(other) and _same_deadline(rec, other) \
+                    and (not rec.get("country") or not other.get("country") or rec.get("country") == other.get("country")) \
+                    and (_inst_key(rec) == _inst_key(other) or "NordMedia" in f"{rec.get('institution')} {other.get('institution')}"):
+                merged[i] = merge_pair(other, rec)
+                break
             if min(len(title), len(other_title)) < 24:
                 continue
             countries_ok = not rec.get("country") or not other.get("country") or rec.get("country") == other.get("country")

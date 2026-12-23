@@ -51,3 +51,22 @@ def test_swedish_advert_merges_with_its_translation():
     out = dedupe([{**base, "id": "a", "title": "Doktorand i medie- och kommunikationsvetenskap (barn och digitala medier)"},
                   {**base, "id": "b", "title": "Doctoral student in Media and Communication Studies (children and digital media)"}])
     assert len(out) == 1
+
+
+def test_years_old_notices_are_not_open():
+    from radar.normalize import from_raw, out_of_date
+    raw = {"title": "PhD position in media studies", "url": "https://ecrea.eu/page-18206/9072616", "published": "Tue, 07 Jul 2020 10:00:00 GMT",
+           "summary": "PhD position in media studies and journalism, salary."}
+    src = {"id": "x", "name": "ECREA"}
+    assert from_raw(raw, src, NOW, config.topics(), config.countries()) is None
+    fresh = {**raw, "published": "Tue, 15 Dec 2026 10:00:00 GMT"}
+    assert from_raw(fresh, src, NOW, config.topics(), config.countries())
+    assert from_raw({**fresh, "title": "ECREA webinar: publishing for PhD students in media studies"}, src, NOW, config.topics(), config.countries()) is None
+    assert not out_of_date("2020-01-01T00:00:00Z", "2027-02-01T00:00:00Z", NOW)
+
+
+def test_lunds_universitet_is_lund_university():
+    base = {"country": "SE", "dates": {}, "application": {}, "link_quality": "official"}
+    out = dedupe([{**base, "id": "a", "institution": "Lunds Universitet", "title": "Doktorand i medie- och kommunikationsvetenskap (barn och digitala medier)"},
+                  {**base, "id": "b", "institution": "Lund University", "title": "Doctoral student in Media and Communication Studies (children and digital media)"}])
+    assert len(out) == 1

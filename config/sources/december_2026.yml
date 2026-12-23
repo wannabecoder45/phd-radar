@@ -1,13 +1,10 @@
 # Added 23 December 2026. Each one answered a live test from GitHub's servers before it was added.
 - {id: the-unijobs-phd, name: "Times Higher Education unijobs: PhD and doctoral posts", category: portal, country: null, adapter: rss, schedule: six_hourly,
-   status_hint: verified_live, url: "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=phd",
+   status_hint: verified_live, title_org_prefix: true, url: "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=phd",
    urls: ["https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=phd+media", "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=phd+communication",
           "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=phd+sociology", "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=phd+politics",
           "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=doctoral+researcher", "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=predoctoral",
           "https://www.timeshighereducation.com/unijobs/jobsrss/?keywords=studentship"]}
-- {id: nature-careers-phd, name: "Nature Careers: PhDs in society, communication and AI", category: portal, country: null, adapter: rss, schedule: daily,
-   status_hint: verified_live, url: "https://www.nature.com/naturecareers/jobsrss/?keywords=phd+society",
-   urls: ["https://www.nature.com/naturecareers/jobsrss/?keywords=phd+society", "https://www.nature.com/naturecareers/jobsrss/?keywords=phd+communication", "https://www.nature.com/naturecareers/jobsrss/?keywords=doctoral+social+science"]}
 - {id: academics-com-phd, name: "academics.com: doctoral posts in Germany, Austria and Switzerland", category: portal, country: DE, adapter: html_links, schedule: daily,
    status_hint: verified_live, url: "https://www.academics.com/jobs", query_param: q, link_pattern: 'academics\.com/jobs/[a-z0-9-]+-\d{6,}$', follow_details: true, max_follow: 12,
    queries: ["phd communication", "phd journalism", "phd media", "phd digital society", "phd political science", "doctoral artificial intelligence society"]}

@@ -233,6 +233,7 @@ def run(mode: str = "refresh", *, offline: bool | None = None, only: list[str] |
         legit = len(newly_archived) + sum(1 for r in existing_opps if r.get("status") == "expired")
         guard_counts(len([r for r in existing_opps if r.get("status") not in ("expired",)]), len(active), legit_drop=legit)
         archive = _merge_archive(archive, newly_archived + [{**h, "archived_at": h.get("archived_at") or iso(now)} for h in historical])
+        active = dedupe(active)          # a new copy can match a record kept from an earlier run
         opps_written = True
     except DegradedRun as exc:
         log.error("degraded_run", reason=str(exc))

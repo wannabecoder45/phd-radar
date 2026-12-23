@@ -8,9 +8,10 @@ from __future__ import annotations
 import copy
 import json
 import re
-from datetime import datetime
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 
-from .extract import (stale_title, COUNTRY_TZ, classify_funding, detect_country, extract_deadlines, extract_requirements,
+from .extract import (PHD_ROLE, stale_title, COUNTRY_TZ, classify_funding, detect_country, extract_deadlines, extract_requirements,
                       extract_start, institution_country, is_phd, relevance, to_utc)
 from .util import canonical_url, clean_text, host_of, iso, parse_iso, sha1
 
@@ -28,7 +29,7 @@ OPEN_COMPETITION = re.compile(
     r"international relations|sociology|media studies|communication studies|journalism|humanities)", re.I)
 # Bump when the relevance or filtering rules change: the next run then re-reads every advert in full,
 # so records kept under older rules are checked again.
-RULES_VERSION = "2026-12-23.1"
+RULES_VERSION = "2026-12-23.2"
 FUNDED_WORDS = re.compile(r"(fully[- ]funded|studentships?|scholarships?|stipend|funded|bursar)", re.I)
 # Titles naming a field outside the brief, even inside an AHRC or ESRC scheme.
 OFF_TOPIC_TITLE = re.compile(r"\b(?:epsrc|bbsrc|nerc|mrc|stfc|engineering|physical sciences|architect\w*|education|nursing|health|medic\w*|"
@@ -42,12 +43,35 @@ def off_topic(title: str, rel: dict) -> bool:
     return bool(OFF_TOPIC_TITLE.search(title)) and not any(h.get("where") == "title" and h.get("label") != OPEN_LABEL for h in rel.get("hits") or [])
 
 
+MAX_AGE_DAYS = 120
+EVENT_TITLE = re.compile(r"\b(?:webinar|workshop|conference|summer (?:school|doctoral programme)|winter school|survey|questionnaire|mentoring|call for papers|handbook|symposium|seminar)\b", re.I)
+
+
+def out_of_date(published, close_utc, now: datetime) -> bool:
+    """A notice published months ago counts as open only if it states a deadline that is still to come. Mailing-list
+    feeds such as ECREA's go back years, and most old notices give no date a reader could check."""
+    when = parse_iso(published) if published else None
+    if when is None and published:
+        try:
+            when = parsedate_to_datetime(str(published))
+            when = when if when.tzinfo else when.replace(tzinfo=timezone.utc)
+        except (TypeError, ValueError):
+            return False
+    close = parse_iso(close_utc) if close_utc else None
+    return bool(when and (now - when).days > MAX_AGE_DAYS and not (close and close >= now))
+
+
 def still_fits(rec: dict, topics: dict, now: datetime) -> bool:
     """Today's title and topic rules applied to a record kept from an earlier run. Hand-checked records always stay."""
     if rec.get("curated"):
         return True
     title, rel = rec.get("title") or "", rec.get("relevance") or {}
-    if not is_phd(title, rec.get("description") or "") or stale_title(title, now.year, now.month) or off_topic(title, rel):
+    if out_of_date(rec.get("published"), (rec.get("dates") or {}).get("close_utc"), now):
+        return False
+    # the whole of ECREA's old notices came in on 23 December 2026; only notices naming a doctoral post in the title count
+    if "ecrea.eu/" in str(rec.get("canonical_url")) and not (PHD_ROLE.search(title) and rec.get("published")):
+        return False
+    if EVENT_TITLE.search(title) or not is_phd(title, rec.get("description") or "") or stale_title(title, now.year, now.month) or off_topic(title, rel):
         return False
     weak = set(topics.get("weak_groups") or [])
     hits = rel.get("hits") or []
@@ -213,7 +237,7 @@ def from_raw(raw: dict, source: dict, now: datetime, topics: dict, countries: di
         return None
     if not source.get("trust_phd") and not is_phd(title, text):
         return None
-    if stale_title(title, now.year, now.month):
+    if stale_title(title, now.year, now.month) or EVENT_TITLE.search(title) or ("ecrea.eu/" in url and not PHD_ROLE.search(title)):
         return None
     rel = relevance(title, text, topics)
     if rel["score"] < float(topics.get("min_relevance", 5)) and OPEN_COMPETITION.search(title) and not rel["negative"] \
@@ -270,6 +294,8 @@ def from_raw(raw: dict, source: dict, now: datetime, topics: dict, countries: di
         "published": raw.get("published"),
         "own_project": bool(raw.get("own_project")),
     }
+    if out_of_date(rec["published"], dates.get("close_utc"), now):
+        return None
     rec["status"] = status_for(rec["dates"], now)
     rec["content_hash"] = content_hash(rec)
     return rec

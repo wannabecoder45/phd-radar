@@ -178,10 +178,15 @@ def rss(source: dict, ctx: Context) -> AdapterResult:
             link = entry.get("link")
             if not title or not link:
                 continue
+            org = None
+            if source.get("title_org_prefix") and (m := re.match(r"([^:]{3,90}):\s+(.{8,})$", title)):   # "AALTO UNIVERSITY: Doctoral Researcher"
+                org, title = m.group(1).strip(), m.group(2).strip()
+                if org.isupper():
+                    org = " ".join(w if i and w in ("of", "and", "the", "for", "in", "at") else w.capitalize() for i, w in enumerate(org.lower().split()))
             result.items.append({
                 "title": title, "url": link, "summary": clean_text(entry.get("summary") or entry.get("description"), 3000),
                 "published": entry.get("published") or entry.get("updated"),
-                "institution": source.get("institution"), "country": source.get("country"),
+                "institution": org or source.get("institution"), "country": source.get("country"),
             })
     _follow([i for i in result.items if is_phd(i["title"], i.get("summary", ""))], source, ctx, result)
     return result

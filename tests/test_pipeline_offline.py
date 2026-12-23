@@ -9,6 +9,7 @@ from pathlib import Path
 import pytest
 
 from radar import config
+from radar.dedupe import dedupe
 from radar.normalize import still_fits
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -16,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def fitting(items):
     """Records that today's title and topic rules keep: old ones that no longer fit are removed on purpose."""
-    return [r for r in items if still_fits(r, config.topics(), datetime.now(timezone.utc))]
+    return dedupe([r for r in items if still_fits(r, config.topics(), datetime.now(timezone.utc))])
 
 
 @pytest.fixture
