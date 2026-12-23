@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:21:13Z",
+ "generated_at": "2026-12-23T06:07:46Z",
  "mode": "refresh",
  "tracking_since": "2026-12-18T01:32:05Z",
  "rules_version": "2026-12-23.3",
@@ -7,7 +7,7 @@
  "offline": false,
  "degraded": false,
  "last_success_at": "2026-12-23T05:21:13Z",
- "last_curated_merge_at": "2026-12-23T05:21:13Z",
+ "last_curated_merge_at": "2026-12-23T06:07:46Z",
  "refresh_cron": "17 */6 * * *",
  "weekly_cron": "41 3 * * 1",
  "next_refresh_utc": "2026-12-23T06:17:00Z",
@@ -132,12 +132,12 @@
   }
  },
  "run": {
-  "attempted": 5,
-  "ok": 5,
+  "attempted": 0,
+  "ok": 0,
   "failed": 0,
-  "skipped": 1044,
-  "duration_s": 37.5,
-  "requests": 26,
+  "skipped": 1049,
+  "duration_s": 1.0,
+  "requests": 0,
   "cache_hits": 0,
   "opportunities_written": true
  }
