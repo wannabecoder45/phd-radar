@@ -1,31 +1,29 @@
 {
- "generated_at": "2026-12-23T00:59:55Z",
+ "generated_at": "2026-12-23T01:23:40Z",
  "mode": "refresh",
  "tracking_since": "2026-12-18T01:32:05Z",
- "rules_version": "2026-12-23.1",
+ "rules_version": "2026-12-23.2",
  "pipeline_version": "1.0.0",
  "offline": false,
  "degraded": false,
- "last_success_at": "2026-12-23T00:59:55Z",
- "last_curated_merge_at": "2026-12-23T00:59:55Z",
+ "last_success_at": "2026-12-23T01:23:40Z",
+ "last_curated_merge_at": "2026-12-23T01:23:40Z",
  "refresh_cron": "17 */6 * * *",
  "weekly_cron": "41 3 * * 1",
  "next_refresh_utc": "2026-12-23T06:17:00Z",
  "counts": {
-  "opportunities": 123,
+  "opportunities": 43,
   "by_status": {
-   "open": 122,
-   "possibly_closed": 1
+   "open": 43
   },
   "by_class": {
    "competitive_full_scholarship": 5,
    "fully_funded_international": 3,
-   "unconfirmed": 90,
-   "salaried": 24,
-   "partial": 1
+   "unconfirmed": 29,
+   "salaried": 6
   },
-  "new_today": 81,
-  "new_week": 123,
+  "new_today": 4,
+  "new_week": 43,
   "verified_manual": 12,
   "grants": 6,
   "grants_recent": 5,
@@ -36,30 +34,30 @@
   "archive": 124
  },
  "sources": {
-  "implemented": 464,
-  "enabled": 446,
-  "ok_last_run": 341,
-  "ever_succeeded": 346,
-  "failed": 62,
-  "blocked": 57,
+  "implemented": 471,
+  "enabled": 453,
+  "ok_last_run": 350,
+  "ever_succeeded": 354,
+  "failed": 61,
+  "blocked": 56,
   "untested": 0,
   "disabled": 4,
   "by_status": {
-   "ok": 341,
+   "ok": 350,
    "blocked_known": 14,
-   "robots": 9,
-   "failed": 62,
-   "blocked": 34,
+   "robots": 7,
+   "failed": 61,
+   "blocked": 35,
    "disabled": 4
   }
  },
  "registry": {
-  "total": 464,
-  "enabled": 446,
+  "total": 471,
+  "enabled": 453,
   "by_category": {
-   "university": 293,
-   "portal": 69,
-   "institute": 45,
+   "university": 299,
+   "portal": 68,
+   "institute": 47,
    "curated": 1,
    "aggregator": 1,
    "grant_db": 2,
@@ -69,7 +67,7 @@
    "dtp": 22
   },
   "by_adapter": {
-   "rss": 21,
+   "rss": 20,
    "html_links": 113,
    "json_api": 4,
    "jobbnorge": 1,
@@ -80,7 +78,7 @@
    "openalex": 1,
    "ecb": 1,
    "page_watch": 29,
-   "auto_discover": 290
+   "auto_discover": 298
   },
   "by_status_hint": {
    "verified_globalopp": 82,
@@ -88,22 +86,22 @@
    "untested": 13,
    "local": 1,
    "unverified_url": 64,
-   "verified_live": 6,
+   "verified_live": 5,
    "verified_web": 24,
    "covered": 4,
    "discovery": 232,
-   "auto_added": 24
+   "auto_added": 32
   },
   "by_country": {
-   "GB": 148,
+   "GB": 149,
    "DK": 11,
-   "DE": 56,
-   "SE": 25,
-   "none": 26,
+   "DE": 59,
+   "SE": 26,
+   "none": 25,
    "FI": 12,
    "CH": 16,
-   "NL": 18,
-   "NO": 4,
+   "NL": 19,
+   "NO": 6,
    "EU": 5,
    "BE": 11,
    "IT": 16,
@@ -134,13 +132,13 @@
   }
  },
  "run": {
-  "attempted": 445,
-  "ok": 340,
-  "failed": 105,
+  "attempted": 452,
+  "ok": 349,
+  "failed": 103,
   "skipped": 0,
-  "duration_s": 916.6,
-  "requests": 1689,
-  "cache_hits": 23,
+  "duration_s": 1023.3,
+  "requests": 1723,
+  "cache_hits": 129,
   "opportunities_written": true
  }
 }

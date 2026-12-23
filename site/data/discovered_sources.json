@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T00:59:55Z",
- "candidates_waiting": 18,
+ "generated_at": "2026-12-23T01:23:40Z",
+ "candidates_waiting": 10,
  "sources": [
   {
    "id": "disc-universidade-de-santiago-de-compostela",
@@ -542,6 +542,134 @@
     "sup-oa-a5074390595"
    ],
    "added_at": "2026-12-23T00:59:55Z"
+  },
+  {
+   "id": "disc-parthenope-university-of-naples",
+   "name": "Parthenope University of Naples",
+   "institution": "Parthenope University of Naples",
+   "country": "IT",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5027999221"
+   ],
+   "added_at": "2026-12-23T01:23:40Z"
+  },
+  {
+   "id": "disc-sintef",
+   "name": "SINTEF",
+   "institution": "SINTEF",
+   "country": "NO",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5018527445"
+   ],
+   "added_at": "2026-12-23T01:23:40Z"
+  },
+  {
+   "id": "disc-th-koln-university-of-applied-sciences",
+   "name": "TH Köln - University of Applied Sciences",
+   "institution": "TH Köln - University of Applied Sciences",
+   "country": "DE",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5027304788"
+   ],
+   "added_at": "2026-12-23T01:23:40Z"
+  },
+  {
+   "id": "disc-technische-universitat-darmstadt",
+   "name": "Technische Universität Darmstadt",
+   "institution": "Technische Universität Darmstadt",
+   "country": "DE",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5082912598"
+   ],
+   "added_at": "2026-12-23T01:23:40Z"
+  },
+  {
+   "id": "disc-universidad-san-jorge",
+   "name": "Universidad San Jorge",
+   "institution": "Universidad San Jorge",
+   "country": "ES",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5027576828"
+   ],
+   "added_at": "2026-12-23T01:23:40Z"
+  },
+  {
+   "id": "disc-universidad-san-pablo-ceu",
+   "name": "Universidad San Pablo CEU",
+   "institution": "Universidad San Pablo CEU",
+   "country": "ES",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5076866432"
+   ],
+   "added_at": "2026-12-23T01:23:40Z"
+  },
+  {
+   "id": "disc-universidad-de-alcala",
+   "name": "Universidad de Alcalá",
+   "institution": "Universidad de Alcalá",
+   "country": "ES",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5077239742"
+   ],
+   "added_at": "2026-12-23T01:23:40Z"
+  },
+  {
+   "id": "disc-universidad-de-granada",
+   "name": "Universidad de Granada",
+   "institution": "Universidad de Granada",
+   "country": "ES",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5049520403"
+   ],
+   "added_at": "2026-12-23T01:23:40Z"
   }
  ]
 }

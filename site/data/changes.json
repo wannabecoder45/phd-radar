@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:59:55Z",
+ "generated_at": "2026-12-23T01:23:40Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1356,6 +1356,79 @@
    "title": "Swedish Research Council",
    "summary": "The page changed",
    "url": "https://www.vr.se/english.html"
+  },
+  {
+   "at": "2026-12-23T01:23:40Z",
+   "type": "new",
+   "id": "opp-a053c36511cb",
+   "title": "Hochschule für Musik, Theater und Medien Hannover"
+  },
+  {
+   "at": "2026-12-23T01:23:40Z",
+   "type": "changed",
+   "id": "opp-65447c3f117b",
+   "title": "Doctoral Researcher in Responsible AI in Craft",
+   "fields": [
+    "funding/annual_amount",
+    "funding/monthly_amount"
+   ],
+   "summary": "Changed: funding amount"
+  },
+  {
+   "at": "2026-12-23T01:23:40Z",
+   "type": "source_added",
+   "id": "disc-parthenope-university-of-naples",
+   "title": "Parthenope University of Naples",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T01:23:40Z",
+   "type": "source_added",
+   "id": "disc-sintef",
+   "title": "SINTEF",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T01:23:40Z",
+   "type": "source_added",
+   "id": "disc-th-koln-university-of-applied-sciences",
+   "title": "TH Köln - University of Applied Sciences",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T01:23:40Z",
+   "type": "source_added",
+   "id": "disc-technische-universitat-darmstadt",
+   "title": "Technische Universität Darmstadt",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T01:23:40Z",
+   "type": "source_added",
+   "id": "disc-universidad-san-jorge",
+   "title": "Universidad San Jorge",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T01:23:40Z",
+   "type": "source_added",
+   "id": "disc-universidad-san-pablo-ceu",
+   "title": "Universidad San Pablo CEU",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T01:23:40Z",
+   "type": "source_added",
+   "id": "disc-universidad-de-alcala",
+   "title": "Universidad de Alcalá",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T01:23:40Z",
+   "type": "source_added",
+   "id": "disc-universidad-de-granada",
+   "title": "Universidad de Granada",
+   "summary": "Added automatically because a potential supervisor works there."
   }
  ]
 }
