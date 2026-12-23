@@ -29,13 +29,13 @@ OPEN_COMPETITION = re.compile(
     r"international relations|sociology|media studies|communication studies|journalism|humanities)", re.I)
 # Bump when the relevance or filtering rules change: the next run then re-reads every advert in full,
 # so records kept under older rules are checked again.
-RULES_VERSION = "2026-12-23.2"
+RULES_VERSION = "2026-12-23.3"
 FUNDED_WORDS = re.compile(r"(fully[- ]funded|studentships?|scholarships?|stipend|funded|bursar)", re.I)
 # Titles naming a field outside the brief, even inside an AHRC or ESRC scheme.
 OFF_TOPIC_TITLE = re.compile(r"\b(?:epsrc|bbsrc|nerc|mrc|stfc|engineering|physical sciences|architect\w*|education|nursing|health|medic\w*|"
                              r"biolog\w*|chemi\w*|physic\w*|genetic\w*|materials?|climate|environment\w*|archaeolog\w*|music|theatre|"
                              r"classics|law\b|economics|psycholog\w*|geograph\w*|operations management|marketing|quantitative finance|autis\w*|"
-                             r"detonation|circuits?|decarboni\w*|astronom\w*|seismolog\w*|crypto\w*|robotics|mechanic\w*|photonic\w*|energy)", re.I)
+                             r"detonation|circuits?|decarboni\w*|astronom\w*|seismolog\w*|crypto\w*|robotics|mechanic\w*|photonic\w*|energy|cardiac|surgery|surgical|ing[ée]nieur\w*|sustainab\w*)", re.I)
 
 
 def off_topic(title: str, rel: dict) -> bool:
@@ -61,11 +61,28 @@ def out_of_date(published, close_utc, now: datetime) -> bool:
     return bool(when and (now - when).days > MAX_AGE_DAYS and not (close and close >= now))
 
 
+def names_a_position(title: str, rel: dict) -> bool:
+    """For university sites read through their general vacancy pages, where menus and advice pages look like adverts:
+    the title itself must name a doctoral post or award and one of the subjects (or an open round in them)."""
+    if SITE_PAGE.search(title) or not PHD_ROLE.search(title):
+        return False
+    return any(h.get("where") == "title" for h in rel.get("hits") or [])
+
+
+SITE_PAGE = re.compile(r"^(?:our|unsere|current|prospective|how to|candidater|des emplois|bewerbung\w*)\b|prospective phd|current phd|phd home|"
+                       r"training centres?\b(?!.*studentship)|master- und", re.I)
+
+
 def still_fits(rec: dict, topics: dict, now: datetime) -> bool:
     """Today's title and topic rules applied to a record kept from an earlier run. Hand-checked records always stay."""
     if rec.get("curated"):
         return True
     title, rel = rec.get("title") or "", rec.get("relevance") or {}
+    if re.match(r"[A-Z][A-Z ,'&-]{7,}: ", title):         # an older copy with the university still in the title; it is read again without it
+        return False
+    ids = rec.get("source_ids") or []
+    if ids and all(str(i).startswith(("wide-", "uni-", "disc-")) for i in ids) and not names_a_position(title, rel):
+        return False
     if out_of_date(rec.get("published"), (rec.get("dates") or {}).get("close_utc"), now):
         return False
     # the whole of ECREA's old notices came in on 23 December 2026; only notices naming a doctoral post in the title count
@@ -248,6 +265,8 @@ def from_raw(raw: dict, source: dict, now: datetime, topics: dict, countries: di
     if rel["score"] < float(topics.get("min_relevance", 5)) and not source.get("keep_all"):
         return None
     if off_topic(title, rel) and not source.get("keep_all"):
+        return None
+    if source.get("adapter") == "auto_discover" and not names_a_position(title, rel):
         return None
     institution = clean_text(raw.get("institution") or raw.get("org") or source.get("institution") or "", 200)
     country = institution_country(institution) or raw.get("country") \

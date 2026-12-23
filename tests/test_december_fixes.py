@@ -70,3 +70,14 @@ def test_lunds_universitet_is_lund_university():
     out = dedupe([{**base, "id": "a", "institution": "Lunds Universitet", "title": "Doktorand i medie- och kommunikationsvetenskap (barn och digitala medier)"},
                   {**base, "id": "b", "institution": "Lund University", "title": "Doctoral student in Media and Communication Studies (children and digital media)"}])
     assert len(out) == 1
+
+
+def test_university_menu_pages_are_not_positions():
+    from radar.normalize import from_raw
+    src = {"id": "wide-x", "name": "X University", "adapter": "auto_discover", "country": "DE"}
+    raw = lambda title: {"title": title, "url": "https://x.de/jobs/12345", "text": "PhD funding for journalism, media and communication research on platform governance. Studentship."}
+    get = lambda title: from_raw(raw(title), src, NOW, config.topics(), config.countries())
+    for junk in ("PhD Home Current PhD-Students Prospective PhD Students", "Doctoral Training Centres", "Unsere Stipendiat*innen",
+                 "Bewerbungszeitr\u00e4ume f\u00fcr Master- und PhD-Studieng\u00e4nge", "PhD position in Cardiac Surgery"):
+        assert get(junk) is None, junk
+    assert get("PhD position in Platform Governance")
