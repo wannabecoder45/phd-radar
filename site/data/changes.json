@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:20:21Z",
+ "generated_at": "2026-12-23T00:59:55Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -596,6 +596,766 @@
    "id": "disc-hamburg-media-school",
    "title": "Hamburg Media School",
    "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "changed",
+   "id": "cur-mgs-dtp-2027",
+   "title": "Midlands Graduate School ESRC DTP studentships, October 2027 entry",
+   "fields": [
+    "dates/academic_deadline/utc"
+   ],
+   "summary": "Changed: application deadline"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "changed",
+   "id": "cur-liss-dtp-2027",
+   "title": "LISS DTP Open Competition ESRC studentships, October 2027 entry",
+   "fields": [
+    "dates/academic_deadline/utc"
+   ],
+   "summary": "Changed: application deadline"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "changed",
+   "id": "opp-95c77937817d",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap",
+   "fields": [
+    "dates/academic_deadline/utc"
+   ],
+   "summary": "Changed: application deadline"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-3260cdb3e35a",
+   "title": "Doktorand i medie- och kommunikationsvetenskap (barn och digitala medier)"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "changed",
+   "id": "opp-383c5addbc68",
+   "title": "PhD position in Responsible AI",
+   "fields": [
+    "funding/class",
+    "funding/annual_amount",
+    "funding/monthly_amount",
+    "funding/international_eligible",
+    "funding/international_fees_covered"
+   ],
+   "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-c7bbd75c1cb6",
+   "title": "Open positions (2x PhD) on the formation, projection, and reception of strategic narratives in Europe"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-01f3dcd397df",
+   "title": "Advanced School on AI Research Practice in Media and Communication"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-e93bb5d18129",
+   "title": "World Summer School “Communication, Information Integrity, Social Justice and Democracy”"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-598aadb227a8",
+   "title": "Two PhDs positions on Persuasive AI Futures"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-99da690c873a",
+   "title": "ECREA Task Force webinar: Publishing in U.S. Academic Journals"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-c29f343727a6",
+   "title": "Ukraine Task Force Webinar on Academic Mobility and International Fellowships"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-3e70fcba13eb",
+   "title": "The Handbook of Artificial Intelligence and Journalism"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-d1a0e8d15fb8",
+   "title": "11 Doctoral Researchers in the Research Training Group"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-d47e1b78bf06",
+   "title": "ECREA Workshop Series: Methods for Media and Communication Research"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-0bf070c7f40d",
+   "title": "Trans-Atlantic Partnership Research Fellow (PhD student position) to study independent journalisms"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-d073681cfb8f",
+   "title": "2 PhD Scholarships: Polarisation and Partisanship in Australian and International Public Debates"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-ccff939037d8",
+   "title": "IAMCR Presidential PhD Research Webinar: News Agencies in Transition: An Exploration of Their Status Quo, Challenges, and Future Prospects"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-4ebe4a6f014a",
+   "title": "10 fully-funded PhD studentships"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-af372b161969",
+   "title": "Request for Survey Participation for PhD Research on Social Networking Sites and Culture of Following"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-12870c176445",
+   "title": "Constructive Journalism - Precedents, Principles, and Practices"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-4aab5fb799ac",
+   "title": "International Doctoral Summer School \"The values of the commons in the digital society\""
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-a56da2919537",
+   "title": "PhD Position in Media History (with a focus on maintenance and communication)"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-675b3cca2b5a",
+   "title": "Faculty Positions in Mass Communication"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-a173a8bd8d28",
+   "title": "Datafication of Public Opinion and the Public Sphere How Extraction Replaced Expression of Opinion"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-d0aaa1254921",
+   "title": "PhD fellowship in Communication and Artificial Intelligence"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-e6a0918a36b2",
+   "title": "Fully funded PhD position: Research Training Group \"Digital Platform Ecosystems"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-feec17a68461",
+   "title": "Artificial Intelligence in News Media: the Case of Local Journalism"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-710fe195034c",
+   "title": "Teaching Media Development"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-205d231cd472",
+   "title": "Doctoral student – Graduate Research Assistant (0.65 FTE)"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-fc36091badb3",
+   "title": "Two full-time/4 years PhD positions (linguistics, communication studies)"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-950a5d88b54b",
+   "title": "Six PhD short-term fellowships"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-4f9d5face38e",
+   "title": "Research Assistant/ PhD Candidate"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-cc6b0d901380",
+   "title": "Doctoral position in Communication Sciences: Sound Studies"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-23682284c1f1",
+   "title": "The AHRC-funded Midlands4Cities Doctoral Training Partnership (M4C)"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-3727fc6deaed",
+   "title": "Instructor (Communication, PR, Marketing, Journalism)"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-bf01d75dea85",
+   "title": "PhD in Information and Media"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-b5f1df431d4a",
+   "title": "ECREA Diaspora, Media and Migration Section Conference and PhD Workshop"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-28ec890e8220",
+   "title": "12 Predoctoral Contracts in ICT & Social Impact"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-b699d1bd6acf",
+   "title": "PhD fellowship with the title PAY4PLAY: Entrepreneurial Organizing in the Platform Society (5+3)"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-ea1eeda208bc",
+   "title": "PhD Studentship in Media Audience Measurement: Methods, Institutions, and Power"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-23663e2bdb32",
+   "title": "Doctoral Research Position with focus on qualitative content analysis"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-830861955fb6",
+   "title": "Doctoral Research Position with focus on automated text analysis and computational social science"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-07fca43ccde5",
+   "title": "1 x 1,0 PhD position (f/m/d) in Computational Social Science"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-ec93b0c2d2c8",
+   "title": "Doctoral Scholarship Media (Media & Prison Studies–US & UK)"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-9b1e2978d729",
+   "title": "Researcher: Video On Demand, business models and carbon footprint"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-3a89aaa26495",
+   "title": "9 PhD Positions in European Joint Degree Programme DEMINE"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-0a636473fe73",
+   "title": "PhD opportunity in Journalism/Media/Communication"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-79bb2feab311",
+   "title": "PhD Project: Screen Narrative Representations of Serious Illness"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-a938dd98623b",
+   "title": "ChatGPT and Beyond: AI Literacy for Early-Career Scholars"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-56e191e92a18",
+   "title": "One doctoral studentship in Media and Communication Studies with a focus on AI and Welfare within the research area of Critical and Cultural Theory and the WASP-HS Graduate School"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-040b2fd0f67c",
+   "title": "Phd Student in MKV with focus on strategic communication"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-d3648dc117c2",
+   "title": "One doctoral studentship in Media and Communication Studies within the research area of Critical and Cultural Theory"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-020a39fd323d",
+   "title": "PhD Scholarships in Media and Communication Studies (Lund University)"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-adbcc9dfdef4",
+   "title": "6th Lisbon Winter School for the Study of Communication | MEDIA AND COURAGE"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-f71a4c3de9c3",
+   "title": "PhD positions at the Institute of Communication Studies and Journalism"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-90a6ef732706",
+   "title": "Academic staff member"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-1748ffd46d48",
+   "title": "PhD Scholarships"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-6ef31f9009ba",
+   "title": "Ad Astra PhD Scholarship (4x)"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-e31782e2954f",
+   "title": "PhD student [Dissertant/in]"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-58c316f50516",
+   "title": "PhD position"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-ecccf13559f7",
+   "title": "Job Offer: Research & Teaching Associates in Media & Internet Governance"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-843a39ca9a3d",
+   "title": "Doctoral Research Fellowship in Media Studies"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-884ddbe8a71a",
+   "title": "PhD position in media studies"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-637cb546f833",
+   "title": "Doctoral Researcher: Social datafication and spatial mobility"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-f5e12ef13f8f",
+   "title": "Research Associate/PhD Student (m/f/d)"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-c36cf7547c11",
+   "title": "Position at the School of Social and Policy Studies"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-33fc93fd2e15",
+   "title": "AI and communication practices"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-8e6b5a5616df",
+   "title": "Marie Skłodowska-Curie Individual Fellowship"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-18fa54f9a8a6",
+   "title": "1 AHRC-funded PhD studentship at Loughborough University in media history"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-7d39c1de78fb",
+   "title": "PhD scholarship in digital media and communication research"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-8e60cafbc4e8",
+   "title": "PhD fellowship in Digital Media, Sustainability and Social Movements"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-e2b720b59a02",
+   "title": "2 x 65% PhD position (f/m/d)"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-4896a6f0da22",
+   "title": "Five PhD Scholarships"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-207baa7e05b3",
+   "title": "Swiss Summer School: Democracy Studies"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-b188a54bdce2",
+   "title": "Job offer: Doctoral position in Communication Sciences - Sound Studies"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-86b43f42d55e",
+   "title": "Special Edition \"for Ukraine\" of the Young Media and Communication Scholars Mentoring Program"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-b7ac132e94f3",
+   "title": "Revolutionizing Communication: The Role of Artificial Intelligence"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-e15a39e2b421",
+   "title": "Two 5-year PhD positions"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-d5c86f2987fa",
+   "title": "Resident Academic Post in Mass Communication"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-7d3534526d60",
+   "title": "Campaigning and Democracy: Mapping the Implications and Significance of Recent Trends"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-e697b5694cb8",
+   "title": "Doctoral candidate: Local Communication research group"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-412c08b76478",
+   "title": "4-year PhD position in Technology and Social Change"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-f53e9ac083c4",
+   "title": "Place and identity in journalism in former Yugoslavia"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-592489228e55",
+   "title": "Paid PhD position"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-3d8d3ee0a893",
+   "title": "Application of heuristics in public relations - questionnaire"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-2f7ea424af02",
+   "title": "Multiple Funded PhD Positions in Communication"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-41aa6840d51d",
+   "title": "PhD in Political Crisis Communication at the Department of Political Science"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "changed",
+   "id": "opp-7446c2d7397a",
+   "title": "MPhil/PhD Studentships in the School of Social Sciences (2027)",
+   "fields": [
+    "dates/academic_deadline/utc"
+   ],
+   "summary": "Changed: application deadline"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "changed",
+   "id": "opp-fb5c56099f20",
+   "title": "Announcing 3 PhD Studentships within Royal Holloway funded by the AHRC Doctoral Landscape Awards",
+   "fields": [
+    "dates/academic_deadline/utc"
+   ],
+   "summary": "Changed: application deadline"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "changed",
+   "id": "opp-fabddc6ccce8",
+   "title": "PhD Studentship: AHRC Doctoral Landscape Awards at Birmingham City University",
+   "fields": [
+    "dates/academic_deadline/utc"
+   ],
+   "summary": "Changed: application deadline"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "changed",
+   "id": "opp-2299528e40d2",
+   "title": "PhD Studentship: King's Doctoral School for Arts & Humanities PhD Studentships 2027/28",
+   "fields": [
+    "dates/academic_deadline/utc"
+   ],
+   "summary": "Changed: application deadline"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "changed",
+   "id": "opp-2cb0abe95b1c",
+   "title": "Economic and Social Science Research Council PhD Studentships",
+   "fields": [
+    "dates/academic_deadline/utc"
+   ],
+   "summary": "Changed: application deadline"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "changed",
+   "id": "opp-7ed962c0f67b",
+   "title": "Scholarship for PhD Study in Political Sciences",
+   "fields": [
+    "dates/academic_deadline/utc"
+   ],
+   "summary": "Changed: application deadline"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "changed",
+   "id": "opp-59d5ad4f31b0",
+   "title": "Fully funded AHRC Doctoral Landscape awards at Kent: Arts & Humanities Postgraduate Scholarships",
+   "fields": [
+    "dates/academic_deadline/utc"
+   ],
+   "summary": "Changed: application deadline"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "new",
+   "id": "opp-ced5544d07d0",
+   "title": "AALTO UNIVERSITY: Doctoral Researcher in Responsible AI in Craft"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "changed",
+   "id": "opp-490d2026558b",
+   "title": "PhD Studentships in Arts, Humanities and Social Sciences",
+   "fields": [
+    "dates/academic_deadline/utc"
+   ],
+   "summary": "Changed: application deadline"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "changed",
+   "id": "opp-8f2caf4f834e",
+   "title": "AHRC Landscape Award PhD Studentship",
+   "fields": [
+    "dates/academic_deadline/utc"
+   ],
+   "summary": "Changed: application deadline"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "expired",
+   "id": "opp-adbcc9dfdef4",
+   "title": "6th Lisbon Winter School for the Study of Communication | MEDIA AND COURAGE"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "expired",
+   "id": "opp-1748ffd46d48",
+   "title": "PhD Scholarships"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "expired",
+   "id": "opp-637cb546f833",
+   "title": "Doctoral Researcher: Social datafication and spatial mobility"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "source_added",
+   "id": "disc-lunds-universitet",
+   "title": "Lunds Universitet",
+   "summary": "Added automatically because a relevant PhD advert found through a portal."
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "source_added",
+   "id": "disc-hanover-university-of-music-drama-and-media",
+   "title": "Hanover University of Music Drama and Media",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "source_added",
+   "id": "disc-inholland-university-of-applied-sciences",
+   "title": "Inholland University of Applied Sciences",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "source_added",
+   "id": "disc-leibniz-university-hannover",
+   "title": "Leibniz University Hannover",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "source_added",
+   "id": "disc-leibniz-institut-fur-wissensmedien",
+   "title": "Leibniz-Institut für Wissensmedien",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "source_added",
+   "id": "disc-norce-research-as",
+   "title": "NORCE Research AS",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "source_added",
+   "id": "disc-northeastern-university-london",
+   "title": "Northeastern University London",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "source_added",
+   "id": "disc-norwegian-university-of-science-and-technology",
+   "title": "Norwegian University of Science and Technology",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "page_changed",
+   "id": "csc-commonwealth",
+   "title": "Commonwealth Scholarship Commission (PhD scholarships)",
+   "summary": "The page changed; new dates: 2026-12-22, 2027-01-01",
+   "url": "https://cscuk.fcdo.gov.uk/"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "page_changed",
+   "id": "gates-cambridge",
+   "title": "Gates Cambridge Scholarships",
+   "summary": "The page changed; new dates: 2026-12-21",
+   "url": "https://www.gatescambridge.org/"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "page_changed",
+   "id": "fnrs-site",
+   "title": "F.R.S.-FNRS (Wallonia-Brussels)",
+   "summary": "The page changed; new dates: 2027-03-04",
+   "url": "https://www.frs-fnrs.be/en/"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "page_changed",
+   "id": "rcn-site",
+   "title": "Research Council of Norway",
+   "summary": "The page changed; new dates: 2026-12-23",
+   "url": "https://www.forskningsradet.no/en/"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "page_changed",
+   "id": "research-ireland",
+   "title": "Research Ireland",
+   "summary": "The page changed; new dates: 2027-02-19",
+   "url": "https://www.researchireland.ie/"
+  },
+  {
+   "at": "2026-12-23T00:59:55Z",
+   "type": "page_changed",
+   "id": "vr-site",
+   "title": "Swedish Research Council",
+   "summary": "The page changed",
+   "url": "https://www.vr.se/english.html"
   }
  ]
 }

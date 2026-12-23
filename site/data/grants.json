@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:20:21Z",
+ "generated_at": "2026-12-23T00:59:55Z",
  "count": 6,
  "items": [
   {
@@ -34,7 +34,7 @@
     "curated-research"
    ],
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-19T05:20:21Z",
+   "last_seen": "2026-12-23T00:59:55Z",
    "relevance": 20.0
   },
   {
@@ -55,14 +55,20 @@
     "media economics"
    ],
    "recruitment": {
-    "status": "predicted",
-    "evidence": null,
+    "status": "confirmed",
+    "evidence": {
+     "opportunity_id": "opp-b699d1bd6acf",
+     "title": "PhD fellowship with the title PAY4PLAY: Entrepreneurial Organizing in the Platform Society (5+3)",
+     "url": "https://ecrea.eu/page-18206/13725608",
+     "found_at": "2026-12-23T00:59:55Z",
+     "why": "The advert names the project PAY4PLAY."
+    },
     "window": {
      "from": "2026-12",
      "to": "2028-06"
     },
     "basis": "ERC teams are usually built during the first 18 months of the grant. Start date not known, so the window is estimated from the award date.",
-    "next_check": "2026-12-26"
+    "next_check": null
    },
    "source_url": "https://cc.au.dk/en/news-and-events/news/single-news/artikel/forskningsprojekt-om-digitale-platformes-onlinefaellesskaber",
    "notes": "Studies pay-for-play: how creators combine payments with social interaction on platforms. Close to questions about paid access and monetisation.",
@@ -70,7 +76,7 @@
     "curated-research"
    ],
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-19T05:20:21Z",
+   "last_seen": "2026-12-23T00:59:55Z",
    "relevance": 14.5
   },
   {
@@ -107,7 +113,7 @@
     "curated-research"
    ],
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-19T05:20:21Z",
+   "last_seen": "2026-12-23T00:59:55Z",
    "relevance": 10.0
   },
   {
@@ -134,14 +140,14 @@
      "to": "2028-10"
     },
     "basis": "ERC teams are usually built during the first 18 months of the grant. Start date not known, so the window is estimated from the award date.",
-    "next_check": "2027-01-18"
+    "next_check": "2027-01-22"
    },
    "source_url": "https://www.lse.ac.uk/news/lse-academics-awarded-european-research-council-consolidator-grants",
    "source_ids": [
     "curated-research"
    ],
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-19T05:20:21Z",
+   "last_seen": "2026-12-23T00:59:55Z",
    "relevance": 10.0
   },
   {
@@ -173,7 +179,7 @@
     "curated-research"
    ],
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-19T05:20:21Z",
+   "last_seen": "2026-12-23T00:59:55Z",
    "relevance": 5.0
   },
   {
@@ -200,14 +206,14 @@
      "to": "2028-10"
     },
     "basis": "ERC teams are usually built during the first 18 months of the grant. Start date not known, so the window is estimated from the award date.",
-    "next_check": "2027-01-18"
+    "next_check": "2027-01-22"
    },
    "source_url": "https://www.lse.ac.uk/news/lse-academics-awarded-european-research-council-consolidator-grants",
    "source_ids": [
     "curated-research"
    ],
    "first_seen": "2026-12-18T01:32:05Z",
-   "last_seen": "2026-12-19T05:20:21Z",
+   "last_seen": "2026-12-23T00:59:55Z",
    "relevance": 5.0
   }
  ]

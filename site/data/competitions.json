@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:20:21Z",
+ "generated_at": "2026-12-23T00:59:55Z",
  "count": 18,
  "items": [
   {
@@ -68,7 +68,7 @@
    "next_check": "2027-09-15",
    "watch": {
     "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
-    "checked_at": "2026-12-18T13:03:31Z",
+    "checked_at": "2026-12-23T00:59:55Z",
     "changed": false,
     "new_dates": [],
     "opening_words": false,
@@ -227,7 +227,7 @@
    "next_check": "2027-10-15",
    "watch": {
     "url": "https://www.eui.eu/departmentsandcentres/politicalandsocialsciences/doctoralprogramme",
-    "checked_at": "2026-12-18T13:03:31Z",
+    "checked_at": "2026-12-23T00:59:55Z",
     "changed": false,
     "new_dates": [],
     "opening_words": false,
@@ -247,7 +247,15 @@
    "expected_deadline": "2028-01",
    "basis": "Annual cycle (prediction)",
    "url": "https://liss-dtp.ac.uk/",
-   "next_check": "2027-10-01"
+   "next_check": "2027-10-01",
+   "watch": {
+    "url": "https://liss-dtp.ac.uk/",
+    "checked_at": "2026-12-23T00:59:55Z",
+    "changed": false,
+    "new_dates": [],
+    "opening_words": false,
+    "deadline": "2027-01-20T17:00"
+   }
   },
   {
    "id": "comp-ku-comm-2028",
@@ -296,7 +304,7 @@
    "eligibility_note": "MSCA mobility rule: you must not have lived or worked mainly in the host country for more than 12 months in the 3 years before recruitment. UK-hosted posts in late 2027 are likely to fail this for you; posts hosted elsewhere should pass.",
    "watch": {
     "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-doctoral-networks-2026",
-    "checked_at": "2026-12-18T13:03:31Z",
+    "checked_at": "2026-12-23T00:59:55Z",
     "changed": false,
     "new_dates": [],
     "opening_words": false,

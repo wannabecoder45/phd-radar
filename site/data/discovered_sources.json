@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T05:20:21Z",
- "candidates_waiting": 25,
+ "generated_at": "2026-12-23T00:59:55Z",
+ "candidates_waiting": 18,
  "sources": [
   {
    "id": "disc-universidade-de-santiago-de-compostela",
@@ -414,6 +414,134 @@
     "sup-oa-a5074423018"
    ],
    "added_at": "2026-12-19T05:20:21Z"
+  },
+  {
+   "id": "disc-lunds-universitet",
+   "name": "Lunds Universitet",
+   "institution": "Lunds Universitet",
+   "country": "SE",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a relevant PhD advert found through a portal.",
+   "origin_records": [
+    "opp-3260cdb3e35a"
+   ],
+   "added_at": "2026-12-23T00:59:55Z"
+  },
+  {
+   "id": "disc-hanover-university-of-music-drama-and-media",
+   "name": "Hanover University of Music Drama and Media",
+   "institution": "Hanover University of Music Drama and Media",
+   "country": "DE",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5119727552"
+   ],
+   "added_at": "2026-12-23T00:59:55Z"
+  },
+  {
+   "id": "disc-inholland-university-of-applied-sciences",
+   "name": "Inholland University of Applied Sciences",
+   "institution": "Inholland University of Applied Sciences",
+   "country": "NL",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5045003664"
+   ],
+   "added_at": "2026-12-23T00:59:55Z"
+  },
+  {
+   "id": "disc-leibniz-university-hannover",
+   "name": "Leibniz University Hannover",
+   "institution": "Leibniz University Hannover",
+   "country": "DE",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5064913233"
+   ],
+   "added_at": "2026-12-23T00:59:55Z"
+  },
+  {
+   "id": "disc-leibniz-institut-fur-wissensmedien",
+   "name": "Leibniz-Institut für Wissensmedien",
+   "institution": "Leibniz-Institut für Wissensmedien",
+   "country": "DE",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5030143958"
+   ],
+   "added_at": "2026-12-23T00:59:55Z"
+  },
+  {
+   "id": "disc-norce-research-as",
+   "name": "NORCE Research AS",
+   "institution": "NORCE Research AS",
+   "country": "NO",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5002950469"
+   ],
+   "added_at": "2026-12-23T00:59:55Z"
+  },
+  {
+   "id": "disc-northeastern-university-london",
+   "name": "Northeastern University London",
+   "institution": "Northeastern University London",
+   "country": "GB",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5097357609"
+   ],
+   "added_at": "2026-12-23T00:59:55Z"
+  },
+  {
+   "id": "disc-norwegian-university-of-science-and-technology",
+   "name": "Norwegian University of Science and Technology",
+   "institution": "Norwegian University of Science and Technology",
+   "country": "NO",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5074390595"
+   ],
+   "added_at": "2026-12-23T00:59:55Z"
   }
  ]
 }
