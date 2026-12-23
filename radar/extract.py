@@ -529,7 +529,7 @@ PHD_ROLE = re.compile(r"(?:ph\.?d|doctoral|doctorate)[ -](?:candidate|student|po
 GENERIC_TITLE = re.compile(r"^(?:open positions?|offene stellen|vacanc(?:y|ies)|jobs?|careers?|work with us|join us|apply(?: now)?|how to apply|"
                            r"(?:our )?(?:funded )?(?:phd|doctoral|research) (?:degrees?|programmes?|programs?|study|studies|opportunities)|"
                            r"funded doctoral training programmes?|doctoral (?:school|education|training programmes?)|"
-                           r"\d+ \w+ doctoral training partnerships|[ée]cole doctorale .*|phd (?:degrees?|programmes?)|postgraduate research|research degrees?|study with us)\.?$", re.I)
+                           r"\d+ \w+ doctoral training partnerships|[ée]cole doctorale .*|(?!.*(?:ph\.?d|doctora|studentship|scholarship|fellowship))(?:hochschule|universit[äa]t|universit[ée]|university) (?:f[üu]r|of|de) .{3,70}|phd (?:degrees?|programmes?)|postgraduate research|research degrees?|study with us)\.?$", re.I)
 
 
 def stale_title(title: str, now_year: int, month: int) -> bool:

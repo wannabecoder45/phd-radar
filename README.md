@@ -106,6 +106,11 @@ Old vacancies are imported as historical and are never shown as open. Running th
 - Notices published more than 120 days ago need a deadline still to come, so years-old mailing-list posts are not shown as open.
 - New sources in `config/sources/december_2026.yml`: Times Higher Education, academics.com and Sweden's public job service.
 
+## Wider sweep and easier browsing (23 December 2026)
+
+- 567 more university sources: `config/sources/universities_wide.yml` (home pages from github.com/Hipo/university-domains-list, MIT; read weekly) and `config/sources/varbi_wide.yml` (Varbi feeds). Expect many of the weekly ones to fail or have nothing in these subjects.
+- Overview: "Start here" cards. Lists: one-tap views, "Not for me", and the detailed filters folded away.
+
 ## Limits to know about
 
 - The first live run happens in your GitHub Actions. Until then, the source health page shows most sources as "not yet run". Expect some sources to fail on the first runs; the page shows why.

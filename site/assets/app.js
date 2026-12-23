@@ -90,11 +90,12 @@
     return '<li class="row" data-id="' + esc(opp.id) + '">' + deadlineCell(ev) +
       '<div class="row-main"><a class="row-title" href="#/opp/' + encodeURIComponent(opp.id) + '">' + esc(opp.title) + '</a>' +
       '<p class="row-meta">' + meta + '</p>' +
-      '<p class="row-tags">' + eligBadge(ev.admission.status) + '<span class="tag">' + esc(fundingText((opp.funding || {}).class)) + '</span>' + recBadge(ev.recommendation) +
+      '<p class="row-tags">' + (E.hasProfile(state.profile) ? eligBadge(ev.admission.status) : '') + '<span class="tag">' + esc(fundingText((opp.funding || {}).class)) + '</span>' + recBadge(ev.recommendation) +
       (opp.curated ? '<span class="tag tag-verified" title="Checked by hand on official pages">Checked ' + esc(fmtShort((opp.verification || {}).verified_at)) + '</span>' : '') +
       (opp.link_quality === 'aggregator' ? '<span class="tag tag-quiet" title="The official employer page has not been found yet">Aggregator link</span>' : '') + '</p></div>' +
       '<div class="row-score"><span class="score-num">' + ev.score.total + '</span><span class="score-band">' + esc(ev.score.band) + '</span></div>' +
-      '<button class="star" type="button" data-action="save" data-id="' + esc(opp.id) + '" aria-pressed="' + saved + '" aria-label="' + (saved ? 'Remove from saved' : 'Save') + '">' + (saved ? '★' : '☆') + '</button></li>';
+      '<button class="star" type="button" data-action="save" data-id="' + esc(opp.id) + '" aria-pressed="' + saved + '" aria-label="' + (saved ? 'Remove from saved' : 'Save') + '">' + (saved ? '★' : '☆') + '</button>' +
+      '<button class="star not-me" type="button" data-action="hide" data-id="' + esc(opp.id) + '" title="Not for me" aria-label="Not for me: hide ' + esc(opp.title) + '">×</button></li>';
   }
   function oppList(list, empty) {
     if (!list.length) return '<p class="empty">' + esc(empty || 'Nothing matches these filters. Widen the filters or clear the search.') + '</p>';
@@ -106,12 +107,66 @@
     const blob = [opp.title, opp.institution, opp.department, opp.city, countryName(opp.country), (opp.topics || []).join(' '), (opp.funding || {}).class].join(' ').toLowerCase();
     return q.split(/\s+/).every((w) => blob.includes(w));
   }
-  const FILTER_DEFAULTS = { country: '', funding: '', elig: '', within: '', min: '', region: '', sort: 'score', hideHard: true };
+  const FILTER_DEFAULTS = { country: '', funding: '', elig: '', within: '', min: '', region: '', sort: 'score', hideHard: true, quick: '' };
+  // One-tap views that work without a profile. Each adds to the filters below it.
+  const NORDIC = ['SE', 'NO', 'DK', 'FI', 'IS'];
+  const words = (o) => [o.title, o.department, (o.topics || []).join(' ')].join(' ');
+  const daysTo = (o) => { const d = evalOf(o).deadlines.earliest; return d ? d.daysLeft : null; };
+  const QUICK = {
+    soon: ['Closing in 14 days', (o) => { const d = daysTo(o); return d != null && d >= 0 && d <= 14; }],
+    month: ['Closing in 30 days', (o) => { const d = daysTo(o); return d != null && d >= 0 && d <= 30; }],
+    fresh: ['New this week', (o) => state.now - new Date(o.first_seen || 0) < 7 * DAY],
+    funded: ['Full funding or salary', (o) => E.PRIMARY_FUNDING.includes((o.funding || {}).class)],
+    intl: ['Open to international students', (o) => (o.funding || {}).international_eligible === true],
+    own: ['Bring your own topic', (o) => !!o.own_project],
+    media: ['Journalism & media', (o) => /journalis|media|communicat|news/i.test(words(o))],
+    ai: ['AI & platforms', (o) => /\bai\b|artificial|algorithm|platform|language model|digital|data/i.test(words(o))],
+    politics: ['Politics & society', (o) => /politic|democra|sociolog|social science|international relations/i.test(words(o))],
+    uk: ['UK', (o) => o.country === 'GB'],
+    nordic: ['Nordic countries', (o) => NORDIC.includes(o.country)],
+    nl: ['Netherlands & Belgium', (o) => ['NL', 'BE'].includes(o.country)],
+    german: ['Germany, Austria, Switzerland', (o) => ['DE', 'AT', 'CH'].includes(o.country)],
+    checked: ['Checked by hand', (o) => !!o.curated]
+  };
+  function quickBar(view, f, base) {
+    const list = base.filter((o) => !isHidden(o.id));
+    const chips = Object.keys(QUICK).map((k) => [k, QUICK[k][0], list.filter(QUICK[k][1]).length]).filter((x) => x[2] || f.quick === x[0]);
+    return '<div class="quick" role="group" aria-label="Quick views">' + chips.map(([k, label, n]) => '<button type="button" class="qk" data-action="quick" data-view="' + esc(view) + '" data-quick="' + k + '" aria-pressed="' + (f.quick === k) + '">' + esc(label) + ' <b>' + n + '</b></button>').join('') + '</div>';
+  }
+  // Adverts marked "Not for me" stay hidden in this browser until brought back.
+  let hiddenIds = [];
+  try { hiddenIds = JSON.parse(localStorage.getItem('phd-radar:hidden') || '[]'); } catch (e) { hiddenIds = []; }
+  function isHidden(id) { return hiddenIds.includes(id); }
+  function setHidden(ids) { hiddenIds = ids; try { localStorage.setItem('phd-radar:hidden', JSON.stringify(ids)); } catch (e) { /* storage may be unavailable */ } }
+  // Places to start, one per kind, never the same advert twice.
+  function startCards() {
+    const used = new Set();
+    const pool = items('opportunities').filter((o) => !isHidden(o.id) && !evalOf(o).hard.length && ['open', 'rolling', 'upcoming'].includes(o.status)).sort((a, b) => evalOf(b).score.total - evalOf(a).score.total);
+    const byDate = (list) => list.slice().sort((a, b) => ((daysTo(a) == null ? 9e3 : daysTo(a)) - (daysTo(b) == null ? 9e3 : daysTo(b))));
+    const rows = [
+      ['First to close', 'month', byDate(pool.filter((o) => QUICK.funded[1](o) && daysTo(o) != null))],
+      ['Closest to your field', 'media', pool.filter((o) => QUICK.media[1](o) && daysTo(o) !== 0)],
+      ['Paid as a job', null, pool.filter((o) => (o.funding || {}).class === 'salaried')],
+      ['Bring your own topic', 'own', byDate(pool.filter((o) => QUICK.own[1](o)))],
+      ['AI and platforms', 'ai', pool.filter(QUICK.ai[1])],
+      ['Newest find', 'fresh', pool.slice().sort((a, b) => (b.first_seen || '').localeCompare(a.first_seen || ''))]
+    ];
+    const cards = rows.map(([label, quick, list]) => {
+      const o = list.find((x) => !used.has(x.id)); if (!o) return '';
+      used.add(o.id); const d = daysTo(o);
+      return '<article class="start-card"><p class="start-kind">' + esc(label) + '</p><h3><a href="#/opp/' + encodeURIComponent(o.id) + '">' + esc(clip(o.title, 96)) + '</a></h3><p class="small muted">' + esc([o.institution, countryName(o.country)].filter(Boolean).join(', ')) + '</p>' +
+        '<p class="start-foot"><span class="' + (d != null && d <= 21 ? 'is-soon' : '') + '">' + esc(d == null ? 'Check the advert for a date' : 'Closes ' + relDays(d)) + '</span>' +
+        (quick ? '<button type="button" class="linklike" data-action="quick" data-view="all" data-quick="' + quick + '" data-go="1">See more</button>' : '<a href="#/salaried">See more</a>') + '</p></article>';
+    }).join('');
+    return cards ? '<section class="start" aria-label="Start here"><h2>Start here</h2><div class="start-grid">' + cards + '</div></section>' : '';
+  }
   function filtersFor(view) { state.filters[view] = Object.assign({}, FILTER_DEFAULTS, state.filters[view] || {}); return state.filters[view]; }
   function applyFilters(list, f) {
     const q = query();
     let out = list.filter((o) => matchesQuery(o, q));
     out = out.filter((o) => {
+      if (isHidden(o.id)) return false;
+      if (f.quick && QUICK[f.quick] && !QUICK[f.quick][1](o)) return false;
       const ev = evalOf(o);
       const cls = (o.funding || {}).class;
       if (f.country && o.country !== f.country) return false;
@@ -164,8 +219,11 @@
     const noProfile = !E.hasProfile(state.profile);
     let hero;
     if (noProfile) {
-      hero = '<h1 class="next-move">Import your profile to see your next move.</h1>' +
-        '<p class="next-meta">What you can apply for depends on your degrees, nationality and start date, so PhD Radar needs your private profile file. It stays in this browser. <a href="#/settings">Open Settings</a>. Until then, the runway below shows every funded deadline.</p>';
+      const open = all.filter((o) => ['open', 'rolling'].includes(o.status) && !isHidden(o.id));
+      const next = open.filter((o) => QUICK.funded[1](o) && daysTo(o) != null && daysTo(o) >= 0).sort((a, b) => daysTo(a) - daysTo(b))[0];
+      hero = '<h1 class="next-move">' + open.length + ' PhDs are open now.</h1><p class="next-meta">' +
+        (next ? 'The next funded one to close is <a href="#/opp/' + encodeURIComponent(next.id) + '">' + esc(next.title) + '</a>, ' + esc(next.institution || '') + ', ' + esc(relDays(daysTo(next))) + '. ' : '') +
+        'To check your own eligibility too, import your profile file in <a href="#/settings">Settings</a>. It stays in this browser.</p>';
     } else if (top) {
       const d = top.ev.deadlines.earliest;
       const parts = splitSentences(top.ev.next.text);
@@ -201,9 +259,8 @@
     const fresh = meta.tracking_since && (state.now - new Date(meta.tracking_since)) < 7 * DAY;
     const grants = items('grants').filter((g) => (g.recruitment || {}).status === 'predicted').slice(0, 5);
     return (window.__RADAR_PREVIEW__ ? '<div class="notice"><p><strong>Preview snapshot.</strong> This copy shows data from ' + esc(fmtDate(meta.generated_at)) + ' and does not refresh. Once deployed, the site updates every six hours. Anything you import here stays in this browser.</p></div>' : '') +
-      (noProfile ? '<div class="notice"><p><strong>Personal eligibility is off.</strong> Import your private profile file in <a href="#/settings">Settings</a>. It stays in this browser and is never published.</p></div>' : '') +
       '<section class="hero">' + hero + '<div id="runway" class="runway-host" aria-describedby="runway-note"></div>' +
-      '<p id="runway-note" class="small muted">Next <span id="runway-days">120</span> days. Each mark is the earliest deadline that needs action for a funded opportunity you can take. The highlighted mark is your next move. The list below gives the same dates.</p></section>' +
+      '<p id="runway-note" class="small muted">Next <span id="runway-days">120</span> days. Each mark is the earliest deadline that needs action for a funded opportunity.' + (noProfile ? '' : ' The highlighted mark is your next move.') + '</p></section>' + startCards() +
       '<section class="ledger" aria-label="Key numbers"><dl>' + ledger.map(([k, v]) => '<div><dt>' + esc(k) + '</dt><dd>' + v + '</dd></div>').join('') + '</dl></section>' +
       (fresh ? '<p class="ledger-note small muted">Tracking began on ' + esc(fmtDate(meta.tracking_since)) + ', so every record counts as new this week.' + (meta.offline ? ' The last run could not reach the live sources, so these records come from hand-checked research and an earlier feed.' : '') + '</p>' : '') +
       '<div class="split">' + section('Act next', actionable.length ? '<ol class="actions">' + actionable.slice(0, 7).map((x) => '<li><span class="when">' + esc(fmtShort(x.ev.next.by)) + '</span><div><a href="#/opp/' + encodeURIComponent(x.o.id) + '">' + esc(x.ev.next.text) + '</a><p class="small muted">' + esc(shortName(x.o)) + ', score ' + x.ev.score.total + '</p></div></li>').join('') + '</ol>' : '<p class="empty">Nothing needs action yet.</p>') +
@@ -244,8 +301,8 @@
   function listView(view, title, intro, base) {
     const f = filtersFor(view);
     const list = applyFilters(base, f);
-    return '<header class="page-head"><h1>' + esc(title) + '</h1><p class="lede">' + intro + '</p></header>' + filterBar(view, f, base) +
-      '<p class="count small muted">' + list.length + ' of ' + base.length + ' shown</p>' + oppList(list);
+    return '<header class="page-head"><h1>' + esc(title) + '</h1><p class="lede">' + intro + '</p></header>' + quickBar(view, f, base) + '<details class="more-filters"' + (['country', 'region', 'funding', 'elig', 'within', 'min'].some((k) => f[k]) || f.sort !== 'score' ? ' open' : '') + '><summary>More filters and sorting</summary>' + filterBar(view, f, base) + '</details>' +
+      '<p class="count small muted">' + list.length + ' of ' + base.length + ' shown' + (f.hideHard && base.some((o) => evalOf(o).hard.length) ? ', ' + base.filter((o) => evalOf(o).hard.length).length + " you can't take are hidden" : '') + (base.some((o) => isHidden(o.id)) ? ', ' + base.filter((o) => isHidden(o.id)).length + ' marked not for me. <button type="button" class="linklike" data-action="unhide">Bring back</button>' : '') + '</p>' + oppList(list);
   }
   VIEWS.apply = function () {
     const all = items('opportunities');
@@ -388,7 +445,7 @@
     const sup = (opp.supervisors || []).map((s) => '<li>' + esc(s.name) + (s.role ? ', <span class="muted">' + esc(s.role) + '</span>' : '') + (s.email ? ' <a href="mailto:' + esc(s.email) + '">' + esc(s.email) + '</a>' : '') + (s.profile_url ? ' <a href="' + esc(s.profile_url) + '" target="_blank" rel="noopener">profile</a>' : '') + '</li>').join('');
     return '<article class="detail"><header class="page-head"><p class="crumbs"><a href="javascript:history.back()">Back</a></p><h1>' + esc(opp.title) + '</h1>' +
       '<p class="lede">' + esc([opp.institution, opp.department].filter(Boolean).join(', ')) + '<br>' + esc([opp.city, countryName(opp.country)].filter(Boolean).join(', ')) + '</p>' +
-      '<p class="row-tags">' + eligBadge(ev.admission.status) + '<span class="tag">' + esc(fundingText(f.class)) + '</span>' + recBadge(ev.recommendation) + '<span class="tag">Score ' + ev.score.total + ', ' + esc(ev.score.band) + '</span></p></header>' +
+      '<p class="row-tags">' + (E.hasProfile(state.profile) ? eligBadge(ev.admission.status) : '') + '<span class="tag">' + esc(fundingText(f.class)) + '</span>' + recBadge(ev.recommendation) + '<span class="tag">Score ' + ev.score.total + ', ' + esc(ev.score.band) + '</span></p></header>' +
       '<div class="detail-grid"><div class="detail-main">' +
       '<section class="callout"><h2>Next action</h2><p class="callout-text">' + esc(ev.next.text) + (ev.next.by ? ' <strong>By ' + esc(fmtDate(ev.next.by)) + '.</strong>' : '') + '</p>' +
       (dl.earliest ? '<p>Earliest deadline that needs action: <strong>' + esc(dl.earliest.label) + ', ' + esc(fmtDate(dl.earliest.utc)) + '</strong> (' + esc(relDays(dl.earliest.daysLeft)) + ').</p>' : '<p>No upcoming deadline is recorded. Check the advert.</p>') +
@@ -735,6 +792,13 @@
     const a = el.dataset.action;
     try {
       if (a === 'save') return toggleSave(el.dataset.id);
+      if (a === 'quick') {
+        const f = filtersFor(el.dataset.view); f.quick = f.quick === el.dataset.quick && !el.dataset.go ? '' : el.dataset.quick; saveFilters();
+        if (el.dataset.go) { location.hash = '#/' + el.dataset.view; return; }
+        render(); const again = $('.qk[data-quick="' + el.dataset.quick + '"]'); if (again) again.focus(); return;
+      }
+      if (a === 'hide') { setHidden(hiddenIds.concat(el.dataset.id)); render(); toast('Hidden. Bring it back from the line above the list.'); return; }
+      if (a === 'unhide') { setHidden([]); render(); return; }
       if (a === 'track') return track(el.dataset.id);
       if (a === 'move') return moveCard(el.dataset.card, +el.dataset.dir);
       if (a === 'open-card') return openCard(el.dataset.card);

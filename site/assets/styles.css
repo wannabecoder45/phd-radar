@@ -385,3 +385,30 @@ dialog::backdrop { background: rgba(15, 24, 40, 0.45); }
 .danger-btn, button.danger-btn { background: var(--risk); border-color: var(--risk); color: var(--paper); }
 .danger-btn:hover, button.danger-btn:hover { background: var(--risk-ink); border-color: var(--risk-ink); color: var(--paper); }
 #export-text { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 12px; }
+
+/* ------------------------------------------------------------- quick views and starting points */
+.quick { display: flex; flex-wrap: wrap; gap: 7px; margin: 4px 0 14px; }
+.qk { background: transparent; color: var(--ink); border: 1px solid var(--rule-strong); border-radius: var(--radius); padding: 6px 11px; min-height: 36px; font: 500 13.5px/1.2 var(--sans); cursor: pointer; }
+.qk b { font-weight: 500; color: var(--ink-3); font-variant-numeric: tabular-nums; margin-left: 3px; }
+.qk:hover { background: var(--paper-2); color: var(--ink); }
+.qk[aria-pressed="true"] { background: var(--emerald); border-color: var(--emerald); color: var(--on-emerald); }
+.qk[aria-pressed="true"] b { color: inherit; }
+.linklike, button.linklike { background: none; border: 0; padding: 0; min-height: 0; font: inherit; color: var(--emerald-ink); text-decoration: underline; text-underline-offset: 0.18em; cursor: pointer; }
+.more-filters > summary { cursor: pointer; font-size: 13.5px; color: var(--ink-2); padding: 4px 0 10px; }
+.start { margin: 30px 0 0; }
+.start-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; margin-top: 12px; border-top: 1px solid var(--rule-strong); }
+.start-card { display: flex; flex-direction: column; padding: 16px 0 14px; border-bottom: 1px solid var(--rule); min-width: 0; }
+.start-card h3 { margin: 0 0 6px; font-size: 18px; line-height: 1.28; font-weight: 500; }
+.start-card h3 a { color: var(--ink); text-decoration: none; }
+.start-card h3 a:hover { color: var(--emerald-ink); text-decoration: underline; text-decoration-thickness: 1px; }
+.start-kind { margin: 0 0 6px; font-size: 13px; font-weight: 600; color: var(--emerald-ink); }
+.start-foot { display: flex; justify-content: space-between; gap: 10px; margin: auto 0 0; padding-top: 8px; font-size: 13.5px; color: var(--ink-2); }
+.start-foot .is-soon { color: var(--risk-ink); font-weight: 600; }
+@media (min-width: 901px) { .row { grid-template-columns: 84px minmax(0, 1fr) 76px 32px 32px; column-gap: 14px; } }
+@media (max-width: 1000px) { .start-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .start-grid { grid-template-columns: minmax(0, 1fr); }
+  .quick { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .qk { flex: 0 0 auto; min-height: 40px; }
+  .row .not-me { grid-column: 1; grid-row: 2; justify-self: start; }
+}

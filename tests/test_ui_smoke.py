@@ -91,6 +91,7 @@ def test_profile_is_used_and_stays_local(page, server):
 def test_filters_and_search(page, server):
     page.goto(f"{server}/index.html#/all")
     total = page.locator(".rows > li.row").count()
+    page.click(".more-filters > summary")
     page.select_option("form[data-filters=all] select[name=funding]", "salaried")
     page.wait_for_timeout(150)
     salaried = page.locator(".rows > li.row").count()
@@ -158,12 +159,13 @@ def test_preview_mode_dialogs_replace_downloads_and_popups(page, server):
     pg.goto(server + "/index.html#/overview")
     pg.wait_for_function("window.__radarReady === true")
     text = pg.locator("#main").inner_text()
-    assert "Preview snapshot" in text and "Import your profile" in text
+    assert "Preview snapshot" in text and "import your profile" in text
     pg.goto(server + "/index.html#/tracker")
     pg.click("button[data-action=export-csv]")
     assert pg.locator("#export-text").count() == 1
     pg.click("button[data-action=dlg-close]")
     pg.goto(server + "/index.html#/all")
+    pg.click(".more-filters > summary")
     pg.click("button[data-action=save-search]")
     pg.fill("#ask-input", "My test search")
     pg.click("#ask-form button[type=submit]")
@@ -172,3 +174,23 @@ def test_preview_mode_dialogs_replace_downloads_and_popups(page, server):
     assert "My test search" in pg.locator("#main").inner_text()
     assert not errors, errors
     ctx.close()
+
+
+def test_quick_views_start_cards_and_hiding(page, server):
+    page.goto(f"{server}/index.html#/overview")
+    page.wait_for_selector(".start-card")
+    links = page.eval_on_selector_all(".start-card h3 a", "els => els.map(e => e.getAttribute('href'))")
+    assert len(links) >= 3 and len(set(links)) == len(links)
+    page.goto(f"{server}/index.html#/all")
+    total = page.locator(".rows > li.row").count()
+    page.click('.qk[data-quick="uk"]')
+    page.wait_for_timeout(150)
+    uk = page.locator(".rows > li.row").count()
+    assert 0 < uk < total
+    page.locator('[data-action="hide"]').first.click()
+    page.wait_for_timeout(150)
+    assert page.locator(".rows > li.row").count() == uk - 1 and "not for me" in page.inner_text(".count")
+    page.click('[data-action="unhide"]')
+    page.click('.qk[data-quick="uk"]')
+    page.wait_for_timeout(150)
+    assert page.locator(".rows > li.row").count() == total

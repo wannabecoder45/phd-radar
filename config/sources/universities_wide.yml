@@ -1,0 +1,576 @@
+# Wider sweep, added 23 December 2026: other universities in these countries, from
+# github.com/Hipo/university-domains-list (MIT). Read once a week. Only the home page is given; the vacancy page
+# is found automatically. Sites that refuse, moved or have no list show the reason on Source health.
+defaults: {category: university, adapter: auto_discover, schedule: weekly, status_hint: discovery, max_follow: 3}
+sources:
+  - {id: wide-donau-universitat-krems, name: "Donau-Universität Krems", country: AT, url: "https://www.donau-uni.ac.at/"}
+  - {id: wide-medizinische-universitat-graz, name: "Medizinische Universität Graz", country: AT, url: "https://www.meduni-graz.at/"}
+  - {id: wide-medizinische-universitat-innsbruck, name: "Medizinische Universität Innsbruck", country: AT, url: "https://www.i-med.ac.at/"}
+  - {id: wide-medizinische-universitat-wien, name: "Medizinische Universität Wien", country: AT, url: "https://www.meduniwien.at/"}
+  - {id: wide-montanuniversitat-leoben, name: "Montanuniversität Leoben", country: AT, url: "https://www.unileoben.ac.at/"}
+  - {id: wide-technische-universitat-wien, name: "Technische Universität Wien", country: AT, url: "https://www.tuwien.ac.at/"}
+  - {id: wide-universitat-mozarteum-salzburg, name: "Universität Mozarteum Salzburg", country: AT, url: "https://www.moz.ac.at/"}
+  - {id: wide-universitat-fur-bodenkultur-wien, name: "Universität für Bodenkultur Wien", country: AT, url: "https://www.boku.ac.at/"}
+  - {id: wide-universitat-fur-musik-und-darstellende-kunst-graz, name: "Universität für Musik und darstellende Kunst Graz", country: AT, url: "https://www.kug.ac.at/"}
+  - {id: wide-universitat-fur-musik-und-darstellende-kunst-wien, name: "Universität für Musik und darstellende Kunst Wien", country: AT, url: "https://www.mdw.ac.at/"}
+  - {id: wide-universitat-fur-angewandte-kunst-wien, name: "Universität für angewandte Kunst Wien", country: AT, url: "https://ns2.uni-ak.ac.at/"}
+  - {id: wide-universitat-fur-kunstlerische-und-industrielle-gestalt, name: "Universität für künstlerische und industrielle Gestaltung Linz", country: AT, url: "https://www.khs-linz.ac.at/"}
+  - {id: wide-australian-catholic-university, name: "Australian Catholic University", country: AU, url: "https://www.acu.edu.au/"}
+  - {id: wide-avondale-university, name: "Avondale University", country: AU, url: "https://www.avondale.edu.au/"}
+  - {id: wide-bond-university, name: "Bond University", country: AU, url: "https://www.bond.edu.au/"}
+  - {id: wide-central-queensland-university, name: "Central Queensland University", country: AU, url: "https://www.cqu.edu.au/"}
+  - {id: wide-charles-darwin-university, name: "Charles Darwin University", country: AU, url: "https://www.cdu.edu.au/"}
+  - {id: wide-charles-sturt-university, name: "Charles Sturt University", country: AU, url: "https://www.csu.edu.au/"}
+  - {id: wide-curtin-university, name: "Curtin University", country: AU, url: "https://www.curtin.edu.au/"}
+  - {id: wide-edith-cowan-university, name: "Edith Cowan University", country: AU, url: "https://www.ecu.edu.au/"}
+  - {id: wide-federation-university-australia, name: "Federation University Australia", country: AU, url: "https://federation.edu.au/"}
+  - {id: wide-flinders-university-of-south-australia, name: "Flinders University of South Australia", country: AU, url: "https://www.flinders.edu.au/"}
+  - {id: wide-griffith-university, name: "Griffith University", country: AU, url: "https://www.griffith.edu.au/"}
+  - {id: wide-james-cook-university-of-north-queensland, name: "James Cook University of North Queensland", country: AU, url: "https://www.jcu.edu.au/"}
+  - {id: wide-murdoch-university, name: "Murdoch University", country: AU, url: "https://www.murdoch.edu.au/"}
+  - {id: wide-southern-cross-university, name: "Southern Cross University", country: AU, url: "https://www.scu.edu.au/"}
+  - {id: wide-torrens-university-australia, name: "Torrens University Australia", country: AU, url: "https://www.torrens.edu.au/"}
+  - {id: wide-university-of-adelaide, name: "University of Adelaide", country: AU, url: "https://www.adelaide.edu.au/"}
+  - {id: wide-university-of-new-england, name: "University of New England", country: AU, url: "https://www.une.edu.au/"}
+  - {id: wide-university-of-new-south-wales, name: "University of New South Wales", country: AU, url: "https://www.unsw.edu.au/"}
+  - {id: wide-university-of-south-australia, name: "University of South Australia", country: AU, url: "https://www.unisa.edu.au/"}
+  - {id: wide-university-of-southern-queensland, name: "University of Southern Queensland", country: AU, url: "https://www.usq.edu.au/"}
+  - {id: wide-university-of-tasmania, name: "University of Tasmania", country: AU, url: "https://www.utas.edu.au/"}
+  - {id: wide-university-of-western-australia, name: "University of Western Australia", country: AU, url: "https://www.uwa.edu.au/"}
+  - {id: wide-university-of-wollongong, name: "University of Wollongong", country: AU, url: "https://www.uow.edu.au/"}
+  - {id: wide-university-of-the-sunshine-coast, name: "University of the Sunshine Coast", country: AU, url: "https://www.usc.edu.au/"}
+  - {id: wide-faculte-universitaire-des-sciences-agronomiques-de-gem, name: "Faculté Universitaire des Sciences Agronomiques de Gembloux", country: BE, url: "https://www.fsagx.ac.be/"}
+  - {id: wide-facultes-universitaires-catholiques-de-mons, name: "Facultés Universitaires Catholiques de Mons", country: BE, url: "https://www.fucam.ac.be/"}
+  - {id: wide-facultes-universitaires-notre-dame-de-la-paix, name: "Facultés Universitaires Notre-Dame de la Paix", country: BE, url: "https://www.fundp.ac.be/"}
+  - {id: wide-facultes-universitaires-saint-louis, name: "Facultés Universitaires Saint-Louis", country: BE, url: "https://www.fusl.ac.be/"}
+  - {id: wide-fondation-universitaire-luxembourgeoise, name: "Fondation Universitaire Luxembourgeoise", country: BE, url: "https://www.ful.ac.be/"}
+  - {id: wide-katholieke-universiteit-brussel, name: "Katholieke Universiteit Brussel", country: BE, url: "https://www.kubrussel.ac.be/"}
+  - {id: wide-universiteit-antwerpen, name: "Universiteit Antwerpen", country: BE, url: "https://www.ua.ac.be/"}
+  - {id: wide-universiteit-antwerpen-ufsia, name: "Universiteit Antwerpen, UFSIA", country: BE, url: "https://www.ufsia.ac.be/"}
+  - {id: wide-universiteit-gent, name: "Universiteit Gent", country: BE, url: "https://www.ugent.be/"}
+  - {id: wide-university-college-odisee, name: "University College Odisee", country: BE, url: "https://www.odisee.be/"}
+  - {id: wide-universite-catholique-de-louvain, name: "Université Catholique de Louvain", country: BE, url: "https://www.ucl.ac.be/"}
+  - {id: wide-vesalius-college, name: "Vesalius College", country: BE, url: "https://www.vesalius.edu/"}
+  - {id: wide-chuv-university-hospital-lausanne, name: "CHUV - University Hospital Lausanne", country: CH, url: "https://www.chuv.ch/"}
+  - {id: wide-cubidor-university-switzerland, name: "Cubidor University Switzerland", country: CH, url: "https://www.cubidor.com/"}
+  - {id: wide-franklin-college-switzerland, name: "Franklin College Switzerland", country: CH, url: "https://www.fc.edu/"}
+  - {id: wide-hep-ph-fr-university-of-teacher-education-fribourg, name: "HEP-PH FR - University of Teacher Education Fribourg", country: CH, url: "https://www.edufr.ch/"}
+  - {id: wide-hsr-hochschule-fur-technik-rapperswil, name: "HSR - Hochschule für Technik Rapperswil", country: CH, url: "https://www.hsr.ch/"}
+  - {id: wide-hochschule-luzern, name: "Hochschule Luzern", country: CH, url: "https://www.hslu.ch/"}
+  - {id: wide-international-university-in-geneva, name: "International University in Geneva", country: CH, url: "https://www.iun.ch/"}
+  - {id: wide-libera-universita-degli-studi-di-scienze-umane-e-tecno, name: "Libera Università degli Studi di Scienze Umane e Tecnologiche", country: CH, url: "https://www.uniludes.ch/"}
+  - {id: wide-ntb-hochschule-fur-technik-buchs, name: "NTB - Hochschule für Technik Buchs", country: CH, url: "https://www.ntb.ch/"}
+  - {id: wide-ph-zug-padagogische-hochschule-zug, name: "PH Zug - Pädagogische Hochschule Zug", country: CH, url: "https://www.phzg.ch/"}
+  - {id: wide-ph-zurich-padagogische-hochschule-zurich, name: "PH Zürich - Pädagogische Hochschule Zürich", country: CH, url: "https://www.phzh.ch/"}
+  - {id: wide-phbern-university-of-teacher-education-bern, name: "PHBern - University of Teacher Education Bern", country: CH, url: "https://www.phbern.ch/"}
+  - {id: wide-phgr-university-of-teacher-education-graubunden, name: "PHGR - University of Teacher Education Graubünden", country: CH, url: "https://www.ph-gr.ch/"}
+  - {id: wide-phlu-university-of-teacher-education-lucerne, name: "PHLU - University of Teacher Education Lucerne", country: CH, url: "https://www.phlu.ch/"}
+  - {id: wide-phsg-padagogische-hochschule-st-gallen, name: "PHSG - Pädagogische Hochschule St.Gallen", country: CH, url: "https://www.phsg.ch/"}
+  - {id: wide-phsz-university-of-teacher-education-schwyz, name: "PHSZ - University of Teacher Education Schwyz", country: CH, url: "https://www.phsz.ch/"}
+  - {id: wide-phtg-padagogische-hochschule-thurgau, name: "PHTG - Pädagogische Hochschule Thurgau", country: CH, url: "https://www.phtg.ch/"}
+  - {id: wide-university-center-cesar-ritz, name: "University Center \"César Ritz\"", country: CH, url: "https://www.uccr.edu/"}
+  - {id: wide-university-hospital-zurich, name: "University Hospital Zurich", country: CH, url: "https://www.unispital.ch/"}
+  - {id: wide-university-of-switzerland, name: "University of Switzerland", country: CH, url: "https://www.swissu.org/"}
+  - {id: wide-zhaw-zurcher-hochschule-fur-angewandte-wissenschaften, name: "ZHAW - Zürcher Hochschule für Angewandte Wissenschaften", country: CH, url: "https://www.zhaw.ch/"}
+  - {id: wide-zhdk-zurich-university-of-the-arts, name: "ZHdK - Zurich University of the Arts", country: CH, url: "https://www.zhdk.ch/"}
+  - {id: wide-brno-university-of-technology, name: "Brno University of Technology", country: CZ, url: "https://www.vutbr.cz/"}
+  - {id: wide-cevro-institut-college, name: "Cevro Institut College", country: CZ, url: "https://www.vsci.cz/"}
+  - {id: wide-institute-of-technology-and-business-vste, name: "Institute of Technology and Business (VŠTE)", country: CZ, url: "https://www.vstecb.cz/"}
+  - {id: wide-palacky-university-olomouc, name: "Palacký University Olomouc", country: CZ, url: "https://www.upol.cz/"}
+  - {id: wide-prague-college, name: "Prague College", country: CZ, url: "https://www.praguecollege.cz/"}
+  - {id: wide-prague-international-university, name: "Prague International University", country: CZ, url: "https://www.mpu-prague.cz/"}
+  - {id: wide-silesian-university, name: "Silesian University", country: CZ, url: "https://www.slu.cz/"}
+  - {id: wide-technical-university-of-liberec, name: "Technical University of Liberec", country: CZ, url: "https://www.vslib.cz/"}
+  - {id: wide-tiffin-university-prague, name: "Tiffin University Prague", country: CZ, url: "https://www.tiffinprague.cz/"}
+  - {id: wide-tomas-bata-university-in-zlin, name: "Tomas Bata University in Zlin", country: CZ, url: "https://www.utb.cz/"}
+  - {id: wide-university-of-education-hradec-kralove, name: "University of Education Hradec Kralove", country: CZ, url: "https://www.vsp.cz/"}
+  - {id: wide-university-of-jan-evangelista-purkyne, name: "University of Jan Evangelista Purkyne", country: CZ, url: "https://www.ujep.cz/"}
+  - {id: wide-university-of-new-york-in-prague, name: "University of New York in Prague", country: CZ, url: "https://www.unyp.cz/"}
+  - {id: wide-university-of-northern-virginia-prague-campus, name: "University of Northern Virginia, Prague Campus", country: CZ, url: "https://www.unva.cz/"}
+  - {id: wide-university-of-ostrava, name: "University of Ostrava", country: CZ, url: "https://www.osu.cz/"}
+  - {id: wide-university-of-pardubice, name: "University of Pardubice", country: CZ, url: "https://www.upce.cz/"}
+  - {id: wide-university-of-south-bohemia, name: "University of South Bohemia", country: CZ, url: "https://www.jcu.cz/"}
+  - {id: wide-university-of-west-bohemia, name: "University of West Bohemia", country: CZ, url: "https://www.zcu.cz/"}
+  - {id: wide-albert-ludwigs-universitat-freiburg, name: "Albert-Ludwigs-Universität Freiburg", country: DE, url: "https://www.uni-freiburg.de/"}
+  - {id: wide-augustana-hochschule-neuendettelsau, name: "Augustana Hochschule Neuendettelsau", country: DE, url: "https://www.augustana.de/"}
+  - {id: wide-bauhaus-universitat-weimar, name: "Bauhaus Universität Weimar", country: DE, url: "https://www.uni-weimar.de/"}
+  - {id: wide-bayerische-julius-maximilians-universitat-wurzburg, name: "Bayerische Julius-Maximilians-Universität Würzburg", country: DE, url: "https://www.uni-wuerzburg.de/"}
+  - {id: wide-bergische-universitat-gesamthochschule-wuppertal, name: "Bergische Universität Gesamthochschule Wuppertal", country: DE, url: "https://www.uni-wuppertal.de/"}
+  - {id: wide-brandenburg-university-of-technology-cottbus-senftenbe, name: "Brandenburg University of Technology Cottbus - Senftenberg", country: DE, url: "https://www.b-tu.de/"}
+  - {id: wide-brandenburgische-technische-universitat-cottbus, name: "Brandenburgische Technische Universität Cottbus", country: DE, url: "https://www.tu-cottbus.de/"}
+  - {id: wide-charite-universitatsmedizin-berlin, name: "Charité – Universitätsmedizin Berlin", country: DE, url: "https://www.charite.de/"}
+  - {id: wide-deutsche-hochschule-fur-verwaltungswissenschaften-spey, name: "Deutsche Hochschule für Verwaltungswissenschaften Speyer", country: DE, url: "https://www.dhv-speyer.de/"}
+  - {id: wide-duale-hochschule-baden-wuerttemberg-mannheim, name: "Duale Hochschule Baden-Wuerttemberg Mannheim", country: DE, url: "https://www.dhbw-mannheim.de/"}
+  - {id: wide-duale-hochschule-baden-wurttemberg, name: "Duale Hochschule Baden-Württemberg", country: DE, url: "https://www.dhbw.de/"}
+  - {id: wide-duale-hochschule-baden-wurttemberg-center-for-advanced, name: "Duale Hochschule Baden-Württemberg Center for Advanced Studies (CAS)", country: DE, url: "https://www.cas.dhbw.de/"}
+  - {id: wide-duale-hochschule-baden-wurttemberg-heidenheim, name: "Duale Hochschule Baden-Württemberg Heidenheim", country: DE, url: "https://www.heidenheim.dhbw.de/"}
+  - {id: wide-duale-hochschule-baden-wurttemberg-heilbronn, name: "Duale Hochschule Baden-Württemberg Heilbronn", country: DE, url: "https://www.heilbronn.dhbw.de/"}
+  - {id: wide-duale-hochschule-baden-wurttemberg-karlsruhe, name: "Duale Hochschule Baden-Württemberg Karlsruhe", country: DE, url: "https://www.dhbw-karlsruhe.de/"}
+  - {id: wide-duale-hochschule-baden-wurttemberg-lorrach, name: "Duale Hochschule Baden-Württemberg Lörrach", country: DE, url: "https://www.dhbw-loerrach.de/"}
+  - {id: wide-duale-hochschule-baden-wurttemberg-mosbach, name: "Duale Hochschule Baden-Württemberg Mosbach", country: DE, url: "https://www.dhbw-mosbach.de/"}
+  - {id: wide-duale-hochschule-baden-wurttemberg-ravensburg, name: "Duale Hochschule Baden-Württemberg Ravensburg", country: DE, url: "https://www.ravensburg.dhbw.de/"}
+  - {id: wide-duale-hochschule-baden-wurttemberg-stuttgart, name: "Duale Hochschule Baden-Württemberg Stuttgart", country: DE, url: "https://www.dhbw-stuttgart.de/"}
+  - {id: wide-duale-hochschule-baden-wurttemberg-villingen-schwennin, name: "Duale Hochschule Baden-Württemberg Villingen-Schwenningen", country: DE, url: "https://www.dhbw-vs.de/"}
+  - {id: wide-ebs-universitat, name: "EBS Universität", country: DE, url: "https://www.ebs.edu/"}
+  - {id: wide-eberhard-karls-universitat-tubingen, name: "Eberhard-Karls-Universität Tübingen", country: DE, url: "https://www.uni-tuebingen.de/"}
+  - {id: wide-ernst-moritz-arndt-universitat-greifswald, name: "Ernst-Moritz-Arndt Universität Greifswald", country: DE, url: "https://www.uni-greifswald.de/"}
+  - {id: wide-evangelische-hochschule-fur-soziale-arbeit-dresden-fh, name: "Evangelische Hochschule für Soziale Arbeit Dresden (FH)", country: DE, url: "https://www.ehs-dresden.de/"}
+  - {id: wide-fernuniversitat-gesamthochschule-hagen, name: "Fernuniversität Gesamthochschule Hagen", country: DE, url: "https://www.fernuni-hagen.de/"}
+  - {id: wide-georg-august-universitat-gottingen, name: "Georg-August Universität Göttingen", country: DE, url: "https://www.uni-goettingen.de/"}
+  - {id: wide-handelshochschule-leipzig, name: "Handelshochschule Leipzig", country: DE, url: "https://www.hhl.de/"}
+  - {id: wide-hochschule-albstadt-sigmaringen, name: "Hochschule Albstadt-Sigmaringen", country: DE, url: "https://www.hs-albsig.de/"}
+  - {id: wide-hochschule-anhalt-fh-hochschule-fur-angewandte-wissens, name: "Hochschule Anhalt (FH), Hochschule für angewandte Wissenschaften", country: DE, url: "https://www.hs-anhalt.de/"}
+  - {id: wide-hochschule-bonn-rhein-sieg, name: "Hochschule Bonn-Rhein-Sieg", country: DE, url: "https://www.hochschule-bonn-rhein-sieg.de/"}
+  - {id: wide-hochschule-bremerhaven, name: "Hochschule Bremerhaven", country: DE, url: "https://www.hs-bremerhaven.de/"}
+  - {id: wide-hochschule-coburg, name: "Hochschule Coburg", country: DE, url: "https://www.hs-coburg.de/"}
+  - {id: wide-hochschule-dusseldorf, name: "Hochschule Düsseldorf", country: DE, url: "https://www.hs-duesseldorf.de/"}
+  - {id: wide-hochschule-esslingen, name: "Hochschule Esslingen", country: DE, url: "https://www.hs-esslingen.de/"}
+  - {id: wide-hochschule-fulda, name: "Hochschule Fulda", country: DE, url: "https://www.hs-fulda.de/"}
+  - {id: wide-hochschule-hannover, name: "Hochschule Hannover", country: DE, url: "https://www.hs-hannover.de/"}
+  - {id: wide-hochschule-harz-hochschule-fur-angewandte-wissenschaft, name: "Hochschule Harz, Hochschule für angewandte Wissenschaften (FH)", country: DE, url: "https://www.hs-harz.de/"}
+  - {id: wide-hochschule-magdeburg-stendal-fh, name: "Hochschule Magdeburg-Stendal (FH)", country: DE, url: "https://www.hs-magdeburg.de/"}
+  - {id: wide-hochschule-munchen, name: "Hochschule München", country: DE, url: "https://www.hm.edu/"}
+  - {id: wide-hochschule-rheinmain, name: "Hochschule RheinMain", country: DE, url: "https://www.hs-rm.de/"}
+  - {id: wide-hochschule-ulm-hochschule-fur-angewandte-wissenschaft, name: "Hochschule Ulm, Hochschule für Angewandte Wissenschaft", country: DE, url: "https://www.hs-ulm.de/"}
+  - {id: wide-hochschule-vechta, name: "Hochschule Vechta", country: DE, url: "https://www.uni-vechta.de/"}
+  - {id: wide-hochschule-zittau-gorlitz-fh, name: "Hochschule Zittau/Görlitz (FH)", country: DE, url: "https://www.hs-zigr.de/"}
+  - {id: wide-hochschule-fur-judische-studien-heidelberg, name: "Hochschule für Jüdische Studien Heidelberg", country: DE, url: "https://www.hjs.uni-heidelberg.de/"}
+  - {id: wide-hochschule-fur-kunste-bremen, name: "Hochschule für Künste Bremen", country: DE, url: "https://www.hfk-bremen.de/"}
+  - {id: wide-hochschule-fur-philosophie-munchen, name: "Hochschule für Philosophie München", country: DE, url: "https://www.hfph.mwn.de/"}
+  - {id: wide-hochschule-fur-politik-hfp, name: "Hochschule für Politik (HFP)", country: DE, url: "https://www.hfp.mhn.de/"}
+  - {id: wide-iu-internationale-hochschule-gmbh, name: "IU Internationale Hochschule GmbH", country: DE, url: "https://www.iu-fernstudium.de/"}
+  - {id: wide-international-school-of-new-media-university-of-lubeck, name: "International School of New Media, University of Lübeck", country: DE, url: "https://www.isnm.de/"}
+  - {id: wide-international-university-in-germany, name: "International University in Germany", country: DE, url: "https://www.i-u.de/"}
+  - {id: wide-johann-wolfgang-goethe-universitat-frankfurt-am-main, name: "Johann Wolfgang Goethe Universität Frankfurt am Main", country: DE, url: "https://www.uni-frankfurt.de/"}
+  - {id: wide-justus-liebig-universitat-gieen, name: "Justus Liebig Universität Gießen", country: DE, url: "https://www.uni-giessen.de/"}
+  - {id: wide-karlshochschule-international-university, name: "Karlshochschule International University", country: DE, url: "https://www.karlshochschule.de/"}
+  - {id: wide-katholische-hochschule-fur-soziale-arbeit-saarbrucken, name: "Katholische Hochschule für Soziale Arbeit Saarbrücken", country: DE, url: "https://www.khsa.de/"}
+  - {id: wide-katholische-universitat-eichstatt, name: "Katholische Universität Eichstätt", country: DE, url: "https://www.ku-eichstaett.de/"}
+  - {id: wide-kirchliche-hochschule-bethel, name: "Kirchliche Hochschule Bethel", country: DE, url: "https://www.bethel.de/"}
+  - {id: wide-leuphana-universitat-luneburg, name: "Leuphana Universität Lüneburg", country: DE, url: "https://www.leuphana.de/"}
+  - {id: wide-martin-luther-universitat-halle-wittenberg, name: "Martin-Luther Universität Halle-Wittenberg", country: DE, url: "https://www.uni-halle.de/"}
+  - {id: wide-medizinische-hochschule-hannover, name: "Medizinische Hochschule Hannover", country: DE, url: "https://www.mh-hannover.de/"}
+  - {id: wide-medizinische-universitat-lubeck, name: "Medizinische Universität Lübeck", country: DE, url: "https://www.mu-luebeck.de/"}
+  - {id: wide-musikhochschule-lubeck, name: "Musikhochschule Lübeck", country: DE, url: "https://www.mh-luebeck.de/"}
+  - {id: wide-ostbayerische-technische-hochschule-amberg-weiden, name: "Ostbayerische Technische Hochschule Amberg-Weiden", country: DE, url: "https://www.oth-aw.de/"}
+  - {id: wide-ostfalia-hochschule-fur-angewandte-wissenschaften, name: "Ostfalia Hochschule für angewandte Wissenschaften", country: DE, url: "https://www.ostfalia.de/"}
+  - {id: wide-otto-friedrich-universitat-bamberg, name: "Otto-Friedrich Universität Bamberg", country: DE, url: "https://www.uni-bamberg.de/"}
+  - {id: wide-otto-von-guericke-universitat-magdeburg, name: "Otto-von-Guericke Universität Magdeburg", country: DE, url: "https://www.uni-magdeburg.de/"}
+  - {id: wide-phillips-universitat-marburg, name: "Phillips-Universität Marburg", country: DE, url: "https://www.uni-marburg.de/"}
+  - {id: wide-padagogische-hochschule-erfurt-muhlhausen, name: "Pädagogische Hochschule Erfurt/Mühlhausen", country: DE, url: "https://www.ph-erfurt.de/"}
+  - {id: wide-padagogische-hochschule-freiburg, name: "Pädagogische Hochschule Freiburg", country: DE, url: "https://www.ph-freiburg.de/"}
+  - {id: wide-padagogische-hochschule-heidelberg, name: "Pädagogische Hochschule Heidelberg", country: DE, url: "https://www.ph-heidelberg.de/"}
+  - {id: wide-padagogische-hochschule-karlsruhe, name: "Pädagogische Hochschule Karlsruhe", country: DE, url: "https://www.ph-karlsruhe.de/"}
+  - {id: wide-padagogische-hochschule-ludwigsburg, name: "Pädagogische Hochschule Ludwigsburg", country: DE, url: "https://www.ph-ludwigsburg.de/"}
+  - {id: wide-padagogische-hochschule-schwabisch-gmund, name: "Pädagogische Hochschule Schwäbisch Gmünd", country: DE, url: "https://www.ph-gmuend.de/"}
+  - {id: wide-padagogische-hochschule-weingarten, name: "Pädagogische Hochschule Weingarten", country: DE, url: "https://www.ph-weingarten.de/"}
+  - {id: wide-rheinisch-westfalische-technische-hochschule-aachen, name: "Rheinisch Westfälische Technische Hochschule Aachen", country: DE, url: "https://www.rwth-aachen.de/"}
+  - {id: wide-rheinische-friedrich-wilhelms-universitat-bonn, name: "Rheinische Friedrich-Wilhelms Universität Bonn", country: DE, url: "https://www.uni-bonn.de/"}
+  - {id: wide-ruprecht-karls-universitat-heidelberg, name: "Ruprecht-Karls-Universität Heidelberg", country: DE, url: "https://www.uni-heidelberg.de/"}
+  - {id: wide-steinbeis-hochschule-berlin, name: "Steinbeis-Hochschule-Berlin", country: DE, url: "https://www.stw.de/"}
+  - {id: wide-technische-hochschule-brandenburg, name: "Technische Hochschule Brandenburg", country: DE, url: "https://www.th-brandenburg.de/"}
+  - {id: wide-technische-hochschule-deggendorf, name: "Technische Hochschule Deggendorf", country: DE, url: "https://www.th-deg.de/"}
+  - {id: wide-technische-hochschule-ingolstadt, name: "Technische Hochschule Ingolstadt", country: DE, url: "https://www.thi.de/"}
+  - {id: wide-technische-hochschule-koln, name: "Technische Hochschule Köln", country: DE, url: "https://www.th-koeln.de/"}
+  - {id: wide-technische-hochschule-mittelhessen, name: "Technische Hochschule Mittelhessen", country: DE, url: "https://www.thm.de/"}
+  - {id: wide-technische-hochschule-ulm, name: "Technische Hochschule Ulm", country: DE, url: "https://www.thu.de/"}
+  - {id: wide-technische-universitat-carolo-wilhelmina-zu-braunschwe, name: "Technische Universität Carolo-Wilhelmina zu Braunschweig", country: DE, url: "https://www.tu-braunschweig.de/"}
+  - {id: wide-technische-universitat-chemnitz, name: "Technische Universität Chemnitz", country: DE, url: "https://www.tu-chemnitz.de/"}
+  - {id: wide-technische-universitat-clausthal, name: "Technische Universität Clausthal", country: DE, url: "https://www.tu-clausthal.de/"}
+  - {id: wide-technische-universitat-dortmund, name: "Technische Universität Dortmund", country: DE, url: "https://www.tu-dortmund.de/"}
+  - {id: wide-technische-universitat-dresden, name: "Technische Universität Dresden", country: DE, url: "https://www.tu-dresden.de/"}
+  - {id: wide-tierarztliche-hochschule-hannover, name: "Tierärztliche Hochschule Hannover", country: DE, url: "https://www.tiho-hannover.de/"}
+  - {id: wide-universitat-augsburg, name: "Universität Augsburg", country: DE, url: "https://www.uni-augsburg.de/"}
+  - {id: wide-universitat-bayreuth, name: "Universität Bayreuth", country: DE, url: "https://www.uni-bayreuth.de/"}
+  - {id: wide-universitat-flensburg, name: "Universität Flensburg", country: DE, url: "https://www.uni-flensburg.de/"}
+  - {id: wide-universitat-hildesheim, name: "Universität Hildesheim", country: DE, url: "https://www.uni-hildesheim.de/"}
+  - {id: wide-universitat-kaiserslautern, name: "Universität Kaiserslautern", country: DE, url: "https://www.uni-kl.de/"}
+  - {id: wide-universitat-kassel, name: "Universität Kassel", country: DE, url: "https://www.uni-kassel.de/"}
+  - {id: wide-universitat-koblenz-landau, name: "Universität Koblenz-Landau", country: DE, url: "https://www.uni-koblenz-landau.de/"}
+  - {id: wide-universitat-luneburg, name: "Universität Lüneburg", country: DE, url: "https://www.uni-lueneburg.de/"}
+  - {id: wide-universitat-osnabruck, name: "Universität Osnabrück", country: DE, url: "https://www.uni-osnabrueck.de/"}
+  - {id: wide-universitat-paderborn, name: "Universität Paderborn", country: DE, url: "https://www.uni-paderborn.de/"}
+  - {id: wide-universitat-potsdam, name: "Universität Potsdam", country: DE, url: "https://www.uni-potsdam.de/"}
+  - {id: wide-universitat-regensburg, name: "Universität Regensburg", country: DE, url: "https://www.uni-regensburg.de/"}
+  - {id: wide-universitat-rostock, name: "Universität Rostock", country: DE, url: "https://www.uni-rostock.de/"}
+  - {id: wide-universitat-siegen, name: "Universität Siegen", country: DE, url: "https://www.uni-siegen.de/"}
+  - {id: wide-universitat-trier, name: "Universität Trier", country: DE, url: "https://www.uni-trier.de/"}
+  - {id: wide-universitat-der-bundeswehr-hamburg, name: "Universität der Bundeswehr Hamburg", country: DE, url: "https://www.unibw-hamburg.de/"}
+  - {id: wide-universitat-der-bundeswehr-munchen, name: "Universität der Bundeswehr München", country: DE, url: "https://www.unibw-muenchen.de/"}
+  - {id: wide-universitat-der-kunste-berlin, name: "Universität der Künste Berlin", country: DE, url: "https://www.udk-berlin.de/"}
+  - {id: wide-universitat-des-saarlandes, name: "Universität des Saarlandes", country: DE, url: "https://www.uni-saarland.de/"}
+  - {id: wide-westfalische-wilhelms-universitat-munster, name: "Westfälische Wilhelms-Universität Münster", country: DE, url: "https://www.uni-muenster.de/"}
+  - {id: wide-westsachsische-hochschule-zwickau-fh, name: "Westsächsische Hochschule Zwickau (FH)", country: DE, url: "https://www.fh-zwickau.de/"}
+  - {id: wide-aalborg-business-college, name: "Aalborg Business College", country: DK, url: "https://www.ah.dk/"}
+  - {id: wide-danish-university-of-education, name: "Danish University of Education", country: DK, url: "https://www.dpu.dk/"}
+  - {id: wide-international-people-s-college, name: "International People's College", country: DK, url: "https://www.ipc.dk/"}
+  - {id: wide-knightsbridge-university, name: "Knightsbridge University", country: DK, url: "https://www.knightsbridgeuniversity.com/"}
+  - {id: wide-odense-university, name: "Odense University", country: DK, url: "https://www.ou.dk/"}
+  - {id: wide-tietgen-business-college, name: "Tietgen Business College", country: DK, url: "https://www.tietgen.dk/"}
+  - {id: wide-estonian-university-of-life-sciences, name: "Estonian University of Life Sciences", country: EE, url: "https://www.emu.ee/"}
+  - {id: wide-tartu-health-care-college, name: "Tartu Health Care College", country: EE, url: "https://www.nooruse.ee/"}
+  - {id: wide-bircham-international-university, name: "Bircham International University", country: ES, url: "https://www.bircham.edu/"}
+  - {id: wide-centro-universitario-villanueva, name: "Centro Universitario Villanueva", country: ES, url: "https://www.villanueva.edu/"}
+  - {id: wide-florida-universitaria, name: "Florida Universitaria", country: ES, url: "https://www.floridauniversitaria.es/"}
+  - {id: wide-iniciativa-universidad-del-atlantico, name: "Iniciativa Universidad del Atlantico", country: ES, url: "https://www.universidadatlantico.org/"}
+  - {id: wide-la-salle-universitat-ramon-llull, name: "La Salle - Universitat Ramon Llull", country: ES, url: "https://www.salleurl.edu/"}
+  - {id: wide-la-salle-universities-international-programmes, name: "La Salle Universities - International Programmes", country: ES, url: "https://www.lasalleuniversities.net/"}
+  - {id: wide-universidad-abierta-interactiva, name: "Universidad Abierta Interactiva", country: ES, url: "https://www.uniactiva.com/"}
+  - {id: wide-universidad-alfonso-x-el-sabio, name: "Universidad Alfonso X El Sabio", country: ES, url: "https://www.uax.es/"}
+  - {id: wide-universidad-antonio-de-nebrija, name: "Universidad Antonio de Nebrija", country: ES, url: "https://www.unnet.es/"}
+  - {id: wide-universidad-autonoma-de-madrid, name: "Universidad Autónoma de Madrid", country: ES, url: "https://www.uam.es/"}
+  - {id: wide-universidad-ceu-fernando-iii, name: "Universidad CEU Fernando III", country: ES, url: "https://uf3ceu.es/"}
+  - {id: wide-universidad-cardenal-herrera-ceu, name: "Universidad Cardenal Herrera-CEU", country: ES, url: "https://www.uchceu.es/"}
+  - {id: wide-universidad-catolica-san-antonio, name: "Universidad Católica San Antonio", country: ES, url: "https://www.ucam.edu/"}
+  - {id: wide-universidad-catolica-de-valencia, name: "Universidad Católica de Valencia", country: ES, url: "https://www.ucv.es/"}
+  - {id: wide-universidad-catolica-de-avila, name: "Universidad Católica de Ávila", country: ES, url: "https://www.ucavila.es/"}
+  - {id: wide-universidad-francisco-de-vitoria, name: "Universidad Francisco de Vitoria", country: ES, url: "https://www.ufv.es/"}
+  - {id: wide-universidad-internacional-isabel-i, name: "Universidad Internacional Isabel I", country: ES, url: "https://www.ui1.es/"}
+  - {id: wide-universidad-internacional-menendez-pelayo, name: "Universidad Internacional Menéndez Pelayo", country: ES, url: "https://www.uimp.es/"}
+  - {id: wide-universidad-internacional-de-andalucia, name: "Universidad Internacional de Andalucía", country: ES, url: "https://www.uia.es/"}
+  - {id: wide-universidad-internacional-de-andalucia-sede-antonio-ma, name: "Universidad Internacional de Andalucía, Sede Antonio Machado de Baeza", country: ES, url: "https://www.uniaam.uia.es/"}
+  - {id: wide-universidad-internacional-de-andalucia-sede-la-rabida, name: "Universidad Internacional de Andalucía, Sede La Rábida", country: ES, url: "https://www.uniara.uia.es/"}
+  - {id: wide-universidad-internacional-de-valencia, name: "Universidad Internacional de Valencia", country: ES, url: "https://viu.es/"}
+  - {id: wide-universidad-loyola-andalucia, name: "Universidad Loyola Andalucía", country: ES, url: "https://www.uloyola.es/"}
+  - {id: wide-universidad-miguel-hernandez-de-elche, name: "Universidad Miguel Hernández de Elche", country: ES, url: "https://www.umh.es/"}
+  - {id: wide-universidad-nacional-de-educacion-a-distancia, name: "Universidad Nacional de Educación a Distancia", country: ES, url: "https://www.uned.es/"}
+  - {id: wide-universidad-pablo-de-olavide, name: "Universidad Pablo de Olavide", country: ES, url: "https://www.upo.es/"}
+  - {id: wide-universidad-politecnica-de-cartagena, name: "Universidad Politécnica de Cartagena", country: ES, url: "https://www.upct.es/"}
+  - {id: wide-universidad-politecnica-de-cataluna, name: "Universidad Politécnica de Cataluna", country: ES, url: "https://www.upc.edu/"}
+  - {id: wide-universidad-politecnica-de-madrid, name: "Universidad Politécnica de Madrid", country: ES, url: "https://www.upm.es/"}
+  - {id: wide-universidad-politecnica-de-valencia, name: "Universidad Politécnica de Valencia", country: ES, url: "https://www.upv.es/"}
+  - {id: wide-universidad-pontificia-comillas, name: "Universidad Pontificia Comillas", country: ES, url: "https://www.upco.es/"}
+  - {id: wide-universidad-pontificia-de-salamanca, name: "Universidad Pontificia de Salamanca", country: ES, url: "https://www.upsa.es/"}
+  - {id: wide-universidad-publica-de-navarra, name: "Universidad Pública de Navarra", country: ES, url: "https://www.unavarra.es/"}
+  - {id: wide-universidad-de-alicante, name: "Universidad de Alicante", country: ES, url: "https://www.ua.es/"}
+  - {id: wide-universidad-de-almeria, name: "Universidad de Almería", country: ES, url: "https://www.ualm.es/"}
+  - {id: wide-universidad-de-burgos, name: "Universidad de Burgos", country: ES, url: "https://www.ubu.es/"}
+  - {id: wide-universidad-de-cantabria, name: "Universidad de Cantabria", country: ES, url: "https://www.unican.es/"}
+  - {id: wide-universidad-de-cadiz, name: "Universidad de Cádiz", country: ES, url: "https://www.uca.es/"}
+  - {id: wide-universidad-de-cordoba, name: "Universidad de Córdoba", country: ES, url: "https://www.uco.es/"}
+  - {id: wide-universidad-de-deusto, name: "Universidad de Deusto", country: ES, url: "https://www.deusto.es/"}
+  - {id: wide-universidad-de-extremadura, name: "Universidad de Extremadura", country: ES, url: "https://www.unex.es/"}
+  - {id: wide-universidad-de-gerona, name: "Universidad de Gerona", country: ES, url: "https://www.udg.es/"}
+  - {id: wide-universidad-de-huelva, name: "Universidad de Huelva", country: ES, url: "https://www.uhu.es/"}
+  - {id: wide-universidad-de-jaen, name: "Universidad de Jaén", country: ES, url: "https://www.ujaen.es/"}
+  - {id: wide-universidad-de-la-laguna, name: "Universidad de La Laguna", country: ES, url: "https://www.ull.es/"}
+  - {id: wide-universidad-de-la-rioja, name: "Universidad de La Rioja", country: ES, url: "https://www.unirioja.es/"}
+  - {id: wide-universidad-de-las-palmas-de-gran-canaria, name: "Universidad de Las Palmas de Gran Canaria", country: ES, url: "https://www.ulpgc.es/"}
+  - {id: wide-universidad-de-leon, name: "Universidad de León", country: ES, url: "https://www.unileon.es/"}
+  - {id: wide-universidad-de-murcia, name: "Universidad de Murcia", country: ES, url: "https://www.um.es/"}
+  - {id: wide-universidad-de-oviedo, name: "Universidad de Oviedo", country: ES, url: "https://www.uniovi.es/"}
+  - {id: wide-universidad-de-salamanca, name: "Universidad de Salamanca", country: ES, url: "https://www.usal.es/"}
+  - {id: wide-universidad-de-valladolid, name: "Universidad de Valladolid", country: ES, url: "https://www.uva.es/"}
+  - {id: wide-universidad-de-zaragoza, name: "Universidad de Zaragoza", country: ES, url: "https://www.unizar.es/"}
+  - {id: wide-universidad-de-las-hesperides, name: "Universidad de las Hespérides", country: ES, url: "https://hesperides.edu.es/"}
+  - {id: wide-universidad-del-pais-vasco, name: "Universidad del País Vasco", country: ES, url: "https://www.ehu.es/"}
+  - {id: wide-universidade-da-coruna, name: "Universidade da Coruña", country: ES, url: "https://www.udc.gal/"}
+  - {id: wide-universidade-de-vigo, name: "Universidade de Vigo", country: ES, url: "https://www.uvigo.gal/"}
+  - {id: wide-universitat-internacional-de-catalunya, name: "Universitat Internacional de Catalunya", country: ES, url: "https://www.uic.es/"}
+  - {id: wide-universitat-jaume-i-de-castellon, name: "Universitat Jaume I de Castellón", country: ES, url: "https://www.uji.es/"}
+  - {id: wide-universitat-ramon-llull, name: "Universitat Ramon Llull", country: ES, url: "https://www.url.es/"}
+  - {id: wide-universitat-rovira-i-virgili-tarragona, name: "Universitat Rovira I Virgili Tarragona", country: ES, url: "https://www.urv.es/"}
+  - {id: wide-universitat-de-lleida, name: "Universitat de Lleida", country: ES, url: "https://www.udl.es/"}
+  - {id: wide-universitat-de-vic, name: "Universitat de Vic", country: ES, url: "https://www.uvic.es/"}
+  - {id: wide-universitat-de-les-illes-balears, name: "Universitat de les Illes Balears", country: ES, url: "https://www.uib.es/"}
+  - {id: wide-university-of-girona, name: "University of Girona", country: ES, url: "https://udg.edu/"}
+  - {id: wide-lappeenranta-university-of-technology, name: "Lappeenranta University of Technology", country: FI, url: "https://www.lut.fi/"}
+  - {id: wide-university-of-joensuu, name: "University of Joensuu", country: FI, url: "https://www.joensuu.fi/"}
+  - {id: wide-university-of-kuopio, name: "University of Kuopio", country: FI, url: "https://www.uku.fi/"}
+  - {id: wide-university-of-lapland, name: "University of Lapland", country: FI, url: "https://www.ulapland.fi/"}
+  - {id: wide-university-of-vaasa, name: "University of Vaasa", country: FI, url: "https://www.uwasa.fi/"}
+  - {id: wide-dut-mmi-universite-bordeaux-montaigne, name: "DUT MMI - Université Bordeaux Montaigne", country: FR, url: "https://www.mmibordeaux.com/"}
+  - {id: wide-ecole-polytechnique-universitaire-de-lille, name: "Ecole Polytechnique Universitaire de Lille", country: FR, url: "https://www.polytech-lille.fr/"}
+  - {id: wide-ecole-universitaire-d-ingenieurs-de-lille, name: "Ecole Universitaire d'Ingénieurs de Lille", country: FR, url: "https://www.eudil.fr/"}
+  - {id: wide-university-of-burgundy, name: "University of Burgundy", country: FR, url: "https://u-bourgogne.fr/"}
+  - {id: wide-universite-blaise-pascal-clermont-ferrand-ii, name: "Université Blaise Pascal (Clermont-Ferrand II)", country: FR, url: "https://www.univ-bpclermont.fr/"}
+  - {id: wide-universite-bordeaux-i, name: "Université Bordeaux I", country: FR, url: "https://www.cribx1.u-bordeaux.fr/"}
+  - {id: wide-universite-bourgogne-franche-comte, name: "Université Bourgogne - Franche-Comté", country: FR, url: "https://www.ubfc.fr/"}
+  - {id: wide-universite-catholique-de-lille, name: "Université Catholique de Lille", country: FR, url: "https://www.fupl.asso.fr/"}
+  - {id: wide-universite-catholique-de-lyon, name: "Université Catholique de Lyon", country: FR, url: "https://www.univ-catholyon.fr/"}
+  - {id: wide-universite-catholique-de-l-ouest, name: "Université Catholique de l' Ouest", country: FR, url: "https://www.uco.fr/"}
+  - {id: wide-universite-champollion, name: "Université Champollion", country: FR, url: "https://www.univ-jfc.fr/"}
+  - {id: wide-universite-charles-de-gaulle-lille-iii, name: "Université Charles-de-Gaulle (Lille III)", country: FR, url: "https://www.univ-lille3.fr/"}
+  - {id: wide-universite-claude-bernard-lyon-i, name: "Université Claude Bernard (Lyon I)", country: FR, url: "https://www.univ-lyon1.fr/"}
+  - {id: wide-universite-clermont-auvergne, name: "Université Clermont Auvergne", country: FR, url: "https://www.uca.fr/"}
+  - {id: wide-universite-denis-diderot-paris-vii, name: "Université Denis Diderot (Paris VII)", country: FR, url: "https://www.sigu7.jussieu.fr/"}
+  - {id: wide-universite-diderot-paris-7, name: "Université Diderot Paris 7", country: FR, url: "https://www.univ-paris-diderot.fr/"}
+  - {id: wide-universite-francois-rabelais-de-tours, name: "Université François Rabelais de Tours", country: FR, url: "https://www.univ-tours.fr/"}
+  - {id: wide-universite-henri-poincare-nancy-i, name: "Université Henri Poincaré (Nancy I)", country: FR, url: "https://www.uhp-nancy.fr/"}
+  - {id: wide-universite-jean-monnet, name: "Université Jean Monnet", country: FR, url: "https://www.univ-st-etienne.fr/"}
+  - {id: wide-universite-jean-moulin-lyon-iii, name: "Université Jean Moulin (Lyon III)", country: FR, url: "https://www.univ-lyon3.fr/"}
+  - {id: wide-universite-louis-pasteur-strasbourg-i, name: "Université Louis Pasteur (Strasbourg I)", country: FR, url: "https://www-ulp.u-strasbg.fr/"}
+  - {id: wide-universite-lumiere-lyon-ii, name: "Université Lumiére (Lyon II)", country: FR, url: "https://www.univ-lyon2.fr/"}
+  - {id: wide-universite-michel-de-montaigne-bordeaux-iii, name: "Université Michel de Montaigne (Bordeaux III )", country: FR, url: "https://www.montaigne.u-bordeaux.fr/"}
+  - {id: wide-universite-montesquieu-bordeaux-iv, name: "Université Montesquieu (Bordeaux IV)", country: FR, url: "https://www.montesquieu.u-bordeaux.fr/"}
+  - {id: wide-universite-nancy-ii, name: "Université Nancy II", country: FR, url: "https://www.univ-nancy2.fr/"}
+  - {id: wide-universite-pantheon-assas-paris-ii, name: "Université Panthéon-Assas (Paris II)", country: FR, url: "https://www.u-paris2.fr/"}
+  - {id: wide-universite-pantheon-sorbonne-paris-i, name: "Université Panthéon-Sorbonne (Paris I)", country: FR, url: "https://www.univ-paris1.fr/"}
+  - {id: wide-universite-paris-nanterre-paris-x, name: "Université Paris Nanterre (Paris X)", country: FR, url: "https://www.u-paris10.fr/"}
+  - {id: wide-universite-paris-nord-paris-xiii, name: "Université Paris Nord (Paris XIII)", country: FR, url: "https://www.univ-paris13.fr/"}
+  - {id: wide-universite-paris-ouest-paris-x-nanterre, name: "Université Paris Ouest Paris X Nanterre", country: FR, url: "https://www.parisnanterre.fr/"}
+  - {id: wide-universite-paris-sud-paris-xi, name: "Université Paris Sud (Paris XI)", country: FR, url: "https://www.u-psud.fr/"}
+  - {id: wide-universite-paris-est-creteil-val-de-marne-paris-xii, name: "Université Paris est Créteil Val de Marne Paris XII", country: FR, url: "https://www.u-pec.fr/"}
+  - {id: wide-universite-paris-dauphine-paris-ix, name: "Université Paris-Dauphine (Paris IX)", country: FR, url: "https://www.dauphine.fr/"}
+  - {id: wide-universite-paris-est-marne-la-vallee, name: "Université Paris-Est Marne-la-Vallée", country: FR, url: "https://www.univ-mlv.fr/"}
+  - {id: wide-universite-paris-saclay, name: "Université Paris-Saclay", country: FR, url: "https://www.universite-paris-saclay.fr/"}
+  - {id: wide-universite-paris-sorbonne-paris-iv, name: "Université Paris-Sorbonne (Paris IV)", country: FR, url: "https://www.paris4.sorbonne.fr/"}
+  - {id: wide-universite-paul-sabatier-toulouse-iii, name: "Université Paul Sabatier (Toulouse III)", country: FR, url: "https://www.ups-tlse.fr/"}
+  - {id: wide-universite-paul-valery-montpellier-iii, name: "Université Paul Valéry (Montpellier III)", country: FR, url: "https://www.univ-montp3.fr/"}
+  - {id: wide-universite-pierre-mendes-france, name: "Université Pierre Mendès France", country: FR, url: "https://www.upmf-grenoble.fr/"}
+  - {id: wide-universite-rennes-i, name: "Université Rennes I", country: FR, url: "https://www.univ-rennes1.fr/"}
+  - {id: wide-universite-rennes-ii-haute-bretagne, name: "Université Rennes II - Haute-Bretagne", country: FR, url: "https://www.uhb.fr/"}
+  - {id: wide-universite-rene-descartes-paris-v, name: "Université René Descartes (Paris V)", country: FR, url: "https://www.univ-paris5.fr/"}
+  - {id: wide-universite-robert-schuman-strasbourg-iii, name: "Université Robert Schuman (Strasbourg III)", country: FR, url: "https://www-urs.u-strasbg.fr/"}
+  - {id: wide-universite-sorbonne-nouvelle-paris-iii, name: "Université Sorbonne-Nouvelle (Paris III)", country: FR, url: "https://www.univ-paris3.fr/"}
+  - {id: wide-universite-val-de-marne-paris-xii, name: "Université Val-de-Marne (Paris XII)", country: FR, url: "https://www.univ-paris12.fr/"}
+  - {id: wide-universite-victor-segalen-bordeaux-ii, name: "Université Victor Segalen (Bordeaux II)", country: FR, url: "https://www.u-bordeaux2.fr/"}
+  - {id: wide-universite-vincennes-saint-denis-paris-viii, name: "Université Vincennes Saint-Denis (Paris VIII)", country: FR, url: "https://www.univ-paris8.fr/"}
+  - {id: wide-universite-d-aix-marseille, name: "Université d'Aix-Marseille", country: FR, url: "https://www.univ-amu.fr/"}
+  - {id: wide-universite-d-aix-marseille-iii, name: "Université d'Aix-Marseille III", country: FR, url: "https://www.u-3mrs.fr/"}
+  - {id: wide-universite-d-angers, name: "Université d'Angers", country: FR, url: "https://www.univ-angers.fr/"}
+  - {id: wide-universite-d-artois, name: "Université d'Artois", country: FR, url: "https://www.univ-artois.fr/"}
+  - {id: wide-universite-d-auvergne-clermont-ferrand-i, name: "Université d'Auvergne (Clermont-Ferrand I)", country: FR, url: "https://www.u-clermont1.fr/"}
+  - {id: wide-universite-d-avignon, name: "Université d'Avignon", country: FR, url: "https://www.univ-avignon.fr/"}
+  - {id: wide-universite-d-evry-val-d-essonne, name: "Université d'Evry Val d'Essonne", country: FR, url: "https://www.univ-evry.fr/"}
+  - {id: wide-universite-d-orleans, name: "Université d'Orléans", country: FR, url: "https://www.univ-orleans.fr/"}
+  - {id: wide-universite-de-bretagne-sud, name: "Université de Bretagne Sud", country: FR, url: "https://www.univ-ubs.fr/"}
+  - {id: wide-universite-de-caen-basse-normandie, name: "Université de Caen Basse Normandie", country: FR, url: "https://www.unicaen.fr/"}
+  - {id: wide-universite-de-cergy-pontoise, name: "Université de Cergy-Pontoise", country: FR, url: "https://www.u-cergy.fr/"}
+  - {id: wide-universite-de-corse-pascal-paoli, name: "Université de Corse Pascal Paoli", country: FR, url: "https://www.univ-corse.fr/"}
+  - {id: wide-universite-de-franche-comte, name: "Université de Franche Comté", country: FR, url: "https://univ-fcomte.fr/"}
+  - {id: wide-universite-de-haute-alsace, name: "Université de Haute-Alsace", country: FR, url: "https://www.univ-mulhouse.fr/"}
+  - {id: wide-universite-de-la-rochelle, name: "Université de La Rochelle", country: FR, url: "https://www.univ-lr.fr/"}
+  - {id: wide-universite-de-limoges, name: "Université de Limoges", country: FR, url: "https://www.unilim.fr/"}
+  - {id: wide-universite-de-lorraine, name: "Université de Lorraine", country: FR, url: "https://www.univ-lorraine.fr/"}
+  - {id: wide-universite-de-metz, name: "Université de Metz", country: FR, url: "https://www.univ-metz.fr/"}
+  - {id: wide-universite-de-montpellier, name: "Université de Montpellier", country: FR, url: "https://www.umontpellier.fr/"}
+  - {id: wide-universite-de-nantes, name: "Université de Nantes", country: FR, url: "https://www.univ-nantes.fr/"}
+  - {id: wide-universite-de-nimes, name: "Université de Nimes", country: FR, url: "https://www.unimes.fr/"}
+  - {id: wide-universite-de-paris-iv-sorbonne, name: "Université de Paris IV Sorbonne", country: FR, url: "https://www.paris-sorbonne.fr/"}
+  - {id: wide-universite-de-pau-et-des-pays-de-l-adour, name: "Université de Pau et des Pays de l'Adour", country: FR, url: "https://www.univ-pau.fr/"}
+  - {id: wide-universite-de-perpignan, name: "Université de Perpignan", country: FR, url: "https://www.univ-perp.fr/"}
+  - {id: wide-universite-de-picardie-jules-verne, name: "Université de Picardie Jules-Verne", country: FR, url: "https://www.u-picardie.fr/"}
+  - {id: wide-universite-de-poitiers, name: "Université de Poitiers", country: FR, url: "https://www.univ-poitiers.fr/"}
+  - {id: wide-universite-de-provence-aix-marseille-i, name: "Université de Provence (Aix-Marseille I)", country: FR, url: "https://www.up.univ-mrs.fr/"}
+  - {id: wide-universite-de-reims-champagne-ardenne, name: "Université de Reims Champagne-Ardenne", country: FR, url: "https://www.univ-reims.fr/"}
+  - {id: wide-universite-de-rennes-2, name: "Université de Rennes 2", country: FR, url: "https://www.univ-rennes2.fr/"}
+  - {id: wide-universite-de-rouen-haute-normandie, name: "Université de Rouen - Haute Normandie", country: FR, url: "https://www.univ-rouen.fr/"}
+  - {id: wide-universite-de-savoie, name: "Université de Savoie", country: FR, url: "https://www.univ-savoie.fr/"}
+  - {id: wide-universite-de-technologie-de-belfort-montbeliard, name: "Université de Technologie de Belfort Montbéliard", country: FR, url: "https://www.utbm.fr/"}
+  - {id: wide-universite-de-technologie-de-compiegne, name: "Université de Technologie de Compiègne", country: FR, url: "https://www.utc.fr/"}
+  - {id: wide-universite-de-technologie-de-troyes, name: "Université de Technologie de Troyes", country: FR, url: "https://www.utt.fr/"}
+  - {id: wide-universite-de-toulouse, name: "Université de Toulouse", country: FR, url: "https://www.univ-toulouse.fr/"}
+  - {id: wide-universite-de-toulouse-le-mirail-toulouse-ii, name: "Université de Toulouse-le-Mirail (Toulouse II)", country: FR, url: "https://www.univ-tlse2.fr/"}
+  - {id: wide-universite-de-versailles-saint-quentin-en-yvelines, name: "Université de Versailles Saint-Quentin-en-Yvelines", country: FR, url: "https://www.uvsq.fr/"}
+  - {id: wide-universite-de-la-mediterranee-aix-marseille-ii, name: "Université de la Méditerranée (Aix Marseille II)", country: FR, url: "https://www.univmed.fr/"}
+  - {id: wide-universite-des-sciences-humaines-strasbourg-ii, name: "Université des Sciences Humaines (Strasbourg II)", country: FR, url: "https://ushs.u-strasbg.fr/"}
+  - {id: wide-universite-des-sciences-sociales-toulouse-i, name: "Université des Sciences Sociales (Toulouse I)", country: FR, url: "https://www.univ-tlse1.fr/"}
+  - {id: wide-universite-des-sciences-et-technologies-de-lille-lille, name: "Université des Sciences et Technologies de Lille (Lille I)", country: FR, url: "https://www.univ-lille1.fr/"}
+  - {id: wide-universite-du-droit-et-de-la-sante-lille-ii, name: "Université du Droit et de la Sante (Lille II)", country: FR, url: "https://www.univ-lille2.fr/"}
+  - {id: wide-universite-du-havre, name: "Université du Havre", country: FR, url: "https://www.univ-lehavre.fr/"}
+  - {id: wide-universite-du-littoral-cote-d-opale, name: "Université du Littoral Cote d'Opale", country: FR, url: "https://www.univ-littoral.fr/"}
+  - {id: wide-universite-du-maine, name: "Université du Maine", country: FR, url: "https://www.univ-lemans.fr/"}
+  - {id: wide-universite-du-sud-toulon-et-var, name: "Université du Sud, Toulon et Var", country: FR, url: "https://www.univ-tln.fr/"}
+  - {id: wide-anglia-ruskin-university, name: "Anglia Ruskin University", country: GB, url: "https://www.anglia.ac.uk/"}
+  - {id: wide-aston-university, name: "Aston University", country: GB, url: "https://www.aston.ac.uk/"}
+  - {id: wide-bridgwater-taunton-college, name: "Bridgwater & Taunton College", country: GB, url: "https://www.btc.ac.uk/"}
+  - {id: wide-brunel-university-uxbridge, name: "Brunel University Uxbridge", country: GB, url: "https://www.brunel.ac.uk/"}
+  - {id: wide-buckinghamshire-new-university, name: "Buckinghamshire New University", country: GB, url: "https://www.bucks.ac.uk/"}
+  - {id: wide-canterbury-christ-church-university, name: "Canterbury Christ Church University", country: GB, url: "https://www.canterbury.ac.uk/"}
+  - {id: wide-cardiff-and-vale-college, name: "Cardiff and Vale College", country: GB, url: "https://cavc.ac.uk/"}
+  - {id: wide-cranfield-university, name: "Cranfield University", country: GB, url: "https://www.cranfield.ac.uk/"}
+  - {id: wide-de-montfort-university-leicester, name: "De Montfort University Leicester", country: GB, url: "https://www.dmu.ac.uk/"}
+  - {id: wide-east-coast-college, name: "East Coast College", country: GB, url: "https://www.eastcoast.ac.uk/"}
+  - {id: wide-edge-hill-university, name: "Edge Hill University", country: GB, url: "https://www.edgehill.ac.uk/"}
+  - {id: wide-falmouth-university, name: "Falmouth University", country: GB, url: "https://www.falmouth.ac.uk/"}
+  - {id: wide-glasgow-caledonian-university, name: "Glasgow Caledonian University", country: GB, url: "https://www.gcal.ac.uk/"}
+  - {id: wide-harlaxton-college, name: "Harlaxton College", country: GB, url: "https://college.harlaxton.co.uk/"}
+  - {id: wide-heriot-watt-university, name: "Heriot-Watt University", country: GB, url: "https://www.hw.ac.uk/"}
+  - {id: wide-imperial-college-london, name: "Imperial College London", country: GB, url: "https://www.imperial.ac.uk/"}
+  - {id: wide-institue-of-historical-research-university-of-london, name: "Institue of Historical Research, University of London", country: GB, url: "https://ihr.sas.ac.uk/"}
+  - {id: wide-institute-of-education-university-of-london, name: "Institute of Education, University of London", country: GB, url: "https://www.ioe.ac.uk/"}
+  - {id: wide-keele-university, name: "Keele University", country: GB, url: "https://www.keele.ac.uk/"}
+  - {id: wide-kingston-university, name: "Kingston University", country: GB, url: "https://www.kingston.ac.uk/"}
+  - {id: wide-leeds-beckett-university, name: "Leeds Beckett University", country: GB, url: "https://www.leedsbeckett.ac.uk/"}
+  - {id: wide-leeds-trinity-university, name: "Leeds Trinity University", country: GB, url: "https://www.leedstrinity.ac.uk/"}
+  - {id: wide-liverpool-john-moores-university, name: "Liverpool John Moores University", country: GB, url: "https://www.ljmu.ac.uk/"}
+  - {id: wide-london-college-of-science-technology, name: "London College of Science & Technology", country: GB, url: "https://www.lcst.ac/"}
+  - {id: wide-london-guildhall-university, name: "London Guildhall University", country: GB, url: "https://www.lgu.ac.uk/"}
+  - {id: wide-london-metropolitan-university, name: "London Metropolitan University", country: GB, url: "https://www.londonmet.ac.uk/"}
+  - {id: wide-london-south-bank-university, name: "London South Bank University", country: GB, url: "https://www.lsbu.ac.uk/"}
+  - {id: wide-middlesbrough-college, name: "Middlesbrough College", country: GB, url: "https://www.mbro.ac.uk/"}
+  - {id: wide-middlesex-university-london, name: "Middlesex University - London", country: GB, url: "https://www.mdx.ac.uk/"}
+  - {id: wide-new-college-swindon, name: "New College Swindon", country: GB, url: "https://www.newcollege.ac.uk/"}
+  - {id: wide-newport-international-university, name: "Newport International University", country: GB, url: "https://www.niu.org.uk/"}
+  - {id: wide-nottingham-trent-university, name: "Nottingham Trent University", country: GB, url: "https://www.ntu.ac.uk/"}
+  - {id: wide-open-university, name: "Open University", country: GB, url: "https://www.open.ac.uk/"}
+  - {id: wide-runshaw-college, name: "Runshaw College", country: GB, url: "https://www.runshaw.ac.uk/"}
+  - {id: wide-school-of-advanced-study-university-of-london, name: "School of Advanced Study, University of London", country: GB, url: "https://www.sas.ac.uk/"}
+  - {id: wide-school-of-oriental-and-african-studies-university-of-l, name: "School of Oriental and African Studies, University of London", country: GB, url: "https://www.soas.ac.uk/"}
+  - {id: wide-scotland-s-rural-college-sruc, name: "Scotland's Rural College (SRUC)", country: GB, url: "https://www.sruc.ac.uk/"}
+  - {id: wide-south-bank-university, name: "South Bank University", country: GB, url: "https://www.sbu.ac.uk/"}
+  - {id: wide-southampton-solent-university, name: "Southampton Solent University", country: GB, url: "https://www.solent.ac.uk/"}
+  - {id: wide-st-patrick-s-international-college-london, name: "St.Patrick's International College, London", country: GB, url: "https://www.st-patricks.ac.uk/"}
+  - {id: wide-staffordshire-university, name: "Staffordshire University", country: GB, url: "https://www.staffs.ac.uk/"}
+  - {id: wide-stratford-college-london, name: "Stratford College London", country: GB, url: "https://www.sclondon.ac/"}
+  - {id: wide-swansea-metropolitan-university, name: "Swansea Metropolitan University", country: GB, url: "https://www.smu.ac.uk/"}
+  - {id: wide-thames-valley-university, name: "Thames Valley University", country: GB, url: "https://www.tvu.ac.uk/"}
+  - {id: wide-the-robert-gordon-university, name: "The Robert Gordon University", country: GB, url: "https://www.rgu.ac.uk/"}
+  - {id: wide-trinity-college-bristol, name: "Trinity College Bristol", country: GB, url: "https://www.trinitycollegebristol.ac.uk/"}
+  - {id: wide-trinity-college-carmarthen, name: "Trinity College Carmarthen", country: GB, url: "https://www.trinity-cm.ac.uk/"}
+  - {id: wide-university-campus-suffolk, name: "University Campus Suffolk", country: GB, url: "https://www.ucs.ac.uk/"}
+  - {id: wide-university-of-aberdeen, name: "University of Aberdeen", country: GB, url: "https://www.abdn.ac.uk/"}
+  - {id: wide-university-of-abertay-dundee, name: "University of Abertay Dundee", country: GB, url: "https://www.abertay.ac.uk/"}
+  - {id: wide-university-of-bedfordshire, name: "University of Bedfordshire", country: GB, url: "https://www.beds.ac.uk/"}
+  - {id: wide-university-of-bolton, name: "University of Bolton", country: GB, url: "https://www.bolton.ac.uk/"}
+  - {id: wide-university-of-bradford, name: "University of Bradford", country: GB, url: "https://www.brad.ac.uk/"}
+  - {id: wide-university-of-brighton, name: "University of Brighton", country: GB, url: "https://www.bton.ac.uk/"}
+  - {id: wide-university-of-buckingham, name: "University of Buckingham", country: GB, url: "https://www.buck.ac.uk/"}
+  - {id: wide-university-of-central-lancashire, name: "University of Central Lancashire", country: GB, url: "https://www.uclan.ac.uk/"}
+  - {id: wide-university-of-chester, name: "University of Chester", country: GB, url: "https://www.chester.ac.uk/"}
+  - {id: wide-university-of-cumbria, name: "University of Cumbria", country: GB, url: "https://www.cumbria.ac.uk/"}
+  - {id: wide-university-of-derby, name: "University of Derby", country: GB, url: "https://www.derby.ac.uk/"}
+  - {id: wide-university-of-dundee, name: "University of Dundee", country: GB, url: "https://www.dundee.ac.uk/"}
+  - {id: wide-university-of-east-london, name: "University of East London", country: GB, url: "https://www.uel.ac.uk/"}
+  - {id: wide-university-of-gloucestershire, name: "University of Gloucestershire", country: GB, url: "https://www.glos.ac.uk/"}
+  - {id: wide-university-of-greenwich, name: "University of Greenwich", country: GB, url: "https://www.gre.ac.uk/"}
+  - {id: wide-university-of-hertfordshire, name: "University of Hertfordshire", country: GB, url: "https://www.herts.ac.uk/"}
+  - {id: wide-university-of-hull, name: "University of Hull", country: GB, url: "https://www.hull.ac.uk/"}
+  - {id: wide-university-of-lincoln, name: "University of Lincoln", country: GB, url: "https://www.lincoln.ac.uk/"}
+  - {id: wide-university-of-north-london, name: "University of North London", country: GB, url: "https://www.unl.ac.uk/"}
+  - {id: wide-university-of-northampton, name: "University of Northampton", country: GB, url: "https://www.northampton.ac.uk/"}
+  - {id: wide-university-of-paisley, name: "University of Paisley", country: GB, url: "https://www.paisley.ac.uk/"}
+  - {id: wide-university-of-plymouth, name: "University of Plymouth", country: GB, url: "https://www.plymouth.ac.uk/"}
+  - {id: wide-university-of-portsmouth, name: "University of Portsmouth", country: GB, url: "https://www.port.ac.uk/"}
+  - {id: wide-university-of-st-andrews, name: "University of St. Andrews", country: GB, url: "https://www.st-andrews.ac.uk/"}
+  - {id: wide-university-of-sunderland, name: "University of Sunderland", country: GB, url: "https://www.sunderland.ac.uk/"}
+  - {id: wide-university-of-teesside, name: "University of Teesside", country: GB, url: "https://www.tees.ac.uk/"}
+  - {id: wide-university-of-wales, name: "University of Wales", country: GB, url: "https://www.wales.ac.uk/"}
+  - {id: wide-university-of-wales-institute-cardiff, name: "University of Wales Institute, Cardiff", country: GB, url: "https://www.uwic.ac.uk/"}
+  - {id: wide-university-of-wales-bangor, name: "University of Wales, Bangor", country: GB, url: "https://www.bangor.ac.uk/"}
+  - {id: wide-university-of-wales-lampeter, name: "University of Wales, Lampeter", country: GB, url: "https://www.lamp.ac.uk/"}
+  - {id: wide-university-of-wales-newport, name: "University of Wales, Newport", country: GB, url: "https://www.newport.ac.uk/"}
+  - {id: wide-university-of-wales-swansea, name: "University of Wales, Swansea", country: GB, url: "https://www.swan.ac.uk/"}
+  - {id: wide-university-of-wolverhampton, name: "University of Wolverhampton", country: GB, url: "https://www.wlv.ac.uk/"}
+  - {id: wide-university-of-worcester, name: "University of Worcester", country: GB, url: "https://www.worc.ac.uk/"}
+  - {id: wide-university-of-the-arts-london, name: "University of the Arts London", country: GB, url: "https://www.arts.ac.uk/"}
+  - {id: wide-university-of-the-west-of-england-bristol, name: "University of the West of England, Bristol", country: GB, url: "https://www.uwe.ac.uk/"}
+  - {id: wide-wakefield-college, name: "Wakefield College", country: GB, url: "https://wakefield.ac.uk/"}
+  - {id: wide-warnborough-university, name: "Warnborough University", country: GB, url: "https://www.warnborough.edu/"}
+  - {id: wide-west-herts-college, name: "West Herts College", country: GB, url: "https://westherts.ac.uk/"}
+  - {id: wide-west-suffolk-college, name: "West Suffolk College", country: GB, url: "https://www.wsc.ac.uk/"}
+  - {id: wide-william-gilbert-college, name: "William Gilbert College", country: GB, url: "https://www.williamgilbert.co.uk/"}
+  - {id: wide-york-st-john-university, name: "York St. John University", country: GB, url: "https://www.yorksj.ac.uk/"}
+  - {id: wide-athlone-institute-of-technology, name: "Athlone Institute of Technology", country: IE, url: "https://www.ait.ie/"}
+  - {id: wide-carlow-institute-of-technology, name: "Carlow Institute of Technology", country: IE, url: "https://www.itcarlow.ie/"}
+  - {id: wide-dundalk-institute-of-technology, name: "Dundalk Institute of Technology", country: IE, url: "https://www.dkit.ie/"}
+  - {id: wide-galway-mayo-institute-of-technology, name: "Galway Mayo Institute of Technology", country: IE, url: "https://www.gmit.ie/"}
+  - {id: wide-irish-international-university-distance-education, name: "Irish International University (Distance Education)", country: IE, url: "https://www.iiuedu.ie/"}
+  - {id: wide-lsb-college, name: "LSB College", country: IE, url: "https://www.lsb.ie/"}
+  - {id: wide-munster-technological-university, name: "Munster Technological University", country: IE, url: "https://www.mtu.ie/"}
+  - {id: wide-national-college-of-ireland, name: "National College of Ireland", country: IE, url: "https://www.ncirl.ie/"}
+  - {id: wide-national-university-of-ireland-maynooth, name: "National University of Ireland, Maynooth", country: IE, url: "https://www.may.ie/"}
+  - {id: wide-technological-university-dublin, name: "Technological University Dublin", country: IE, url: "https://tudublin.ie/"}
+  - {id: wide-technological-university-of-the-shannon, name: "Technological University of the Shannon", country: IE, url: "https://tus.ie/"}
+  - {id: wide-waterford-institute-of-technology, name: "Waterford Institute Of Technology", country: IE, url: "https://www.wit.ie/"}
+  - {id: wide-iceland-university-of-education, name: "Iceland University of Education", country: IS, url: "https://www.khi.is/"}
+  - {id: wide-reykjavik-university, name: "Reykjavík University", country: IS, url: "https://www.ru.is/"}
+  - {id: wide-university-centre-of-the-westfjords, name: "University Centre of the Westfjords", country: IS, url: "https://www.hsvest.is/"}
+  - {id: wide-university-of-akureyri, name: "University of Akureyri", country: IS, url: "https://www.unak.is/"}
+  - {id: wide-basilicata-university-potenza, name: "Basilicata University Potenza", country: IT, url: "https://www.unibas.it/"}
+  - {id: wide-catholic-university-of-the-sacred-heart, name: "Catholic University of the Sacred Heart", country: IT, url: "https://www.unicatt.it/"}
+  - {id: wide-dutch-university-institute-for-art-history-duia, name: "Dutch University Institute for Art History (DUIA)", country: IT, url: "https://www.iuoart.org/"}
+  - {id: wide-free-university-maria-santissima-assunta, name: "Free University \"Maria Santissima Assunta\"", country: IT, url: "https://www.lumsa.it/"}
+  - {id: wide-free-university-institute-carlo-cattaneo, name: "Free University Institute \"Carlo Cattaneo\"", country: IT, url: "https://www.liuc.it/"}
+  - {id: wide-free-university-of-bozen, name: "Free University of Bozen", country: IT, url: "https://www.unibz.it/"}
+  - {id: wide-istituto-universitario-di-studi-superiori, name: "Istituto Universitario di Studi Superiori", country: IT, url: "https://www.iusspavia.it/"}
+  - {id: wide-john-cabot-university, name: "John Cabot University", country: IT, url: "https://www.johncabot.edu/"}
+  - {id: wide-johns-hopkins-university-sais-bologna-center, name: "Johns Hopkins University, SAIS Bologna Center", country: IT, url: "https://www.jhubc.it/"}
+  - {id: wide-pontifica-universita-gregoriana, name: "Pontifica Università Gregoriana", country: IT, url: "https://www.unigre.it/"}
+  - {id: wide-pontificia-universita-lateranense, name: "Pontificia Università Lateranense", country: IT, url: "https://www.pul.it/"}
+  - {id: wide-pontificia-universita-s-tommaso, name: "Pontificia Università S. Tommaso", country: IT, url: "https://www.angelicum.org/"}
+  - {id: wide-pontificia-universita-della-santa-croce, name: "Pontificia Università della Santa Croce", country: IT, url: "https://www.pusc.it/"}
+  - {id: wide-second-university-of-naples, name: "Second University of Naples", country: IT, url: "https://www.unina2.it/"}
+  - {id: wide-third-university-of-rome, name: "Third University of Rome", country: IT, url: "https://www.uniroma3.it/"}
+  - {id: wide-university-institute-of-architecture-venice, name: "University Institute of Architecture Venice", country: IT, url: "https://www.iuav.unive.it/"}
+  - {id: wide-university-institute-of-modern-languages, name: "University Institute of Modern Languages", country: IT, url: "https://www.iulm.it/"}
+  - {id: wide-university-institute-of-naval-studies, name: "University Institute of Naval Studies", country: IT, url: "https://www.uninav.it/"}
+  - {id: wide-university-institute-of-oriental-studies, name: "University Institute of Oriental Studies", country: IT, url: "https://www.iuo.it/"}
+  - {id: wide-university-institute-of-teacher-training-suor-orsola-b, name: "University Institute of Teacher Training \"Suor Orsola Benincasa\"", country: IT, url: "https://www.unisob.na.it/"}
+  - {id: wide-university-of-ancona, name: "University of Ancona", country: IT, url: "https://www.unian.it/"}
+  - {id: wide-university-of-aquila, name: "University of Aquila", country: IT, url: "https://www.univaq.it/"}
+  - {id: wide-university-of-bari, name: "University of Bari", country: IT, url: "https://www.uniba.it/"}
+  - {id: wide-university-of-bergamo, name: "University of Bergamo", country: IT, url: "https://www.unibg.it/"}
+  - {id: wide-university-of-brescia, name: "University of Brescia", country: IT, url: "https://www.unibs.it/"}
+  - {id: wide-university-of-cagliari, name: "University of Cagliari", country: IT, url: "https://www.unica.it/"}
+  - {id: wide-university-of-calabria, name: "University of Calabria", country: IT, url: "https://www.unical.it/"}
+  - {id: wide-university-of-camerino, name: "University of Camerino", country: IT, url: "https://www.unicam.it/"}
+  - {id: wide-university-of-cassino, name: "University of Cassino", country: IT, url: "https://www.unicas.it/"}
+  - {id: wide-university-of-catania, name: "University of Catania", country: IT, url: "https://www.unict.it/"}
+  - {id: wide-university-of-chieti, name: "University of Chieti", country: IT, url: "https://www.unich.it/"}
+  - {id: wide-university-of-ferrara, name: "University of Ferrara", country: IT, url: "https://www.unife.it/"}
+  - {id: wide-university-of-foggia, name: "University of Foggia", country: IT, url: "https://www.unifg.it/"}
+  - {id: wide-university-of-gastronomic-sciences, name: "University of Gastronomic Sciences", country: IT, url: "https://www.unisg.it/"}
+  - {id: wide-university-of-genoa, name: "University of Genoa", country: IT, url: "https://www.unige.it/"}
+  - {id: wide-university-of-insubria, name: "University of Insubria", country: IT, url: "https://www.uninsubria.it/"}
+  - {id: wide-university-of-italian-studies-for-foreigners-of-perugi, name: "University of Italian Studies for Foreigners of Perugia", country: IT, url: "https://www.unistrapg.it/"}
+  - {id: wide-university-of-italian-studies-for-foreigners-of-siena, name: "University of Italian Studies for Foreigners of Siena", country: IT, url: "https://www.unistrasi.it/"}
+  - {id: wide-university-of-lecce, name: "University of Lecce", country: IT, url: "https://www.unile.it/"}
+  - {id: wide-university-of-macerata, name: "University of Macerata", country: IT, url: "https://www.unimc.it/"}
+  - {id: wide-university-of-messina, name: "University of Messina", country: IT, url: "https://www.unime.it/"}
+  - {id: wide-university-of-modena, name: "University of Modena", country: IT, url: "https://www.casa.unimo.it/"}
+  - {id: wide-university-of-molise, name: "University of Molise", country: IT, url: "https://www.unimol.it/"}
+  - {id: wide-university-of-naples-federico-ii, name: "University of Naples Federico II", country: IT, url: "https://www.unina.it/"}
+  - {id: wide-university-of-palermo, name: "University of Palermo", country: IT, url: "https://www.unipa.it/"}
+  - {id: wide-university-of-parma, name: "University of Parma", country: IT, url: "https://www.unipr.it/"}
+  - {id: wide-university-of-pavia, name: "University of Pavia", country: IT, url: "https://www.unipv.it/"}
+  - {id: wide-university-of-perugia, name: "University of Perugia", country: IT, url: "https://www.unipg.it/"}
+  - {id: wide-university-of-reggio-calabria, name: "University of Reggio Calabria", country: IT, url: "https://www.unirc.it/"}
+  - {id: wide-university-of-roma-la-sapienza, name: "University of Roma \"La Sapienza\"", country: IT, url: "https://www.uniroma1.it/"}
+  - {id: wide-university-of-roma-tor-vergata, name: "University of Roma \"Tor Vergata\"", country: IT, url: "https://www.uniroma2.it/"}
+  - {id: wide-university-of-salerno, name: "University of Salerno", country: IT, url: "https://www.unisa.it/"}
+  - {id: wide-university-of-sannio, name: "University of Sannio", country: IT, url: "https://www.unisannio.it/"}
+  - {id: wide-university-of-sassari, name: "University of Sassari", country: IT, url: "https://www.uniss.it/"}
+  - {id: wide-university-of-siena, name: "University of Siena", country: IT, url: "https://www.unisi.it/"}
+  - {id: wide-university-of-teramo, name: "University of Teramo", country: IT, url: "https://www.unite.it/"}
+  - {id: wide-university-of-trieste, name: "University of Trieste", country: IT, url: "https://www.units.it/"}
+  - {id: wide-university-of-udine, name: "University of Udine", country: IT, url: "https://www.uniud.it/"}
+  - {id: wide-university-of-urbino, name: "University of Urbino", country: IT, url: "https://www.uniurb.it/"}
+  - {id: wide-university-of-verona, name: "University of Verona", country: IT, url: "https://www.univr.it/"}
+  - {id: wide-universita-pontificia-salesiana, name: "Università Pontificia Salesiana", country: IT, url: "https://www.unisal.it/"}
+  - {id: wide-universita-degli-studi-magna-grcia-di-catanzaro, name: "Università degli Studi \"Magna Græcia\" di Catanzaro", country: IT, url: "https://web.unicz.it/"}
+  - {id: wide-universita-ecampus, name: "Università eCampus", country: IT, url: "https://www.uniecampus.it/"}
+  - {id: wide-viterbo-state-university, name: "Viterbo State University", country: IT, url: "https://www.unitus.it/"}
+  - {id: wide-yorker-international-university-milano, name: "Yorker International University, Milano", country: IT, url: "https://www.nyuniversity.net/"}
+  - {id: wide-international-university-institute-of-luxembourg, name: "International University Institute of Luxembourg", country: LU, url: "https://www.iuil.lu/"}
+  - {id: wide-university-of-luxemburg, name: "University of Luxemburg", country: LU, url: "https://www.uni.lu/"}
+  - {id: wide-nyenrode-business-university, name: "Nyenrode Business University", country: NL, url: "https://www.nyenrode.nl/"}
+  - {id: wide-open-university-of-the-netherlands, name: "Open University of the Netherlands", country: NL, url: "https://www.ou.nl/"}
+  - {id: wide-university-for-humanistics-uh, name: "University for Humanistics (UH)", country: NL, url: "https://www.uvh.nl/"}
+  - {id: wide-christchurch-polytechnic-institute-of-technology, name: "Christchurch Polytechnic Institute of Technology", country: NZ, url: "https://www.cpit.ac.nz/"}
+  - {id: wide-nelson-marlborough-institute-of-technology, name: "Nelson Marlborough Institute of Technology", country: NZ, url: "https://www.nmit.ac.nz/"}
+  - {id: wide-university-of-waikato, name: "University of Waikato", country: NZ, url: "https://www.waikato.ac.nz/"}
+  - {id: wide-iscte-instituto-universitario-de-lisboa, name: "ISCTE - Instituto Universitário de Lisboa", country: PT, url: "https://www.iscte-iul.pt/"}
+  - {id: wide-universidade-aberta-lisboa, name: "Universidade Aberta Lisboa", country: PT, url: "https://www.univ-ab.pt/"}
+  - {id: wide-universidade-atlantica, name: "Universidade Atlântica", country: PT, url: "https://www.uatla.pt/"}
+  - {id: wide-universidade-autonoma-de-lisboa-luis-de-camoes, name: "Universidade Autónoma de Lisboa Luís de Camoes", country: PT, url: "https://www.universidade-autonoma.pt/"}
+  - {id: wide-universidade-catolica-portuguesa, name: "Universidade Catolica Portuguesa", country: PT, url: "https://www.ucp.pt/"}
+  - {id: wide-universidade-fernando-pessoa, name: "Universidade Fernando Pessoa", country: PT, url: "https://www.ufp.pt/"}
+  - {id: wide-universidade-independente, name: "Universidade Independente", country: PT, url: "https://www.uni.pt/"}
+  - {id: wide-universidade-internacional-lisboa, name: "Universidade Internacional Lisboa", country: PT, url: "https://www.uinternacional.pt/"}
+  - {id: wide-universidade-lusiada, name: "Universidade Lusiada", country: PT, url: "https://www.ulusiada.pt/"}
+  - {id: wide-universidade-lusofona-de-humanidades-e-technologias, name: "Universidade Lusófona de Humanidades e Technologias", country: PT, url: "https://www.ulusofona.pt/"}
+  - {id: wide-universidade-moderna-de-lisboa, name: "Universidade Moderna de Lisboa", country: PT, url: "https://www.umoderna.pt/"}
+  - {id: wide-universidade-nova-de-lisboa, name: "Universidade Nova de Lisboa", country: PT, url: "https://www.unl.pt/"}
+  - {id: wide-universidade-portucalense-infante-d-henrique, name: "Universidade Portucalense Infante D. Henrique", country: PT, url: "https://www.uportu.pt/"}
+  - {id: wide-universidade-tecnica-de-lisboa, name: "Universidade Tecnica de Lisboa", country: PT, url: "https://www.utl.pt/"}
+  - {id: wide-universidade-da-beira-interior, name: "Universidade da Beira Interior", country: PT, url: "https://www.ubi.pt/"}
+  - {id: wide-universidade-da-madeira, name: "Universidade da Madeira", country: PT, url: "https://www.uma.pt/"}
+  - {id: wide-universidade-de-aveiro, name: "Universidade de Aveiro", country: PT, url: "https://www.ua.pt/"}
+  - {id: wide-universidade-de-evora, name: "Universidade de Evora", country: PT, url: "https://www.uevora.pt/"}
+  - {id: wide-universidade-de-lisboa, name: "Universidade de Lisboa", country: PT, url: "https://www.ul.pt/"}
+  - {id: wide-universidade-de-tras-os-montes-e-alto-douro, name: "Universidade de Tras-os-Montes e Alto Douro", country: PT, url: "https://www.utad.pt/"}
+  - {id: wide-universidade-do-algarve, name: "Universidade do Algarve", country: PT, url: "https://www.ualg.pt/"}
+  - {id: wide-universidade-dos-acores, name: "Universidade dos Acores", country: PT, url: "https://www.uac.pt/"}
+  - {id: wide-blekinge-institute-of-technology, name: "Blekinge Institute of Technology", country: SE, url: "https://www.bth.se/"}

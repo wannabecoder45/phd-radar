@@ -1,0 +1,15 @@
+# Swedish and Danish universities and institutes on Varbi: full vacancy feeds (deadline, employer, subject).
+defaults: {category: university, adapter: rss, schedule: six_hourly, status_hint: verified_live, follow_details: true, max_follow: 5}
+sources:
+  - {name: "Aalborg Universitet vacancies (Varbi)", institution: "Aalborg Universitet", country: DK, url: "https://aau.varbi.com/what:rssfeed/"}
+  - {name: "Eindhoven University of Technology vacancies (Varbi)", institution: "Eindhoven University of Technology", country: NL, url: "https://tue.varbi.com/what:rssfeed/"}
+  - {name: "Försvarshögskolan vacancies (Varbi)", institution: "Försvarshögskolan", country: SE, url: "https://fhs.varbi.com/what:rssfeed/"}
+  - {name: "Högskolan i Gävle vacancies (Varbi)", institution: "Högskolan i Gävle", country: SE, url: "https://hogskolanigavle.varbi.com/what:rssfeed/"}
+  - {name: "Högskolan i Halmstad vacancies (Varbi)", institution: "Högskolan i Halmstad", country: SE, url: "https://hh.varbi.com/what:rssfeed/"}
+  - {name: "Högskolan Kristianstad vacancies (Varbi)", institution: "Högskolan Kristianstad", country: SE, url: "https://hkr.varbi.com/what:rssfeed/"}
+  - {name: "Högskolan Väst vacancies (Varbi)", institution: "Högskolan Väst", country: SE, url: "https://hv.varbi.com/what:rssfeed/"}
+  - {name: "Karolinska Institutet (KI) vacancies (Varbi)", institution: "Karolinska Institutet (KI)", country: SE, url: "https://ki.varbi.com/what:rssfeed/"}
+  - {name: "Karolinska Institutet, doctoral positions vacancies (Varbi)", institution: "Karolinska Institutet, doctoral positions", country: SE, url: "https://kidoktorand.varbi.com/what:rssfeed/"}
+  - {name: "Kungl. Konsthögskolan vacancies (Varbi)", institution: "Kungl. Konsthögskolan", country: SE, url: "https://kkh.varbi.com/what:rssfeed/"}
+  - {name: "Radboud Universiteit vacancies (Varbi)", institution: "Radboud Universiteit", country: NL, url: "https://ru.varbi.com/what:rssfeed/"}
+  - {name: "Umeå universitet stipendiemodul vacancies (Varbi)", institution: "Umeå universitet stipendiemodul", country: SE, url: "https://umustipendie.varbi.com/what:rssfeed/"}
