@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-23T04:41:11Z",
+ "generated_at": "2026-12-23T05:21:13Z",
  "summary": {
-  "implemented": 1062,
-  "enabled": 1044,
-  "ok_last_run": 663,
-  "ever_succeeded": 667,
+  "implemented": 1067,
+  "enabled": 1049,
+  "ok_last_run": 668,
+  "ever_succeeded": 672,
   "failed": 296,
   "blocked": 99,
   "untested": 0,
   "disabled": 4,
   "by_status": {
-   "ok": 663,
+   "ok": 668,
    "blocked_known": 14,
    "robots": 14,
    "failed": 296,
@@ -40030,6 +40030,161 @@
      "at": "2026-12-23T04:41:11Z",
      "status": "ok",
      "items": 1
+    }
+   ]
+  },
+  {
+   "id": "disc-universidade-lusofona-do-porto",
+   "name": "Universidade Lusófona do Porto",
+   "category": "institute",
+   "country": "PT",
+   "adapter": "auto_discover",
+   "url": null,
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "institution": "Universidade Lusófona do Porto",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "status": "ok",
+   "last_run": "2026-12-23T05:21:13Z",
+   "last_success": "2026-12-23T05:21:13Z",
+   "last_error_at": null,
+   "consecutive_failures": 0,
+   "error_kind": null,
+   "error": null,
+   "items_last": 1,
+   "relevant_last": 0,
+   "duration_ms": 36539,
+   "discovered_url": "https://www.ulusofona.pt/vagas",
+   "history": [
+    {
+     "at": "2026-12-23T05:21:13Z",
+     "status": "ok",
+     "items": 1
+    }
+   ]
+  },
+  {
+   "id": "disc-university-of-applied-sciences-mainz",
+   "name": "University of Applied Sciences Mainz",
+   "category": "university",
+   "country": "DE",
+   "adapter": "auto_discover",
+   "url": null,
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "institution": "University of Applied Sciences Mainz",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "status": "ok",
+   "last_run": "2026-12-23T05:21:13Z",
+   "last_success": "2026-12-23T05:21:13Z",
+   "last_error_at": null,
+   "consecutive_failures": 0,
+   "error_kind": null,
+   "error": null,
+   "items_last": 0,
+   "relevant_last": 0,
+   "duration_ms": 24700,
+   "discovered_url": "https://www.hs-mainz.de/studium/services/fachbereichsuebergreifend/career-center/uebersicht/",
+   "history": [
+    {
+     "at": "2026-12-23T05:21:13Z",
+     "status": "ok",
+     "items": 0
+    }
+   ]
+  },
+  {
+   "id": "disc-university-of-potsdam",
+   "name": "University of Potsdam",
+   "category": "university",
+   "country": "DE",
+   "adapter": "auto_discover",
+   "url": null,
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "institution": "University of Potsdam",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "status": "ok",
+   "last_run": "2026-12-23T05:21:13Z",
+   "last_success": "2026-12-23T05:21:13Z",
+   "last_error_at": null,
+   "consecutive_failures": 0,
+   "error_kind": null,
+   "error": null,
+   "items_last": 0,
+   "relevant_last": 0,
+   "duration_ms": 15362,
+   "discovered_url": "https://www.uni-potsdam.de/en/verwaltung/division3/stellenausschreibungen",
+   "history": [
+    {
+     "at": "2026-12-23T05:21:13Z",
+     "status": "ok",
+     "items": 0
+    }
+   ]
+  },
+  {
+   "id": "disc-university-of-wuppertal",
+   "name": "University of Wuppertal",
+   "category": "university",
+   "country": "DE",
+   "adapter": "auto_discover",
+   "url": null,
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "institution": "University of Wuppertal",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "status": "ok",
+   "last_run": "2026-12-23T05:21:13Z",
+   "last_success": "2026-12-23T05:21:13Z",
+   "last_error_at": null,
+   "consecutive_failures": 0,
+   "error_kind": null,
+   "error": null,
+   "items_last": 0,
+   "relevant_last": 0,
+   "duration_ms": 30485,
+   "discovered_url": "https://www.uni-wuppertal.de/de/",
+   "history": [
+    {
+     "at": "2026-12-23T05:21:13Z",
+     "status": "ok",
+     "items": 0
+    }
+   ]
+  },
+  {
+   "id": "disc-world-health-organization",
+   "name": "World Health Organization",
+   "category": "institute",
+   "country": "CH",
+   "adapter": "auto_discover",
+   "url": null,
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "institution": "World Health Organization",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "status": "ok",
+   "last_run": "2026-12-23T05:21:13Z",
+   "last_success": "2026-12-23T05:21:13Z",
+   "last_error_at": null,
+   "consecutive_failures": 0,
+   "error_kind": null,
+   "error": null,
+   "items_last": 0,
+   "relevant_last": 0,
+   "duration_ms": 21335,
+   "discovered_url": "https://www.who.int/careers",
+   "history": [
+    {
+     "at": "2026-12-23T05:21:13Z",
+     "status": "ok",
+     "items": 0
     }
    ]
   }

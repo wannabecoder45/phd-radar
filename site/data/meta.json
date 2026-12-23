@@ -1,30 +1,29 @@
 {
- "generated_at": "2026-12-23T04:41:11Z",
- "mode": "deep",
+ "generated_at": "2026-12-23T05:21:13Z",
+ "mode": "refresh",
  "tracking_since": "2026-12-18T01:32:05Z",
- "rules_version": "2026-12-23.2",
+ "rules_version": "2026-12-23.3",
  "pipeline_version": "1.0.0",
  "offline": false,
  "degraded": false,
- "last_success_at": "2026-12-23T04:41:11Z",
- "last_curated_merge_at": "2026-12-23T04:41:11Z",
+ "last_success_at": "2026-12-23T05:21:13Z",
+ "last_curated_merge_at": "2026-12-23T05:21:13Z",
  "refresh_cron": "17 */6 * * *",
  "weekly_cron": "41 3 * * 1",
  "next_refresh_utc": "2026-12-23T06:17:00Z",
  "counts": {
-  "opportunities": 55,
+  "opportunities": 41,
   "by_status": {
-   "open": 55
+   "open": 41
   },
   "by_class": {
    "competitive_full_scholarship": 5,
    "fully_funded_international": 3,
-   "unconfirmed": 40,
-   "salaried": 6,
-   "partial": 1
+   "unconfirmed": 27,
+   "salaried": 6
   },
-  "new_today": 16,
-  "new_week": 55,
+  "new_today": 2,
+  "new_week": 41,
   "verified_manual": 12,
   "grants": 6,
   "grants_recent": 5,
@@ -35,16 +34,16 @@
   "archive": 124
  },
  "sources": {
-  "implemented": 1062,
-  "enabled": 1044,
-  "ok_last_run": 663,
-  "ever_succeeded": 667,
+  "implemented": 1067,
+  "enabled": 1049,
+  "ok_last_run": 668,
+  "ever_succeeded": 672,
   "failed": 296,
   "blocked": 99,
   "untested": 0,
   "disabled": 4,
   "by_status": {
-   "ok": 663,
+   "ok": 668,
    "blocked_known": 14,
    "robots": 14,
    "failed": 296,
@@ -53,12 +52,12 @@
   }
  },
  "registry": {
-  "total": 1062,
-  "enabled": 1044,
+  "total": 1067,
+  "enabled": 1049,
   "by_category": {
-   "university": 885,
+   "university": 888,
    "portal": 68,
-   "institute": 52,
+   "institute": 54,
    "curated": 1,
    "aggregator": 1,
    "grant_db": 2,
@@ -79,7 +78,7 @@
    "openalex": 1,
    "ecb": 1,
    "page_watch": 29,
-   "auto_discover": 877
+   "auto_discover": 882
   },
   "by_status_hint": {
    "verified_globalopp": 82,
@@ -91,16 +90,16 @@
    "verified_web": 24,
    "covered": 4,
    "discovery": 803,
-   "auto_added": 40
+   "auto_added": 45
   },
   "by_country": {
    "GB": 239,
    "DK": 18,
-   "DE": 171,
+   "DE": 174,
    "SE": 36,
    "none": 25,
    "FI": 17,
-   "CH": 38,
+   "CH": 39,
    "NL": 24,
    "NO": 7,
    "EU": 5,
@@ -112,7 +111,7 @@
    "IN": 1,
    "LU": 3,
    "ES": 90,
-   "PT": 30,
+   "PT": 31,
    "EE": 5,
    "CZ": 21,
    "PL": 3,
@@ -133,13 +132,13 @@
   }
  },
  "run": {
-  "attempted": 1043,
-  "ok": 662,
-  "failed": 381,
-  "skipped": 0,
-  "duration_s": 2305.7,
-  "requests": 4147,
-  "cache_hits": 117,
+  "attempted": 5,
+  "ok": 5,
+  "failed": 0,
+  "skipped": 1044,
+  "duration_s": 37.5,
+  "requests": 26,
+  "cache_hits": 0,
   "opportunities_written": true
  }
 }
