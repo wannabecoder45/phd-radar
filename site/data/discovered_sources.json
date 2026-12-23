@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T01:23:40Z",
- "candidates_waiting": 10,
+ "generated_at": "2026-12-23T04:41:11Z",
+ "candidates_waiting": 0,
  "sources": [
   {
    "id": "disc-universidade-de-santiago-de-compostela",
@@ -670,6 +670,86 @@
     "sup-oa-a5049520403"
    ],
    "added_at": "2026-12-23T01:23:40Z"
+  },
+  {
+   "id": "disc-universidade-lusofona-do-porto",
+   "name": "Universidade Lusófona do Porto",
+   "institution": "Universidade Lusófona do Porto",
+   "country": "PT",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5068277015"
+   ],
+   "added_at": "2026-12-23T04:41:11Z"
+  },
+  {
+   "id": "disc-university-of-applied-sciences-mainz",
+   "name": "University of Applied Sciences Mainz",
+   "institution": "University of Applied Sciences Mainz",
+   "country": "DE",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5005311792"
+   ],
+   "added_at": "2026-12-23T04:41:11Z"
+  },
+  {
+   "id": "disc-university-of-potsdam",
+   "name": "University of Potsdam",
+   "institution": "University of Potsdam",
+   "country": "DE",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5072464425"
+   ],
+   "added_at": "2026-12-23T04:41:11Z"
+  },
+  {
+   "id": "disc-university-of-wuppertal",
+   "name": "University of Wuppertal",
+   "institution": "University of Wuppertal",
+   "country": "DE",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5069890392"
+   ],
+   "added_at": "2026-12-23T04:41:11Z"
+  },
+  {
+   "id": "disc-world-health-organization",
+   "name": "World Health Organization",
+   "institution": "World Health Organization",
+   "country": "CH",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5008948760"
+   ],
+   "added_at": "2026-12-23T04:41:11Z"
   }
  ]
 }

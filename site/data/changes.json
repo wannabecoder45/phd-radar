@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:23:40Z",
+ "generated_at": "2026-12-23T04:41:11Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1429,6 +1429,127 @@
    "id": "disc-universidad-de-granada",
    "title": "Universidad de Granada",
    "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "new",
+   "id": "opp-39a37f6567e6",
+   "title": "PhD In AI-Driven Decision Support for Cardiac Surgery"
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "new",
+   "id": "opp-056481ee1299",
+   "title": "Doctoral Training Centre for Industry Collaboration (DTC)"
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "new",
+   "id": "opp-e17a7e06d30b",
+   "title": "Des emplois pour nos étudiants / Jobs étudiants"
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "new",
+   "id": "opp-d214e3fe5f1a",
+   "title": "PhD Home Current PhD-Students Prospective PhD Students Prospective PhD Students Landau About us"
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "new",
+   "id": "opp-642a8c8373b3",
+   "title": "Doctorat Sciences pour l'Ingénieur"
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "new",
+   "id": "opp-bf04fe09e969",
+   "title": "Programa de Doctorado en Sostenibilidad de la Sociedad Digital"
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "new",
+   "id": "opp-ca3dc7d30112",
+   "title": "Bewerbungszeiträume für Master- und PhD-Studiengänge"
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "new",
+   "id": "opp-a433a885ec7f",
+   "title": "Unsere Stipendiat*innen"
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "new",
+   "id": "opp-d31cfbff60e2",
+   "title": "Graduate School at the Faculty of Arts"
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "new",
+   "id": "opp-99015b5bb10b",
+   "title": "Doctoral Training Centres"
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "new",
+   "id": "opp-c4ce05c72bc5",
+   "title": "Candidater en Doctorat"
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "new",
+   "id": "opp-49cbbe020b83",
+   "title": "Research Studentships"
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "new",
+   "id": "opp-6d8a514ed3c7",
+   "title": "Offres de thèses"
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "source_added",
+   "id": "disc-universidade-lusofona-do-porto",
+   "title": "Universidade Lusófona do Porto",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "source_added",
+   "id": "disc-university-of-applied-sciences-mainz",
+   "title": "University of Applied Sciences Mainz",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "source_added",
+   "id": "disc-university-of-potsdam",
+   "title": "University of Potsdam",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "source_added",
+   "id": "disc-university-of-wuppertal",
+   "title": "University of Wuppertal",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "source_added",
+   "id": "disc-world-health-organization",
+   "title": "World Health Organization",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-23T04:41:11Z",
+   "type": "page_changed",
+   "id": "research-in-germany",
+   "title": "Research in Germany (doctoral funding portal)",
+   "summary": "The page changed; new dates: 2026-12-21",
+   "url": "https://www.research-in-germany.org/en/"
   }
  ]
 }

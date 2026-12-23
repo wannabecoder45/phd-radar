@@ -1,7 +1,103 @@
 {
- "generated_at": "2026-12-23T01:23:40Z",
+ "generated_at": "2026-12-23T04:41:11Z",
  "count": 124,
  "items": [
+  {
+   "id": "opp-8e752040e800",
+   "title": "SENSS ESRC Studentships 2027/28 (for an October 2027 start)",
+   "institution": "South and East Network for Social Sciences (SENSS)",
+   "department": null,
+   "country": "GB",
+   "country_name": "United Kingdom",
+   "city": "Cranfield, Essex, Lincoln, London, Norwich",
+   "region_priority": 1,
+   "type": "studentship",
+   "topics": [
+    "open competition in a relevant discipline"
+   ],
+   "relevance": {
+    "score": 5.0,
+    "hits": [
+     {
+      "tier": "tier2",
+      "label": "open competition in a relevant discipline",
+      "where": "title",
+      "points": 5
+     }
+    ]
+   },
+   "description": "SENSS ESRC Studentships 2027/28 (for an October 2027 start) South and East Network for Social Sciences (SENSS) Location: Cranfield, Essex, Lincoln, London, Norwich Salary: £21,805 to £23,805 per annum Date Placed: 01 Oct Closes 11 Jan Save",
+   "funding": {
+    "class": "unconfirmed",
+    "currency": "GBP",
+    "annual_amount": 21805,
+    "amount_basis": "starting figure of a range, from advert",
+    "international_eligible": null,
+    "international_fees_covered": null,
+    "mobility_rule": null,
+    "competitive": false,
+    "evidence": [
+     {
+      "field": "money",
+      "note": "l Sciences (SENSS) Location: Cranfield, Essex, Lincoln, London, Norwich Salary: £21,805 to £23,805 per annum Date Placed: 01 Oct Closes 11 Jan Save £21,805 to £23,805"
+     }
+    ],
+    "monthly_amount": 1817
+   },
+   "requirements": {},
+   "dates": {
+    "academic_deadline": {
+     "local": "2027-01-11T23:59",
+     "tz": "Europe/London",
+     "time_stated": false,
+     "utc": "2027-01-11T23:59:00Z"
+    },
+    "start": null,
+    "start_asap": false,
+    "start_flexible": false,
+    "start_text": null,
+    "earliest_utc": "2027-01-11T23:59:00Z",
+    "close_utc": "2027-01-11T23:59:00Z"
+   },
+   "application": {
+    "vacancy_url": "https://www.jobs.ac.uk/job/DTC580/senss-esrc-studentships-2027-28-for-an-october-2027-start",
+    "apply_url": null,
+    "documents": [],
+    "discovered_url": null
+   },
+   "supervisors": [],
+   "verification": {
+    "method": "automated",
+    "verified_at": null,
+    "sources": [
+     "https://www.jobs.ac.uk/job/DTC580/senss-esrc-studentships-2027-28-for-an-october-2027-start"
+    ],
+    "notes": "The SENSS 2027 round closed on 11 December 2026. The next round is expected in late 2027.",
+    "override": true
+   },
+   "discovered_via": "GlobalOpp Radar: jobs.ac.uk Politics & Government PhDs",
+   "source_ids": [
+    "globalopp-feed",
+    "gor-jobs-ac-uk-politics-government-phds",
+    "gor-jobs-ac-uk-search-doctoral-studentship-social-science",
+    "gor-jobs-ac-uk-search-dtp-studentship",
+    "gor-jobs-ac-uk-search-esrc-studentship",
+    "gor-jobs-ac-uk-search-studentship-communication",
+    "gor-jobs-ac-uk-search-studentship-digital"
+   ],
+   "canonical_url": "https://jobs.ac.uk/job/DTC580/senss-esrc-studentships-2027-28-for-an-october-2027-start",
+   "link_quality": "aggregator",
+   "published": "2026-12-23T00:57:20Z",
+   "own_project": true,
+   "status": "closed",
+   "content_hash": "ce628f761cd50930",
+   "competition_id": "comp-senss-2028",
+   "first_seen": "2026-12-23T04:41:11Z",
+   "last_seen": "2026-12-23T04:41:11Z",
+   "missing_runs": 0,
+   "changes": [],
+   "archived_at": "2026-12-23T04:41:11Z"
+  },
   {
    "id": "opp-e608f462a2f0",
    "title": "PhD Studentship: Politics, International Relations: ESRC Welsh Graduate School for the Social Sciences (WGSSS) Politics, International Relations and Area Studies",
@@ -163,102 +259,6 @@
    "own_project": true,
    "status": "closed",
    "content_hash": "b11b06840503b89c",
-   "competition_id": "comp-senss-2028",
-   "first_seen": "2026-12-23T01:23:40Z",
-   "last_seen": "2026-12-23T01:23:40Z",
-   "missing_runs": 0,
-   "changes": [],
-   "archived_at": "2026-12-23T01:23:40Z"
-  },
-  {
-   "id": "opp-8e752040e800",
-   "title": "SENSS ESRC Studentships 2027/28 (for an October 2027 start)",
-   "institution": "South and East Network for Social Sciences (SENSS)",
-   "department": null,
-   "country": "GB",
-   "country_name": "United Kingdom",
-   "city": "Cranfield, Essex, Lincoln, London, Norwich",
-   "region_priority": 1,
-   "type": "studentship",
-   "topics": [
-    "open competition in a relevant discipline"
-   ],
-   "relevance": {
-    "score": 5.0,
-    "hits": [
-     {
-      "tier": "tier2",
-      "label": "open competition in a relevant discipline",
-      "where": "title",
-      "points": 5
-     }
-    ]
-   },
-   "description": "SENSS ESRC Studentships 2027/28 (for an October 2027 start) South and East Network for Social Sciences (SENSS) Location: Cranfield, Essex, Lincoln, London, Norwich Salary: £21,805 to £23,805 per annum Date Placed: 01 Oct Closes 11 Jan Save",
-   "funding": {
-    "class": "unconfirmed",
-    "currency": "GBP",
-    "annual_amount": 21805,
-    "amount_basis": "starting figure of a range, from advert",
-    "international_eligible": null,
-    "international_fees_covered": null,
-    "mobility_rule": null,
-    "competitive": false,
-    "evidence": [
-     {
-      "field": "money",
-      "note": "l Sciences (SENSS) Location: Cranfield, Essex, Lincoln, London, Norwich Salary: £21,805 to £23,805 per annum Date Placed: 01 Oct Closes 11 Jan Save £21,805 to £23,805"
-     }
-    ],
-    "monthly_amount": 1817
-   },
-   "requirements": {},
-   "dates": {
-    "academic_deadline": {
-     "local": "2027-01-11T23:59",
-     "tz": "Europe/London",
-     "time_stated": false,
-     "utc": "2027-01-11T23:59:00Z"
-    },
-    "start": null,
-    "start_asap": false,
-    "start_flexible": false,
-    "start_text": null,
-    "earliest_utc": "2027-01-11T23:59:00Z",
-    "close_utc": "2027-01-11T23:59:00Z"
-   },
-   "application": {
-    "vacancy_url": "https://www.jobs.ac.uk/job/DTC580/senss-esrc-studentships-2027-28-for-an-october-2027-start",
-    "apply_url": null,
-    "documents": [],
-    "discovered_url": null
-   },
-   "supervisors": [],
-   "verification": {
-    "method": "automated",
-    "verified_at": null,
-    "sources": [
-     "https://www.jobs.ac.uk/job/DTC580/senss-esrc-studentships-2027-28-for-an-october-2027-start"
-    ],
-    "notes": "The SENSS 2027 round closed on 11 December 2026. The next round is expected in late 2027.",
-    "override": true
-   },
-   "discovered_via": "GlobalOpp Radar: jobs.ac.uk Politics & Government PhDs",
-   "source_ids": [
-    "globalopp-feed",
-    "gor-jobs-ac-uk-politics-government-phds",
-    "gor-jobs-ac-uk-search-doctoral-studentship-social-science",
-    "gor-jobs-ac-uk-search-dtp-studentship",
-    "gor-jobs-ac-uk-search-esrc-studentship",
-    "gor-jobs-ac-uk-search-studentship-communication",
-    "gor-jobs-ac-uk-search-studentship-digital"
-   ],
-   "canonical_url": "https://jobs.ac.uk/job/DTC580/senss-esrc-studentships-2027-28-for-an-october-2027-start",
-   "link_quality": "aggregator",
-   "published": "2026-12-23T00:57:20Z",
-   "own_project": true,
-   "status": "closed",
-   "content_hash": "ce628f761cd50930",
    "competition_id": "comp-senss-2028",
    "first_seen": "2026-12-23T01:23:40Z",
    "last_seen": "2026-12-23T01:23:40Z",
