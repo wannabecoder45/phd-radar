@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:13:52Z",
+ "generated_at": "2026-12-24T14:02:02Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1614,6 +1614,18 @@
     "funding/international_fees_covered"
    ],
    "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
+  },
+  {
+   "at": "2026-12-24T14:02:02Z",
+   "type": "new",
+   "id": "opp-9ad80c905d1d",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2026-12-24T14:02:02Z",
+   "type": "new",
+   "id": "opp-a5e8d368faa3",
+   "title": "PhD position in Responsible AI"
   }
  ]
 }
