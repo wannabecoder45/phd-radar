@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:03:37Z",
+ "generated_at": "2026-12-24T06:13:52Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1594,6 +1594,26 @@
    "type": "possibly_closed",
    "id": "opp-4ea95b4428e9",
    "title": "Campbell PhD Studentship in Politics and International Relations"
+  },
+  {
+   "at": "2026-12-24T06:13:52Z",
+   "type": "new",
+   "id": "opp-95c77937817d",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2026-12-24T06:13:52Z",
+   "type": "changed",
+   "id": "opp-383c5addbc68",
+   "title": "PhD position in Responsible AI",
+   "fields": [
+    "funding/class",
+    "funding/annual_amount",
+    "funding/monthly_amount",
+    "funding/international_eligible",
+    "funding/international_fees_covered"
+   ],
+   "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
   }
  ]
 }
