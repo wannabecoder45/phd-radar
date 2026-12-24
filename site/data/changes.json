@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:02:02Z",
+ "generated_at": "2026-12-24T22:59:56Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1623,6 +1623,12 @@
   },
   {
    "at": "2026-12-24T14:02:02Z",
+   "type": "new",
+   "id": "opp-a5e8d368faa3",
+   "title": "PhD position in Responsible AI"
+  },
+  {
+   "at": "2026-12-24T22:59:56Z",
    "type": "new",
    "id": "opp-a5e8d368faa3",
    "title": "PhD position in Responsible AI"

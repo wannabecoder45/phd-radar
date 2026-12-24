@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:02:02Z",
+ "generated_at": "2026-12-24T22:59:56Z",
  "summary": {
   "implemented": 1067,
   "enabled": 1049,
@@ -32,22 +32,17 @@
    "institution": "University of Nottingham",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 22,
    "relevant_last": 0,
-   "duration_ms": 3733,
+   "duration_ms": 3547,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 19
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -90,6 +85,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 22
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 22
     }
@@ -158,22 +158,17 @@
    "institution": "University of Leeds",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 1,
    "relevant_last": 0,
-   "duration_ms": 3185,
+   "duration_ms": 3145,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 1
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -216,6 +211,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 1
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 1
     }
@@ -234,22 +234,17 @@
    "institution": "University of Southampton",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 0,
    "relevant_last": 0,
-   "duration_ms": 3200,
+   "duration_ms": 3171,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 0
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -292,6 +287,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 0
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 0
     }
@@ -1024,22 +1024,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 15,
    "relevant_last": 4,
-   "duration_ms": 13981,
+   "duration_ms": 13615,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 14
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -1082,6 +1077,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 15
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 15
     }
@@ -1100,22 +1100,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 22,
    "relevant_last": 8,
-   "duration_ms": 23211,
+   "duration_ms": 22770,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 22
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -1160,6 +1155,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 22
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 22
     }
    ]
   },
@@ -1176,22 +1176,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
-   "items_last": 10,
+   "items_last": 9,
    "relevant_last": 0,
-   "duration_ms": 3174,
+   "duration_ms": 3146,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 10
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -1236,6 +1231,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 10
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 9
     }
    ]
   },
@@ -1252,22 +1252,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 10,
    "relevant_last": 0,
-   "duration_ms": 10481,
+   "duration_ms": 11047,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 10
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -1310,6 +1305,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 10
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 10
     }
@@ -1353,22 +1353,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 25,
    "relevant_last": 2,
-   "duration_ms": 18053,
+   "duration_ms": 17418,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 25
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -1413,6 +1408,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 25
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 25
     }
    ]
   },
@@ -1429,22 +1429,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 9,
    "relevant_last": 1,
-   "duration_ms": 10277,
+   "duration_ms": 10378,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 10
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -1489,6 +1484,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 9
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 9
     }
    ]
   },
@@ -1505,22 +1505,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 25,
    "relevant_last": 0,
-   "duration_ms": 18542,
+   "duration_ms": 17230,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 25
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -1565,6 +1560,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 25
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 25
     }
    ]
   },
@@ -1581,22 +1581,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 22,
    "relevant_last": 1,
-   "duration_ms": 17427,
+   "duration_ms": 17936,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 19
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -1641,6 +1636,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 22
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 22
     }
    ]
   },
@@ -1657,22 +1657,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 5,
    "relevant_last": 3,
-   "duration_ms": 17424,
+   "duration_ms": 18868,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 5
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -1715,6 +1710,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 5
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 5
     }
@@ -1733,22 +1733,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 25,
    "relevant_last": 0,
-   "duration_ms": 18896,
+   "duration_ms": 18554,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 25
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -1791,6 +1786,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 25
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 25
     }
@@ -1809,22 +1809,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 1,
    "relevant_last": 0,
-   "duration_ms": 17471,
+   "duration_ms": 17408,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 1
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -1867,6 +1862,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 1
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 1
     }
@@ -1885,22 +1885,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 16,
    "relevant_last": 1,
-   "duration_ms": 17691,
+   "duration_ms": 17429,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 15
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -1943,6 +1938,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 16
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 16
     }
@@ -1961,22 +1961,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 25,
    "relevant_last": 0,
-   "duration_ms": 17446,
+   "duration_ms": 17344,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 25
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -2019,6 +2014,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 25
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 25
     }
@@ -2139,22 +2139,17 @@
    "institution": "NordMedia network: vacant positions in media and communication (Nordic countries)",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": "2026-12-23T23:03:37Z",
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 15,
    "relevant_last": 2,
-   "duration_ms": 4991,
+   "duration_ms": 4577,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 16
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -2197,6 +2192,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 15
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 15
     }
@@ -2368,22 +2368,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 7,
    "relevant_last": 6,
-   "duration_ms": 13634,
+   "duration_ms": 13657,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 7
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -2426,6 +2421,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 7
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 7
     }
@@ -2444,22 +2444,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 18,
    "relevant_last": 6,
-   "duration_ms": 18462,
+   "duration_ms": 17790,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 17
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -2502,6 +2497,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 18
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 18
     }
@@ -2520,22 +2520,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 15,
    "relevant_last": 5,
-   "duration_ms": 18196,
+   "duration_ms": 18070,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 15
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -2578,6 +2573,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 15
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 15
     }
@@ -2596,22 +2596,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 25,
    "relevant_last": 1,
-   "duration_ms": 18609,
+   "duration_ms": 18468,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 25
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -2654,6 +2649,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 25
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 25
     }
@@ -2672,22 +2672,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 25,
    "relevant_last": 4,
-   "duration_ms": 17826,
+   "duration_ms": 18161,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 25
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -2732,6 +2727,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 25
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 25
     }
    ]
   },
@@ -2748,22 +2748,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 8,
    "relevant_last": 0,
-   "duration_ms": 15676,
+   "duration_ms": 15402,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 8
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -2808,6 +2803,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 8
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 8
     }
    ]
   },
@@ -2824,22 +2824,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 14,
    "relevant_last": 5,
-   "duration_ms": 17812,
+   "duration_ms": 17168,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 14
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -2882,6 +2877,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 14
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 14
     }
@@ -2900,22 +2900,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 10,
    "relevant_last": 2,
-   "duration_ms": 18115,
+   "duration_ms": 18253,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 8
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -2958,6 +2953,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 10
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 10
     }
@@ -2976,22 +2976,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 25,
    "relevant_last": 4,
-   "duration_ms": 17607,
+   "duration_ms": 17591,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 25
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -3034,6 +3029,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 25
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 25
     }
@@ -3052,22 +3052,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 5,
    "relevant_last": 0,
-   "duration_ms": 17768,
+   "duration_ms": 17718,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 5
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -3112,6 +3107,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 5
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 5
     }
    ]
   },
@@ -3128,22 +3128,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 16,
    "relevant_last": 3,
-   "duration_ms": 17874,
+   "duration_ms": 17637,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 16
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -3188,6 +3183,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 16
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 16
     }
    ]
   },
@@ -3204,22 +3204,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 25,
    "relevant_last": 0,
-   "duration_ms": 18285,
+   "duration_ms": 18798,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 25
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -3262,6 +3257,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 25
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 25
     }
@@ -3280,22 +3280,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 25,
    "relevant_last": 4,
-   "duration_ms": 18040,
+   "duration_ms": 18041,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 25
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -3338,6 +3333,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 25
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 25
     }
@@ -3356,22 +3356,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 2,
    "relevant_last": 1,
-   "duration_ms": 18747,
+   "duration_ms": 18575,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 2
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -3414,6 +3409,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 2
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 2
     }
@@ -3432,22 +3432,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 1,
    "relevant_last": 0,
-   "duration_ms": 17548,
+   "duration_ms": 17945,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 1
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -3490,6 +3485,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 1
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 1
     }
@@ -3508,8 +3508,8 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
@@ -3519,11 +3519,6 @@
    "duration_ms": 18092,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 25
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -3566,6 +3561,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 25
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 25
     }
@@ -3584,22 +3584,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 25,
    "relevant_last": 1,
-   "duration_ms": 17453,
+   "duration_ms": 18301,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 25
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -3642,6 +3637,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 25
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 25
     }
@@ -3660,22 +3660,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 25,
    "relevant_last": 8,
-   "duration_ms": 18551,
+   "duration_ms": 17572,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 25
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -3718,6 +3713,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 25
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 25
     }
@@ -3736,22 +3736,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 11,
    "relevant_last": 3,
-   "duration_ms": 17412,
+   "duration_ms": 17404,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 11
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -3794,6 +3789,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 11
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 11
     }
@@ -3812,22 +3812,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 0,
    "relevant_last": 0,
-   "duration_ms": 17645,
+   "duration_ms": 17797,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 0
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -3870,6 +3865,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 0
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 0
     }
@@ -3888,22 +3888,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 1,
    "relevant_last": 0,
-   "duration_ms": 17890,
+   "duration_ms": 18043,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 1
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -3946,6 +3941,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 1
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 1
     }
@@ -3964,22 +3964,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 1,
    "relevant_last": 0,
-   "duration_ms": 17283,
+   "duration_ms": 18872,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 1
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -4022,6 +4017,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 1
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 1
     }
@@ -4040,22 +4040,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 1,
    "relevant_last": 0,
-   "duration_ms": 17934,
+   "duration_ms": 18141,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 1
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -4098,6 +4093,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 1
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 1
     }
@@ -4116,22 +4116,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 2,
    "relevant_last": 1,
-   "duration_ms": 18392,
+   "duration_ms": 17398,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 2
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -4174,6 +4169,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 2
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 2
     }
@@ -4192,22 +4192,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 6,
    "relevant_last": 0,
-   "duration_ms": 17027,
+   "duration_ms": 17952,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 6
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -4250,6 +4245,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 6
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 6
     }
@@ -4268,22 +4268,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 1,
    "relevant_last": 0,
-   "duration_ms": 17866,
+   "duration_ms": 17362,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 1
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -4326,6 +4321,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 1
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 1
     }
@@ -4344,22 +4344,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 0,
    "relevant_last": 0,
-   "duration_ms": 17954,
+   "duration_ms": 18101,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 0
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -4402,6 +4397,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 0
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 0
     }
@@ -4420,22 +4420,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 0,
    "relevant_last": 0,
-   "duration_ms": 17956,
+   "duration_ms": 17105,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 0
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -4478,6 +4473,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 0
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 0
     }
@@ -4496,22 +4496,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 1,
    "relevant_last": 0,
-   "duration_ms": 18454,
+   "duration_ms": 18740,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 1
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -4554,6 +4549,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 1
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 1
     }
@@ -4572,22 +4572,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 0,
    "relevant_last": 0,
-   "duration_ms": 15872,
+   "duration_ms": 15782,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 0
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -4630,6 +4625,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 0
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 0
     }
@@ -4648,22 +4648,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 1,
    "relevant_last": 0,
-   "duration_ms": 17939,
+   "duration_ms": 19140,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 1
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -4706,6 +4701,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 1
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 1
     }
@@ -4724,22 +4724,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 0,
    "relevant_last": 0,
-   "duration_ms": 17833,
+   "duration_ms": 17217,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 0
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -4782,6 +4777,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 0
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 0
     }
@@ -4800,22 +4800,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 0,
    "relevant_last": 0,
-   "duration_ms": 17988,
+   "duration_ms": 18743,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 0
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -4858,6 +4853,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 0
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 0
     }
@@ -4876,22 +4876,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 0,
    "relevant_last": 0,
-   "duration_ms": 17735,
+   "duration_ms": 17971,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 0
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -4934,6 +4929,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 0
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 0
     }
@@ -4952,22 +4952,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 0,
    "relevant_last": 0,
-   "duration_ms": 18535,
+   "duration_ms": 17816,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 0
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -5010,6 +5005,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 0
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 0
     }
@@ -6476,22 +6476,17 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 80,
    "relevant_last": 80,
-   "duration_ms": 5,
+   "duration_ms": 6,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 80
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -6536,6 +6531,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 80
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 80
     }
    ]
   },
@@ -6552,22 +6552,17 @@
    "institution": null,
    "notes": "Reads the PhD and doctoral fellowship items your other radar already collects from about 400 sources.",
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 39,
    "relevant_last": 23,
-   "duration_ms": 3490,
+   "duration_ms": 3385,
    "discovered_url": null,
    "history": [
-    {
-     "at": "2026-12-18T13:03:31Z",
-     "status": "ok",
-     "items": 64
-    },
     {
      "at": "2026-12-18T22:04:27Z",
      "status": "ok",
@@ -6610,6 +6605,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 39
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 39
     }
@@ -6817,15 +6817,15 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 135,
    "relevant_last": 1,
-   "duration_ms": 21251,
+   "duration_ms": 21398,
    "discovered_url": null,
    "history": [
     {
@@ -6860,6 +6860,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 135
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 135
     }
@@ -6924,15 +6929,15 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 19,
    "relevant_last": 2,
-   "duration_ms": 4934,
+   "duration_ms": 4404,
    "discovered_url": null,
    "history": [
     {
@@ -6967,6 +6972,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 19
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 19
     }
@@ -6985,15 +6995,15 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 10,
    "relevant_last": 0,
-   "duration_ms": 7508,
+   "duration_ms": 7297,
    "discovered_url": null,
    "history": [
     {
@@ -7028,6 +7038,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 10
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 10
     }
@@ -7046,15 +7061,15 @@
    "institution": null,
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 0,
    "relevant_last": 0,
-   "duration_ms": 4286,
+   "duration_ms": 4856,
    "discovered_url": null,
    "history": [
     {
@@ -7089,6 +7104,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 0
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 0
     }
@@ -40904,15 +40924,15 @@
    "institution": "Aalborg Universitet",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 72,
    "relevant_last": 0,
-   "duration_ms": 18267,
+   "duration_ms": 18230,
    "discovered_url": null,
    "history": [
     {
@@ -40939,6 +40959,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 72
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 72
     }
    ]
   },
@@ -40955,15 +40980,15 @@
    "institution": "Eindhoven University of Technology",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
-   "items_last": 78,
+   "items_last": 82,
    "relevant_last": 0,
-   "duration_ms": 18274,
+   "duration_ms": 18243,
    "discovered_url": null,
    "history": [
     {
@@ -40990,6 +41015,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 78
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 82
     }
    ]
   },
@@ -41006,15 +41036,15 @@
    "institution": "Försvarshögskolan",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 15,
    "relevant_last": 0,
-   "duration_ms": 3404,
+   "duration_ms": 3313,
    "discovered_url": null,
    "history": [
     {
@@ -41039,6 +41069,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 15
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 15
     }
@@ -41057,15 +41092,15 @@
    "institution": "Högskolan i Gävle",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 11,
    "relevant_last": 0,
-   "duration_ms": 12279,
+   "duration_ms": 12285,
    "discovered_url": null,
    "history": [
     {
@@ -41090,6 +41125,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 11
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 11
     }
@@ -41108,15 +41148,15 @@
    "institution": "Högskolan i Halmstad",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 9,
    "relevant_last": 0,
-   "duration_ms": 6419,
+   "duration_ms": 6351,
    "discovered_url": null,
    "history": [
     {
@@ -41141,6 +41181,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 9
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 9
     }
@@ -41159,15 +41204,15 @@
    "institution": "Högskolan Kristianstad",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 5,
    "relevant_last": 0,
-   "duration_ms": 3213,
+   "duration_ms": 3173,
    "discovered_url": null,
    "history": [
     {
@@ -41192,6 +41237,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 5
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 5
     }
@@ -41210,15 +41260,15 @@
    "institution": "Högskolan Väst",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 10,
    "relevant_last": 0,
-   "duration_ms": 9277,
+   "duration_ms": 9238,
    "discovered_url": null,
    "history": [
     {
@@ -41245,6 +41295,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 10
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 10
     }
    ]
   },
@@ -41261,15 +41316,15 @@
    "institution": "Karolinska Institutet (KI)",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
-   "items_last": 91,
+   "items_last": 89,
    "relevant_last": 0,
-   "duration_ms": 18281,
+   "duration_ms": 18236,
    "discovered_url": null,
    "history": [
     {
@@ -41296,6 +41351,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 91
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 89
     }
    ]
   },
@@ -41312,15 +41372,15 @@
    "institution": "Karolinska Institutet, doctoral positions",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 19,
    "relevant_last": 0,
-   "duration_ms": 18272,
+   "duration_ms": 18232,
    "discovered_url": null,
    "history": [
     {
@@ -41345,6 +41405,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 19
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 19
     }
@@ -41363,15 +41428,15 @@
    "institution": "Kungl. Konsthögskolan",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 0,
    "relevant_last": 0,
-   "duration_ms": 3226,
+   "duration_ms": 3183,
    "discovered_url": null,
    "history": [
     {
@@ -41398,6 +41463,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 0
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 0
     }
    ]
   },
@@ -41414,15 +41484,15 @@
    "institution": "Radboud Universiteit",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 40,
    "relevant_last": 0,
-   "duration_ms": 18279,
+   "duration_ms": 18238,
    "discovered_url": null,
    "history": [
     {
@@ -41449,6 +41519,11 @@
      "at": "2026-12-24T14:02:02Z",
      "status": "ok",
      "items": 40
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
+     "status": "ok",
+     "items": 40
     }
    ]
   },
@@ -41465,15 +41540,15 @@
    "institution": "Umeå universitet stipendiemodul",
    "notes": null,
    "status": "ok",
-   "last_run": "2026-12-24T14:02:02Z",
-   "last_success": "2026-12-24T14:02:02Z",
+   "last_run": "2026-12-24T22:59:56Z",
+   "last_success": "2026-12-24T22:59:56Z",
    "last_error_at": null,
    "consecutive_failures": 0,
    "error_kind": null,
    "error": null,
    "items_last": 19,
    "relevant_last": 0,
-   "duration_ms": 18275,
+   "duration_ms": 18233,
    "discovered_url": null,
    "history": [
     {
@@ -41498,6 +41573,11 @@
     },
     {
      "at": "2026-12-24T14:02:02Z",
+     "status": "ok",
+     "items": 19
+    },
+    {
+     "at": "2026-12-24T22:59:56Z",
      "status": "ok",
      "items": 19
     }
