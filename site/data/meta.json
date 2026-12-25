@@ -1,30 +1,29 @@
 {
- "generated_at": "2026-12-25T06:11:48Z",
+ "generated_at": "2026-12-25T13:55:53Z",
  "mode": "refresh",
  "tracking_since": "2026-12-18T01:32:05Z",
  "rules_version": "2026-12-23.3",
  "pipeline_version": "1.0.0",
  "offline": false,
  "degraded": false,
- "last_success_at": "2026-12-25T06:11:48Z",
- "last_curated_merge_at": "2026-12-25T06:11:48Z",
+ "last_success_at": "2026-12-25T13:55:53Z",
+ "last_curated_merge_at": "2026-12-25T13:55:53Z",
  "refresh_cron": "17 */6 * * *",
  "weekly_cron": "41 3 * * 1",
- "next_refresh_utc": "2026-12-25T06:17:00Z",
+ "next_refresh_utc": "2026-12-25T18:17:00Z",
  "counts": {
-  "opportunities": 42,
+  "opportunities": 40,
   "by_status": {
-   "open": 40,
-   "possibly_closed": 2
+   "open": 40
   },
   "by_class": {
    "competitive_full_scholarship": 5,
    "fully_funded_international": 3,
-   "unconfirmed": 28,
-   "salaried": 6
+   "unconfirmed": 25,
+   "salaried": 7
   },
   "new_today": 1,
-  "new_week": 17,
+  "new_week": 4,
   "verified_manual": 12,
   "grants": 6,
   "grants_recent": 5,
@@ -32,7 +31,7 @@
   "supervisors": 432,
   "groups": 20,
   "competitions": 18,
-  "archive": 124
+  "archive": 126
  },
  "sources": {
   "implemented": 1067,
@@ -133,13 +132,13 @@
   }
  },
  "run": {
-  "attempted": 450,
-  "ok": 348,
-  "failed": 102,
-  "skipped": 598,
-  "duration_s": 924.0,
-  "requests": 1684,
-  "cache_hits": 52,
+  "attempted": 69,
+  "ok": 69,
+  "failed": 0,
+  "skipped": 979,
+  "duration_s": 182.3,
+  "requests": 135,
+  "cache_hits": 0,
   "opportunities_written": true
  }
 }

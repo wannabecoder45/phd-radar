@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:11:48Z",
+ "generated_at": "2026-12-25T13:55:53Z",
  "candidates_waiting": 0,
  "sources": [
   {
@@ -10,9 +10,9 @@
    "category": "institute",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5062872525",
     "sup-oa-a5008920544",
@@ -69,9 +69,9 @@
    "category": "university",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5076815635",
     "sup-oa-a5064033181",
@@ -106,9 +106,9 @@
    "category": "institute",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5015741173",
     "sup-oa-a5076350859",
@@ -142,9 +142,9 @@
    "category": "university",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5091247451",
     "sup-oa-a5038420132",
@@ -160,9 +160,9 @@
    "category": "university",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5012965551",
     "sup-oa-a5012612308",
@@ -178,9 +178,9 @@
    "category": "institute",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5019950772",
     "sup-oa-a5046588917"
@@ -195,9 +195,9 @@
    "category": "institute",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5083541431",
     "sup-oa-a5053576265"
@@ -246,9 +246,9 @@
    "category": "university",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5135832144",
     "sup-oa-a5026896049"

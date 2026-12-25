@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T06:11:48Z",
- "count": 124,
+ "generated_at": "2026-12-25T13:55:53Z",
+ "count": 126,
  "items": [
   {
    "id": "opp-8e752040e800",
@@ -92,11 +92,191 @@
    "status": "closed",
    "content_hash": "ce628f761cd50930",
    "competition_id": "comp-senss-2028",
-   "first_seen": "2026-12-25T06:11:48Z",
-   "last_seen": "2026-12-25T06:11:48Z",
+   "first_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T13:55:53Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-25T06:11:48Z"
+   "archived_at": "2026-12-25T13:55:53Z"
+  },
+  {
+   "id": "opp-1a3625bac63d",
+   "title": "PhD Studentship - Postgraduate Research Training in Social Sciences (ESRC funded)",
+   "institution": "Royal Holloway, University of London",
+   "department": null,
+   "country": "GB",
+   "country_name": "United Kingdom",
+   "city": null,
+   "region_priority": 1,
+   "type": "studentship",
+   "topics": [
+    "open competition in a relevant discipline"
+   ],
+   "relevance": {
+    "score": 5.0,
+    "hits": [
+     {
+      "tier": "tier2",
+      "label": "open competition in a relevant discipline",
+      "where": "title",
+      "points": 5
+     }
+    ]
+   },
+   "description": "PhD Studentship - Postgraduate Research Training in Social Sciences (ESRC funded) Royal Holloway, University of London Location: London Salary: £21,805 Stipend (£23,805 if London weighting applies) Date Placed: 14 Sep",
+   "funding": {
+    "class": "unconfirmed",
+    "currency": "GBP",
+    "annual_amount": 21805,
+    "amount_basis": "starting figure of a range, from advert",
+    "international_eligible": null,
+    "international_fees_covered": null,
+    "mobility_rule": null,
+    "competitive": false,
+    "evidence": [
+     {
+      "field": "money",
+      "note": "al Sciences (ESRC funded) Royal Holloway, University of London Location: London £21,805 Stipend (£23,805 if London weighting applies) Date Placed: 14 Sep £21,805 Stipe"
+     }
+    ],
+    "monthly_amount": 1817
+   },
+   "requirements": {},
+   "dates": {
+    "start": null,
+    "start_asap": false,
+    "start_flexible": false,
+    "start_text": null,
+    "earliest_utc": null,
+    "close_utc": null
+   },
+   "application": {
+    "vacancy_url": "https://www.jobs.ac.uk/job/DSV209/phd-studentship-postgraduate-research-training-in-social-sciences-esrc-funded",
+    "apply_url": null,
+    "documents": [],
+    "discovered_url": null
+   },
+   "supervisors": [],
+   "verification": {
+    "method": "automated",
+    "verified_at": null,
+    "sources": [
+     "https://www.jobs.ac.uk/job/DSV209/phd-studentship-postgraduate-research-training-in-social-sciences-esrc-funded"
+    ]
+   },
+   "discovered_via": "GlobalOpp Radar: jobs.ac.uk search: ESRC studentship",
+   "source_ids": [
+    "globalopp-feed"
+   ],
+   "canonical_url": "https://jobs.ac.uk/job/DSV209/phd-studentship-postgraduate-research-training-in-social-sciences-esrc-funded",
+   "link_quality": "aggregator",
+   "published": "2026-12-02T17:50:18Z",
+   "own_project": true,
+   "status": "possibly_closed",
+   "content_hash": "8905c131ca68e612",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "changes": [
+    {
+     "at": "2026-12-23T23:03:37Z",
+     "fields": [
+      "status"
+     ],
+     "summary": "No longer listed by its source(s); check the official page"
+    }
+   ],
+   "last_seen": "2026-12-23T01:23:40Z",
+   "missing_runs": 8,
+   "material_change_at": "2026-12-23T23:03:37Z",
+   "archived_at": "2026-12-25T13:55:53Z"
+  },
+  {
+   "id": "opp-4ea95b4428e9",
+   "title": "Campbell PhD Studentship in Politics and International Relations",
+   "institution": "University of Reading",
+   "department": null,
+   "country": "GB",
+   "country_name": "United Kingdom",
+   "city": null,
+   "region_priority": 1,
+   "type": "studentship",
+   "topics": [
+    "open competition in a relevant discipline"
+   ],
+   "relevance": {
+    "score": 5.0,
+    "hits": [
+     {
+      "tier": "tier2",
+      "label": "open competition in a relevant discipline",
+      "where": "title",
+      "points": 5
+     }
+    ]
+   },
+   "description": "Campbell PhD Studentship in Politics and International Relations University of Reading Location: Reading Salary: £21,805 - please see advert Date Placed: 06 Oct",
+   "funding": {
+    "class": "unconfirmed",
+    "currency": "GBP",
+    "annual_amount": 21805,
+    "amount_basis": "from advert",
+    "international_eligible": null,
+    "international_fees_covered": null,
+    "mobility_rule": null,
+    "competitive": false,
+    "evidence": [
+     {
+      "field": "money",
+      "note": "in Politics and International Relations University of Reading Location: Reading £21,805 - please see advert Date Placed: 06 Oct £21,805 Campbell PhD Studentship in Pol"
+     }
+    ],
+    "monthly_amount": 1817
+   },
+   "requirements": {},
+   "dates": {
+    "start": null,
+    "start_asap": false,
+    "start_flexible": false,
+    "start_text": null,
+    "earliest_utc": null,
+    "close_utc": null
+   },
+   "application": {
+    "vacancy_url": "https://www.jobs.ac.uk/job/DTE237/campbell-phd-studentship-in-politics-and-international-relations",
+    "apply_url": null,
+    "documents": [],
+    "discovered_url": null
+   },
+   "supervisors": [],
+   "verification": {
+    "method": "automated",
+    "verified_at": null,
+    "sources": [
+     "https://www.jobs.ac.uk/job/DTE237/campbell-phd-studentship-in-politics-and-international-relations"
+    ]
+   },
+   "discovered_via": "GlobalOpp Radar: jobs.ac.uk Politics & Government PhDs",
+   "source_ids": [
+    "globalopp-feed"
+   ],
+   "canonical_url": "https://jobs.ac.uk/job/DTE237/campbell-phd-studentship-in-politics-and-international-relations",
+   "link_quality": "aggregator",
+   "published": "2026-12-02T15:42:21Z",
+   "own_project": true,
+   "status": "possibly_closed",
+   "content_hash": "8905c131ca68e612",
+   "first_seen": "2026-12-18T01:32:05Z",
+   "changes": [
+    {
+     "at": "2026-12-23T23:03:37Z",
+     "fields": [
+      "status"
+     ],
+     "summary": "No longer listed by its source(s); check the official page"
+    }
+   ],
+   "last_seen": "2026-12-23T01:23:40Z",
+   "missing_runs": 8,
+   "material_change_at": "2026-12-23T23:03:37Z",
+   "archived_at": "2026-12-25T13:55:53Z"
   },
   {
    "id": "opp-e608f462a2f0",
