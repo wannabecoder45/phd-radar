@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:55:53Z",
+ "generated_at": "2026-12-25T22:59:35Z",
  "count": 40,
  "items": [
   {
@@ -115,7 +115,7 @@
    "also_listed_at": [
     "https://jobs.ac.uk/job/DTD355/phd-scholarships-in-economics-history-law-and-political-and-social-sciences"
    ],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -260,7 +260,7 @@
    "content_hash": "b29d4b7f8497d7ce",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -324,7 +324,7 @@
    "content_hash": "667b4d0428172396",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -459,7 +459,7 @@
    "content_hash": "0af75e24c0e44aaa",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -573,7 +573,7 @@
    "content_hash": "ac247f02943972c1",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -721,7 +721,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -879,7 +879,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -960,7 +960,7 @@
    "content_hash": "5624031ace46381a",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -1037,7 +1037,7 @@
    "content_hash": "e39e33c4d4686479",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -1155,7 +1155,7 @@
    ],
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -1284,7 +1284,7 @@
    "published": "2026-12-10T21:48:20Z",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -1415,7 +1415,7 @@
    "content_hash": "093332e56ca3df38",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -1495,8 +1495,6 @@
    "status": "open",
    "content_hash": "4b9e9d953076cfea",
    "first_seen": "2026-12-25T13:55:53Z",
-   "last_seen": "2026-12-25T13:55:53Z",
-   "missing_runs": 0,
    "changes": [
     {
      "at": "2026-12-23T00:59:55Z",
@@ -1506,11 +1504,13 @@
      "summary": "Changed: application deadline"
     }
    ],
+   "material_change_at": "2026-12-23T00:59:55Z",
    "also_listed_at": [
     "https://arbetsformedlingen.se/platsbanken/annonser/31798148",
     "https://lu.varbi.com/en/what:job/jobID:995305"
    ],
-   "material_change_at": "2026-12-23T00:59:55Z"
+   "last_seen": "2026-12-25T22:59:35Z",
+   "missing_runs": 0
   },
   {
    "id": "opp-20ed194081a2",
@@ -1675,7 +1675,7 @@
    "content_hash": "02d35fc5ca7461fc",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -1761,7 +1761,7 @@
    "content_hash": "40be829e0f5481c7",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -1847,7 +1847,7 @@
    "content_hash": "cc3fd6d510b0a27f",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -1927,7 +1927,7 @@
    "content_hash": "f6f0792b05e2a089",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -2014,7 +2014,7 @@
    "content_hash": "660ddd81e187dc2e",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -2156,7 +2156,7 @@
    "also_listed_at": [
     "https://academictransfer.com/en/jobs/366105/phd-position-in-responsible-ai"
    ],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -2740,7 +2740,7 @@
    "also_listed_at": [
     "https://jobbnorge.no/en/available-jobs/job/306662"
    ],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -2923,7 +2923,7 @@
    "content_hash": "80e50b5323bd770c",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -3102,7 +3102,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -3206,7 +3206,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -3296,7 +3296,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -3396,7 +3396,7 @@
     }
    ],
    "material_change_at": "2026-12-23T01:23:40Z",
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -3491,7 +3491,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -3588,7 +3588,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -3675,7 +3675,7 @@
    "content_hash": "d8ac6bd07715067e",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -3762,7 +3762,7 @@
    "content_hash": "c9d9a48b0c90e119",
    "first_seen": "2026-12-23T13:55:19Z",
    "changes": [],
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -3856,7 +3856,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -3948,7 +3948,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -4016,7 +4016,7 @@
      "https://www.jobs.ac.uk/job/DTJ463/phd-studentships-in-arts-humanities-and-social-sciences"
     ]
    },
-   "discovered_via": "GlobalOpp Radar: jobs.ac.uk search: AHRC doctoral landscape award",
+   "discovered_via": "GlobalOpp Radar: jobs.ac.uk search: doctoral studentship social science",
    "source_ids": [
     "globalopp-feed",
     "gor-jobs-ac-uk-search-ahrc-doctoral-landscape-award",
@@ -4042,7 +4042,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   },
   {
@@ -4136,7 +4136,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-25T13:55:53Z",
+   "last_seen": "2026-12-25T22:59:35Z",
    "missing_runs": 0
   }
  ]
