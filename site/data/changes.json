@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:59:56Z",
+ "generated_at": "2026-12-25T06:11:48Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1632,6 +1632,12 @@
    "type": "new",
    "id": "opp-a5e8d368faa3",
    "title": "PhD position in Responsible AI"
+  },
+  {
+   "at": "2026-12-25T06:11:48Z",
+   "type": "new",
+   "id": "opp-95c77937817d",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
   }
  ]
 }

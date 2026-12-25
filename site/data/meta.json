@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-24T22:59:56Z",
+ "generated_at": "2026-12-25T06:11:48Z",
  "mode": "refresh",
  "tracking_since": "2026-12-18T01:32:05Z",
  "rules_version": "2026-12-23.3",
  "pipeline_version": "1.0.0",
  "offline": false,
  "degraded": false,
- "last_success_at": "2026-12-24T22:59:56Z",
- "last_curated_merge_at": "2026-12-24T22:59:56Z",
+ "last_success_at": "2026-12-25T06:11:48Z",
+ "last_curated_merge_at": "2026-12-25T06:11:48Z",
  "refresh_cron": "17 */6 * * *",
  "weekly_cron": "41 3 * * 1",
- "next_refresh_utc": "2026-12-25T00:17:00Z",
+ "next_refresh_utc": "2026-12-25T06:17:00Z",
  "counts": {
   "opportunities": 42,
   "by_status": {
@@ -24,7 +24,7 @@
    "salaried": 6
   },
   "new_today": 1,
-  "new_week": 42,
+  "new_week": 17,
   "verified_manual": 12,
   "grants": 6,
   "grants_recent": 5,
@@ -37,17 +37,17 @@
  "sources": {
   "implemented": 1067,
   "enabled": 1049,
-  "ok_last_run": 666,
+  "ok_last_run": 667,
   "ever_succeeded": 673,
-  "failed": 298,
+  "failed": 297,
   "blocked": 99,
   "untested": 0,
   "disabled": 4,
   "by_status": {
-   "ok": 666,
+   "ok": 667,
    "blocked_known": 14,
    "robots": 14,
-   "failed": 298,
+   "failed": 297,
    "blocked": 71,
    "disabled": 4
   }
@@ -133,13 +133,13 @@
   }
  },
  "run": {
-  "attempted": 69,
-  "ok": 69,
-  "failed": 0,
-  "skipped": 979,
-  "duration_s": 181.9,
-  "requests": 135,
-  "cache_hits": 0,
+  "attempted": 450,
+  "ok": 348,
+  "failed": 102,
+  "skipped": 598,
+  "duration_s": 924.0,
+  "requests": 1684,
+  "cache_hits": 52,
   "opportunities_written": true
  }
 }
