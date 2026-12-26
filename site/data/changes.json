@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:59:35Z",
+ "generated_at": "2026-12-26T06:00:19Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1658,6 +1658,54 @@
     "funding/international_fees_covered"
    ],
    "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
+  },
+  {
+   "at": "2026-12-26T06:00:19Z",
+   "type": "new",
+   "id": "opp-95c77937817d",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2026-12-26T06:00:19Z",
+   "type": "new",
+   "id": "opp-5a8c1a5c4824",
+   "title": "Open positions (2x PhD) on the formation, projection, and reception of strategic narratives in Europe"
+  },
+  {
+   "at": "2026-12-26T06:00:19Z",
+   "type": "new",
+   "id": "opp-4115807d5d02",
+   "title": "12 Predoctoral Contracts in ICT & Social Impact"
+  },
+  {
+   "at": "2026-12-26T06:00:19Z",
+   "type": "new",
+   "id": "opp-ca5e92a92b5b",
+   "title": "PhD fellowship with the title PAY4PLAY: Entrepreneurial Organizing in the Platform Society (5+3)"
+  },
+  {
+   "at": "2026-12-26T06:00:19Z",
+   "type": "new",
+   "id": "opp-bb4cdc82c4c8",
+   "title": "Research Associate/PhD Student (m/f/d)"
+  },
+  {
+   "at": "2026-12-26T06:00:19Z",
+   "type": "new",
+   "id": "opp-842e5cc444aa",
+   "title": "Resident Academic Post in Mass Communication"
+  },
+  {
+   "at": "2026-12-26T06:00:19Z",
+   "type": "new",
+   "id": "opp-bbe337c5e920",
+   "title": "Stipendiat i samfunnsvitenskap - Nye audiovisuelle offentligheter"
+  },
+  {
+   "at": "2026-12-26T06:00:19Z",
+   "type": "new",
+   "id": "opp-a5e8d368faa3",
+   "title": "PhD position in Responsible AI"
   }
  ]
 }

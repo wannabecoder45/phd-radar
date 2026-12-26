@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T22:59:35Z",
- "count": 126,
+ "generated_at": "2026-12-26T06:00:19Z",
+ "count": 128,
  "items": [
   {
    "id": "opp-8e752040e800",
@@ -92,11 +92,227 @@
    "status": "closed",
    "content_hash": "ce628f761cd50930",
    "competition_id": "comp-senss-2028",
-   "first_seen": "2026-12-25T22:59:35Z",
-   "last_seen": "2026-12-25T22:59:35Z",
+   "first_seen": "2026-12-26T06:00:19Z",
+   "last_seen": "2026-12-26T06:00:19Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-25T22:59:35Z"
+   "archived_at": "2026-12-26T06:00:19Z"
+  },
+  {
+   "id": "opp-a8c7e7c484fd",
+   "title": "CSN Junior (and baby) Scholars work-in-progress Session",
+   "institution": null,
+   "department": null,
+   "country": null,
+   "country_name": null,
+   "city": null,
+   "region_priority": 3,
+   "type": "studentship",
+   "topics": [
+    "platform governance",
+    "social media analytics"
+   ],
+   "relevance": {
+    "score": 7.5,
+    "hits": [
+     {
+      "tier": "tier1",
+      "label": "platform governance",
+      "where": "text",
+      "points": 5
+     },
+     {
+      "tier": "tier2",
+      "label": "social media analytics",
+      "where": "text",
+      "points": 2.5
+     }
+    ]
+   },
+   "description": "December 11, 2026 Deadline: November 23, 2026 On December 11, 2026, we're hosting our first ONLINE Junior (and baby) Scholars Work-in-Progress Session, inviting doctoral researchers and early-career scholars to discuss research that's still taking shape. Each participant will have 5 minutes to introduce their work and explain what they'd like help thinking through, followed by 20-25 minutes of generous, constructive group discussion with CCSN members across career stages. We'll share the event schedule and timing as we get closer to the date. Expression of interest deadline: November 23, 2026, to [email in the advert], including: - your name and affiliation - a brief project description (+ its current stage), and - one or two questions on which you'd particularly appreciate feedback. THE CCSN BLOG Our blog has two new pieces by truly brilliant scholars exploring VERY different corners of creator and platform studies: “From Co-option to Care: Reimagining Justice Through Platforms” by Nora Suren. Drawing on the Platforms, Algorithms, and Social Justice workshop at MIT, Nora explores what justice means for creators navigating platform power, from corporate co-option and cultural misrecognition to censorship, algorithmic suppression, and struggles for visibility. Read Nora's piece - https://www.ccsn.site/from-co-option-to-care-reimagining-justice-through-platform…",
+   "funding": {
+    "class": "unconfirmed",
+    "currency": null,
+    "annual_amount": null,
+    "amount_basis": null,
+    "international_eligible": null,
+    "international_fees_covered": null,
+    "mobility_rule": null,
+    "competitive": false,
+    "evidence": []
+   },
+   "requirements": {},
+   "dates": {
+    "internal_deadline": {
+     "local": "2026-11-23T23:59",
+     "tz": "Europe/London",
+     "time_stated": false,
+     "evidence": "with CCSN members across career stages. We'll share the event schedule and timing as we get closer to the date. Expression of interest deadline: November 23, 2026, to [email in the advert], including: - your name and affiliation - a brief pr…",
+     "utc": "2026-11-23T23:59:00Z"
+    },
+    "academic_deadline": {
+     "local": "2026-11-23T23:59",
+     "tz": "Europe/London",
+     "time_stated": false,
+     "evidence": "December 11, 2026 Deadline: November 23, 2026 On December 11, 2026, we're hosting our first ONLINE Junior (and baby) Scholars Work-in-Progress Session, inviting doctoral researchers and early-career scholars",
+     "utc": "2026-11-23T23:59:00Z"
+    },
+    "start": null,
+    "start_asap": false,
+    "start_flexible": false,
+    "start_text": null,
+    "earliest_utc": "2026-11-23T23:59:00Z",
+    "close_utc": "2026-11-23T23:59:00Z"
+   },
+   "application": {
+    "vacancy_url": "https://ecrea.wildapricot.org/page-18206/13756884",
+    "apply_url": null,
+    "documents": [],
+    "discovered_url": null
+   },
+   "supervisors": [],
+   "verification": {
+    "method": "automated",
+    "verified_at": null,
+    "sources": [
+     "https://ecrea.wildapricot.org/page-18206/13756884"
+    ]
+   },
+   "discovered_via": "ECREA: PhD and research positions in communication (RSS)",
+   "source_ids": [
+    "gor-ecrea-phd-and-research-positions-in-communication-rss"
+   ],
+   "canonical_url": "https://ecrea.wildapricot.org/page-18206/13756884",
+   "link_quality": "association",
+   "published": "Thu, 22 Oct 2026 11:44:59 GMT",
+   "own_project": false,
+   "status": "expired",
+   "content_hash": "595a5713e886e948",
+   "first_seen": "2026-12-26T06:00:19Z",
+   "last_seen": "2026-12-26T06:00:19Z",
+   "missing_runs": 0,
+   "changes": [],
+   "archived_at": "2026-12-26T06:00:19Z"
+  },
+  {
+   "id": "opp-864627ed8084",
+   "title": "Senior research and teaching assistant (maître-assistant-e) in communication and media studies and strategic communication (80%, 5 years)",
+   "institution": null,
+   "department": null,
+   "country": null,
+   "country_name": null,
+   "city": null,
+   "region_priority": 3,
+   "type": "salaried",
+   "topics": [
+    "communication and media",
+    "journalism and news",
+    "political communication"
+   ],
+   "relevance": {
+    "score": 14.0,
+    "hits": [
+     {
+      "tier": "tier1",
+      "label": "journalism and news",
+      "where": "text",
+      "points": 5
+     },
+     {
+      "tier": "tier1",
+      "label": "political communication",
+      "where": "text",
+      "points": 5
+     },
+     {
+      "tier": "tier2",
+      "label": "communication and media",
+      "where": "title",
+      "points": 4
+     }
+    ]
+   },
+   "description": "University of Fribourg, Switzerland The Department of Communication and Media Research (DCM) at the University of Fribourg invites applications for a five-year fixed-term position (80%) as Senior Research and Teaching Assistant (Maître-assistant-e ; Postdoc) in Communication and Media Studies and/or Strategic Communication. The successful candidate will join an interdisciplinary research environment connecting communication and media studies, economics, and strategic organizational communication. MAIN RESPONSIBILITIES Teach four hours per week during the teaching semester, primarily in the French-language Bachelor's programme in Communication Studies and, if required, the Master's programme in Business Communication. Supervise Bachelor's and Master's theses and seminar papers. Develop high-quality research projects, publish research findings, and pursue external research funding. CANDIDATE PROFILE Applicants should hold an excellent PhD in communication or a closely related social science discipline, with a clear research focus on communication phenomena, media and/or strategic organizational communication. Relevant research areas include journalism, media uses and effects, political communication, and strategic organizational communication. Interdisciplinary profiles are welcome. Applicants should demonstrate strong expertise in empirical social science research methods. Both…",
+   "funding": {
+    "class": "salaried",
+    "currency": null,
+    "annual_amount": null,
+    "amount_basis": null,
+    "international_eligible": true,
+    "international_fees_covered": true,
+    "mobility_rule": null,
+    "competitive": false,
+    "evidence": []
+   },
+   "requirements": {
+    "evidence": [
+     {
+      "field": "masters_required",
+      "note": "French-language Bachelor's programme in Communication Studies and, if required, the Master's programme in Business Communication. Supervise Bachelor's and Master's theses and seminar papers. Develop high-quality research projects, publish research findings,"
+     }
+    ],
+    "masters_required": true,
+    "english": {
+     "text": "English language requirement stated",
+     "test_required": null
+    },
+    "other_languages": [
+     {
+      "language": "French",
+      "level": "required",
+      "text": "basic knowledge of quantitative methods is expected for teaching purposes. Excellent command of French and very good command of English are required. Knowledge of German and international research experience are additional assets. POSITION DETAILS Employment:…"
+     },
+     {
+      "language": "German",
+      "level": "required",
+      "text": "purposes. Excellent command of French and very good command of English are required. Knowledge of German and international research experience are additional assets. POSITION DETAILS Employment: 80%, five-year fixed-term contract Location: Fribourg, Switzerla…"
+     }
+    ]
+   },
+   "dates": {
+    "academic_deadline": {
+     "local": "2026-11-15T23:59",
+     "tz": "Europe/London",
+     "time_stated": false,
+     "evidence": "Employment: 80%, five-year fixed-term contract Location: Fribourg, Switzerland Starting date: 1 January 2027 or by agreement Application deadline: 15 November 2026 APPLICATION DOCUMENTS Applicants should submit a motivation letter outlining their research int…",
+     "utc": "2026-11-15T23:59:00Z"
+    },
+    "start": "2027-01-01",
+    "start_asap": false,
+    "start_flexible": true,
+    "start_text": "DETAILS Employment: 80%, five-year fixed-term contract Location: Fribourg, Switzerland Starting date: 1 January 2027 or by agreement Application deadline: 15 November 2026 APPLICATION DOCUMENTS Applicants should submit a motivation letter outlining their rese…",
+    "earliest_utc": "2026-11-15T23:59:00Z",
+    "close_utc": "2026-11-15T23:59:00Z"
+   },
+   "application": {
+    "vacancy_url": "https://ecrea.wildapricot.org/page-18206/13756842",
+    "apply_url": null,
+    "documents": [],
+    "discovered_url": null
+   },
+   "supervisors": [],
+   "verification": {
+    "method": "automated",
+    "verified_at": null,
+    "sources": [
+     "https://ecrea.wildapricot.org/page-18206/13756842"
+    ]
+   },
+   "discovered_via": "ECREA: PhD and research positions in communication (RSS)",
+   "source_ids": [
+    "gor-ecrea-phd-and-research-positions-in-communication-rss"
+   ],
+   "canonical_url": "https://ecrea.wildapricot.org/page-18206/13756842",
+   "link_quality": "association",
+   "published": "Thu, 22 Oct 2026 11:06:04 GMT",
+   "own_project": false,
+   "status": "expired",
+   "content_hash": "2682239dc02ea833",
+   "first_seen": "2026-12-26T06:00:19Z",
+   "last_seen": "2026-12-26T06:00:19Z",
+   "missing_runs": 0,
+   "changes": [],
+   "archived_at": "2026-12-26T06:00:19Z"
   },
   {
    "id": "opp-1a3625bac63d",
