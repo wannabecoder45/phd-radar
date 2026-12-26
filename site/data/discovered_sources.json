@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:00:19Z",
+ "generated_at": "2026-12-26T13:14:53Z",
  "candidates_waiting": 0,
  "sources": [
   {
@@ -295,9 +295,9 @@
    "category": "institute",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5106876292"
    ],
@@ -343,9 +343,9 @@
    "category": "institute",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5049289161"
    ],
@@ -359,9 +359,9 @@
    "category": "institute",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5054303204"
    ],
