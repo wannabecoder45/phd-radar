@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-26T13:14:53Z",
+ "generated_at": "2026-12-26T21:56:18Z",
  "mode": "refresh",
  "tracking_since": "2026-12-18T01:32:05Z",
  "rules_version": "2026-12-23.3",
  "pipeline_version": "1.0.0",
  "offline": false,
  "degraded": false,
- "last_success_at": "2026-12-26T13:14:53Z",
- "last_curated_merge_at": "2026-12-26T13:14:53Z",
+ "last_success_at": "2026-12-26T21:56:18Z",
+ "last_curated_merge_at": "2026-12-26T21:56:18Z",
  "refresh_cron": "17 */6 * * *",
  "weekly_cron": "41 3 * * 1",
- "next_refresh_utc": "2026-12-26T18:17:00Z",
+ "next_refresh_utc": "2026-12-27T00:17:00Z",
  "counts": {
   "opportunities": 43,
   "by_status": {
@@ -35,25 +35,25 @@
  },
  "sources": {
   "implemented": 1067,
-  "enabled": 1041,
-  "ok_last_run": 652,
+  "enabled": 1038,
+  "ok_last_run": 653,
   "ever_succeeded": 675,
-  "failed": 298,
-  "blocked": 105,
+  "failed": 296,
+  "blocked": 103,
   "untested": 0,
-  "disabled": 12,
+  "disabled": 15,
   "by_status": {
-   "ok": 652,
+   "ok": 653,
    "blocked_known": 14,
    "robots": 15,
-   "blocked": 76,
-   "failed": 298,
-   "disabled": 12
+   "blocked": 74,
+   "failed": 296,
+   "disabled": 15
   }
  },
  "registry": {
   "total": 1067,
-  "enabled": 1041,
+  "enabled": 1038,
   "by_category": {
    "university": 888,
    "portal": 68,
@@ -90,8 +90,8 @@
    "verified_web": 24,
    "covered": 4,
    "discovery": 803,
-   "auto_disabled": 8,
-   "auto_added": 37
+   "auto_disabled": 11,
+   "auto_added": 34
   },
   "by_country": {
    "GB": 239,
@@ -134,10 +134,10 @@
  },
  "run": {
   "attempted": 69,
-  "ok": 68,
-  "failed": 1,
-  "skipped": 971,
-  "duration_s": 180.9,
+  "ok": 69,
+  "failed": 0,
+  "skipped": 968,
+  "duration_s": 181.2,
   "requests": 135,
   "cache_hits": 0,
   "opportunities_written": true
