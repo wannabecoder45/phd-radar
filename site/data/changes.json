@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:56:18Z",
+ "generated_at": "2026-12-27T05:52:11Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1712,6 +1712,30 @@
    "type": "new",
    "id": "opp-9ad80c905d1d",
    "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2026-12-27T05:52:11Z",
+   "type": "new",
+   "id": "opp-95c77937817d",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2026-12-27T05:52:11Z",
+   "type": "new",
+   "id": "opp-b699d1bd6acf",
+   "title": "PhD fellowship with the title PAY4PLAY: Entrepreneurial Organizing in the Platform Society (5+3)"
+  },
+  {
+   "at": "2026-12-27T05:52:11Z",
+   "type": "new",
+   "id": "opp-f5e12ef13f8f",
+   "title": "Research Associate/PhD Student (m/f/d)"
+  },
+  {
+   "at": "2026-12-27T05:52:11Z",
+   "type": "new",
+   "id": "opp-a5e8d368faa3",
+   "title": "PhD position in Responsible AI"
   }
  ]
 }

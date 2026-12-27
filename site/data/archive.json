@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:56:18Z",
+ "generated_at": "2026-12-27T05:52:11Z",
  "count": 128,
  "items": [
   {
@@ -92,11 +92,11 @@
    "status": "closed",
    "content_hash": "ce628f761cd50930",
    "competition_id": "comp-senss-2028",
-   "first_seen": "2026-12-26T21:56:18Z",
-   "last_seen": "2026-12-26T21:56:18Z",
+   "first_seen": "2026-12-27T05:52:11Z",
+   "last_seen": "2026-12-27T05:52:11Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-26T21:56:18Z"
+   "archived_at": "2026-12-27T05:52:11Z"
   },
   {
    "id": "opp-a8c7e7c484fd",
