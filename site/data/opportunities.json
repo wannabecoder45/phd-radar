@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:46:22Z",
+ "generated_at": "2026-12-28T12:24:11Z",
  "count": 44,
  "items": [
   {
@@ -115,7 +115,7 @@
    "also_listed_at": [
     "https://jobs.ac.uk/job/DTD355/phd-scholarships-in-economics-history-law-and-political-and-social-sciences"
    ],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -260,7 +260,7 @@
    "content_hash": "b29d4b7f8497d7ce",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -324,7 +324,7 @@
    "content_hash": "667b4d0428172396",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -459,7 +459,7 @@
    "content_hash": "0af75e24c0e44aaa",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -573,7 +573,7 @@
    "content_hash": "ac247f02943972c1",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -721,7 +721,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -879,7 +879,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -960,7 +960,7 @@
    "content_hash": "5624031ace46381a",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -1037,7 +1037,7 @@
    "content_hash": "e39e33c4d4686479",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -1156,7 +1156,7 @@
    ],
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -1285,7 +1285,7 @@
    "published": "2026-12-10T21:48:20Z",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -1416,7 +1416,7 @@
    "content_hash": "093332e56ca3df38",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -1494,13 +1494,11 @@
    "published": "Tue, 01 Dec 2026 00:00:00 +0100",
    "own_project": false,
    "status": "open",
-   "content_hash": "0ca31ff337fcd4e0",
+   "content_hash": "4b9e9d953076cfea",
    "also_listed_at": [
     "https://arbetsformedlingen.se/platsbanken/annonser/31798148"
    ],
    "first_seen": "2026-12-28T06:46:22Z",
-   "last_seen": "2026-12-28T06:46:22Z",
-   "missing_runs": 0,
    "changes": [
     {
      "at": "2026-12-23T00:59:55Z",
@@ -1510,7 +1508,9 @@
      "summary": "Changed: application deadline"
     }
    ],
-   "material_change_at": "2026-12-23T00:59:55Z"
+   "material_change_at": "2026-12-23T00:59:55Z",
+   "last_seen": "2026-12-28T12:24:11Z",
+   "missing_runs": 0
   },
   {
    "id": "opp-20ed194081a2",
@@ -1589,7 +1589,7 @@
    "content_hash": "c4ca803d667867cb",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -1622,8 +1622,8 @@
     "currency": "EUR",
     "annual_amount": 24324,
     "amount_basis": "starting figure of a range, from advert",
-    "international_eligible": true,
-    "international_fees_covered": true,
+    "international_eligible": null,
+    "international_fees_covered": null,
     "mobility_rule": null,
     "competitive": false,
     "evidence": [
@@ -1665,10 +1665,13 @@
    ],
    "canonical_url": "https://werkenbij.rug.nl/vacature/phd-position-in-responsible-ai-2649?lang=en",
    "link_quality": "official",
-   "published": "2026-12-28T01:59:41Z",
+   "published": "2026-12-28T12:06:04Z",
    "own_project": false,
    "status": "open",
-   "content_hash": "7a9d2370780725c5",
+   "content_hash": "e857809ac11e0691",
+   "also_listed_at": [
+    "https://academictransfer.com/en/jobs/366105/phd-position-in-responsible-ai"
+   ],
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [
     {
@@ -1734,13 +1737,18 @@
       "funding/monthly_amount"
      ],
      "summary": "Changed: funding type, funding amount"
+    },
+    {
+     "at": "2026-12-28T12:24:11Z",
+     "fields": [
+      "funding/international_eligible",
+      "funding/international_fees_covered"
+     ],
+     "summary": "Changed: international eligibility, international fee cover"
     }
    ],
-   "material_change_at": "2026-12-28T06:46:22Z",
-   "also_listed_at": [
-    "https://academictransfer.com/en/jobs/366105/phd-position-in-responsible-ai"
-   ],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "material_change_at": "2026-12-28T12:24:11Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -1826,7 +1834,7 @@
    "content_hash": "02d35fc5ca7461fc",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -1912,7 +1920,7 @@
    "content_hash": "40be829e0f5481c7",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -1998,7 +2006,7 @@
    "content_hash": "cc3fd6d510b0a27f",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -2078,7 +2086,7 @@
    "content_hash": "f6f0792b05e2a089",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -2165,7 +2173,7 @@
    "content_hash": "660ddd81e187dc2e",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -2247,7 +2255,7 @@
    "content_hash": "80e50b5323bd770c",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -2403,7 +2411,7 @@
    "content_hash": "80e50b5323bd770c",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-23T04:41:11Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -2573,7 +2581,7 @@
    "content_hash": "80e50b5323bd770c",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-23T04:41:11Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -2656,12 +2664,21 @@
    "link_quality": "association",
    "published": "Thu, 03 Dec 2026 18:16:48 GMT",
    "own_project": false,
-   "status": "open",
+   "status": "possibly_closed",
    "content_hash": "381dc607019a5883",
    "first_seen": "2026-12-26T06:00:19Z",
    "last_seen": "2026-12-26T06:00:19Z",
-   "missing_runs": 2,
-   "changes": []
+   "missing_runs": 3,
+   "changes": [
+    {
+     "at": "2026-12-28T12:24:11Z",
+     "fields": [
+      "status"
+     ],
+     "summary": "No longer listed by its source(s); check the official page"
+    }
+   ],
+   "material_change_at": "2026-12-28T12:24:11Z"
   },
   {
    "id": "opp-5a8c1a5c4824",
@@ -2737,12 +2754,21 @@
    "link_quality": "association",
    "published": "Thu, 01 Oct 2026 13:38:23 GMT",
    "own_project": false,
-   "status": "open",
+   "status": "possibly_closed",
    "content_hash": "03dc41808050bec6",
    "first_seen": "2026-12-26T06:00:19Z",
    "last_seen": "2026-12-26T06:00:19Z",
-   "missing_runs": 2,
-   "changes": []
+   "missing_runs": 3,
+   "changes": [
+    {
+     "at": "2026-12-28T12:24:11Z",
+     "fields": [
+      "status"
+     ],
+     "summary": "No longer listed by its source(s); check the official page"
+    }
+   ],
+   "material_change_at": "2026-12-28T12:24:11Z"
   },
   {
    "id": "opp-b699d1bd6acf",
@@ -2834,7 +2860,7 @@
     "https://ecrea.eu/page-18206/13725608",
     "https://ecrea.wildapricot.org/page-18206/13725608"
    ],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -2920,7 +2946,7 @@
    ],
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -3031,7 +3057,7 @@
     "https://ecrea.eu/page-18206/13788618",
     "https://ecrea.wildapricot.org/page-18206/13788618"
    ],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -3115,12 +3141,21 @@
    "link_quality": "association",
    "published": "Wed, 09 Dec 2026 22:06:01 GMT",
    "own_project": false,
-   "status": "open",
+   "status": "possibly_closed",
    "content_hash": "80e50b5323bd770c",
    "first_seen": "2026-12-26T06:00:19Z",
    "last_seen": "2026-12-26T06:00:19Z",
-   "missing_runs": 2,
-   "changes": []
+   "missing_runs": 3,
+   "changes": [
+    {
+     "at": "2026-12-28T12:24:11Z",
+     "fields": [
+      "status"
+     ],
+     "summary": "No longer listed by its source(s); check the official page"
+    }
+   ],
+   "material_change_at": "2026-12-28T12:24:11Z"
   },
   {
    "id": "opp-827eb2d33333",
@@ -3195,7 +3230,7 @@
    "content_hash": "80e50b5323bd770c",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -3270,7 +3305,7 @@
    "content_hash": "0ca31ff337fcd4e0",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -3374,7 +3409,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -3448,7 +3483,7 @@
      "https://www.jobs.ac.uk/job/DTB328/announcing-3-phd-studentships-within-royal-holloway-funded-by-the-ahrc-doctoral-landscape-awards"
     ]
    },
-   "discovered_via": "jobs.ac.uk Politics & Government PhDs",
+   "discovered_via": "jobs.ac.uk Media & Communications PhDs",
    "source_ids": [
     "globalopp-feed",
     "gor-jobs-ac-uk-media-communications-phds",
@@ -3478,7 +3513,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -3552,7 +3587,7 @@
    "content_hash": "80e50b5323bd770c",
    "first_seen": "2026-12-28T06:46:22Z",
    "last_seen": "2026-12-28T06:46:22Z",
-   "missing_runs": 0,
+   "missing_runs": 1,
    "changes": []
   },
   {
@@ -3642,7 +3677,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -3742,7 +3777,7 @@
     }
    ],
    "material_change_at": "2026-12-23T01:23:40Z",
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -3837,7 +3872,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -3934,7 +3969,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -4021,7 +4056,7 @@
    "content_hash": "d8ac6bd07715067e",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -4108,7 +4143,7 @@
    "content_hash": "c9d9a48b0c90e119",
    "first_seen": "2026-12-23T13:55:19Z",
    "changes": [],
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -4202,7 +4237,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -4294,7 +4329,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -4388,7 +4423,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
   {
@@ -4482,7 +4517,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T06:46:22Z",
+   "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   }
  ]

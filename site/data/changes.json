@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:46:22Z",
+ "generated_at": "2026-12-28T12:24:11Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1766,6 +1766,107 @@
    "type": "new",
    "id": "opp-a5e8d368faa3",
    "title": "PhD position in Responsible AI"
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "changed",
+   "id": "opp-383c5addbc68",
+   "title": "PhD position in Responsible AI",
+   "fields": [
+    "funding/international_eligible",
+    "funding/international_fees_covered"
+   ],
+   "summary": "Changed: international eligibility, international fee cover"
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "possibly_closed",
+   "id": "opp-4115807d5d02",
+   "title": "12 Predoctoral Contracts in ICT & Social Impact"
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "possibly_closed",
+   "id": "opp-5a8c1a5c4824",
+   "title": "Open positions (2x PhD) on the formation, projection, and reception of strategic narratives in Europe"
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "possibly_closed",
+   "id": "opp-842e5cc444aa",
+   "title": "Resident Academic Post in Mass Communication"
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "source_added",
+   "id": "disc-university-of-beira-interior",
+   "title": "University of Beira Interior",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "source_added",
+   "id": "disc-hyskolen-kristiania",
+   "title": "Høyskolen Kristiania",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "source_added",
+   "id": "disc-university-of-kassel",
+   "title": "University of Kassel",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "source_added",
+   "id": "disc-centre-europeen-de-sociologie-et-de-science-politique",
+   "title": "Centre Européen de Sociologie et de Science Politique",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "source_added",
+   "id": "disc-unite-de-recherches-transitions-organisations-politiques",
+   "title": "Unité de recherches Transitions Organisations Politiques Inégalités",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "source_added",
+   "id": "disc-universidad-nebrija",
+   "title": "Universidad Nebrija",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "source_added",
+   "id": "disc-universidad-de-malaga",
+   "title": "Universidad de Málaga",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "source_added",
+   "id": "disc-university-of-tras-os-montes-and-alto-douro",
+   "title": "University of Trás-os-Montes and Alto Douro",
+   "summary": "Added automatically because a potential supervisor works there."
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "page_changed",
+   "id": "rcn-site",
+   "title": "Research Council of Norway",
+   "summary": "The page changed; new dates: 2026-12-28",
+   "url": "https://www.forskningsradet.no/en/"
+  },
+  {
+   "at": "2026-12-28T12:24:11Z",
+   "type": "page_changed",
+   "id": "research-in-germany",
+   "title": "Research in Germany (doctoral funding portal)",
+   "summary": "The page changed",
+   "url": "https://www.research-in-germany.org/en/"
   }
  ]
 }

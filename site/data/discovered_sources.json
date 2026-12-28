@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:46:22Z",
+ "generated_at": "2026-12-28T12:24:11Z",
  "candidates_waiting": 0,
  "sources": [
   {
@@ -551,9 +551,9 @@
    "category": "university",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5027999221"
    ],
@@ -567,9 +567,9 @@
    "category": "institute",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5018527445"
    ],
@@ -599,9 +599,9 @@
    "category": "university",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5082912598"
    ],
@@ -615,9 +615,9 @@
    "category": "institute",
    "adapter": "auto_discover",
    "schedule": "daily",
-   "enabled": true,
-   "status_hint": "auto_added",
-   "notes": "Added automatically because a potential supervisor works there.",
+   "enabled": false,
+   "status_hint": "auto_disabled",
+   "notes": "Added automatically because a potential supervisor works there. Switched off after 6 failed runs in a row.",
    "origin_records": [
     "sup-oa-a5027576828"
    ],
@@ -750,6 +750,138 @@
     "sup-oa-a5008948760"
    ],
    "added_at": "2026-12-23T04:41:11Z"
+  },
+  {
+   "id": "disc-university-of-beira-interior",
+   "name": "University of Beira Interior",
+   "institution": "University of Beira Interior",
+   "country": "PT",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5080587098",
+    "sup-oa-a5085811076",
+    "sup-oa-a5004960946"
+   ],
+   "added_at": "2026-12-28T12:24:11Z"
+  },
+  {
+   "id": "disc-hyskolen-kristiania",
+   "name": "Høyskolen Kristiania",
+   "institution": "Høyskolen Kristiania",
+   "country": "NO",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5088148171",
+    "sup-oa-a5068835882"
+   ],
+   "added_at": "2026-12-28T12:24:11Z"
+  },
+  {
+   "id": "disc-university-of-kassel",
+   "name": "University of Kassel",
+   "institution": "University of Kassel",
+   "country": "DE",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5020243493",
+    "sup-oa-a5062577158"
+   ],
+   "added_at": "2026-12-28T12:24:11Z"
+  },
+  {
+   "id": "disc-centre-europeen-de-sociologie-et-de-science-politique",
+   "name": "Centre Européen de Sociologie et de Science Politique",
+   "institution": "Centre Européen de Sociologie et de Science Politique",
+   "country": "FR",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5026745320"
+   ],
+   "added_at": "2026-12-28T12:24:11Z"
+  },
+  {
+   "id": "disc-unite-de-recherches-transitions-organisations-politiques",
+   "name": "Unité de recherches Transitions Organisations Politiques Inégalités",
+   "institution": "Unité de recherches Transitions Organisations Politiques Inégalités",
+   "country": "FR",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5016401839"
+   ],
+   "added_at": "2026-12-28T12:24:11Z"
+  },
+  {
+   "id": "disc-universidad-nebrija",
+   "name": "Universidad Nebrija",
+   "institution": "Universidad Nebrija",
+   "country": "ES",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5051666532"
+   ],
+   "added_at": "2026-12-28T12:24:11Z"
+  },
+  {
+   "id": "disc-universidad-de-malaga",
+   "name": "Universidad de Málaga",
+   "institution": "Universidad de Málaga",
+   "country": "ES",
+   "category": "institute",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5057984588"
+   ],
+   "added_at": "2026-12-28T12:24:11Z"
+  },
+  {
+   "id": "disc-university-of-tras-os-montes-and-alto-douro",
+   "name": "University of Trás-os-Montes and Alto Douro",
+   "institution": "University of Trás-os-Montes and Alto Douro",
+   "country": "PT",
+   "category": "university",
+   "adapter": "auto_discover",
+   "schedule": "daily",
+   "enabled": true,
+   "status_hint": "auto_added",
+   "notes": "Added automatically because a potential supervisor works there.",
+   "origin_records": [
+    "sup-oa-a5033115103"
+   ],
+   "added_at": "2026-12-28T12:24:11Z"
   }
  ]
 }
