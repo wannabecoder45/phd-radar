@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:24:11Z",
+ "generated_at": "2026-12-28T22:33:59Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1867,6 +1867,12 @@
    "title": "Research in Germany (doctoral funding portal)",
    "summary": "The page changed",
    "url": "https://www.research-in-germany.org/en/"
+  },
+  {
+   "at": "2026-12-28T22:33:59Z",
+   "type": "new",
+   "id": "opp-9ad80c905d1d",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
   }
  ]
 }
