@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:21:45Z",
+ "generated_at": "2026-12-28T06:46:22Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1742,6 +1742,30 @@
    "type": "new",
    "id": "opp-9ad80c905d1d",
    "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2026-12-28T06:46:22Z",
+   "type": "new",
+   "id": "opp-95c77937817d",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2026-12-28T06:46:22Z",
+   "type": "changed",
+   "id": "opp-383c5addbc68",
+   "title": "PhD position in Responsible AI",
+   "fields": [
+    "funding/class",
+    "funding/annual_amount",
+    "funding/monthly_amount"
+   ],
+   "summary": "Changed: funding type, funding amount"
+  },
+  {
+   "at": "2026-12-28T06:46:22Z",
+   "type": "new",
+   "id": "opp-a5e8d368faa3",
+   "title": "PhD position in Responsible AI"
   }
  ]
 }
