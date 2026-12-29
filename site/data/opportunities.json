@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:33:59Z",
+ "generated_at": "2026-12-29T07:15:18Z",
  "count": 43,
  "items": [
   {
@@ -115,7 +115,7 @@
    "also_listed_at": [
     "https://jobs.ac.uk/job/DTD355/phd-scholarships-in-economics-history-law-and-political-and-social-sciences"
    ],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -260,7 +260,7 @@
    "content_hash": "b29d4b7f8497d7ce",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -324,7 +324,7 @@
    "content_hash": "667b4d0428172396",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -459,7 +459,7 @@
    "content_hash": "0af75e24c0e44aaa",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -573,7 +573,7 @@
    "content_hash": "ac247f02943972c1",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -721,7 +721,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -879,7 +879,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -960,7 +960,7 @@
    "content_hash": "5624031ace46381a",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -1037,7 +1037,7 @@
    "content_hash": "e39e33c4d4686479",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -1155,7 +1155,7 @@
    ],
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -1284,7 +1284,7 @@
    "published": "2026-12-10T21:48:20Z",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -1415,7 +1415,7 @@
    "content_hash": "093332e56ca3df38",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -1495,8 +1495,6 @@
    "status": "open",
    "content_hash": "4b9e9d953076cfea",
    "first_seen": "2026-12-28T22:33:59Z",
-   "last_seen": "2026-12-28T22:33:59Z",
-   "missing_runs": 0,
    "changes": [
     {
      "at": "2026-12-23T00:59:55Z",
@@ -1506,11 +1504,13 @@
      "summary": "Changed: application deadline"
     }
    ],
+   "material_change_at": "2026-12-23T00:59:55Z",
    "also_listed_at": [
     "https://arbetsformedlingen.se/platsbanken/annonser/31798148",
     "https://lu.varbi.com/en/what:job/jobID:995305"
    ],
-   "material_change_at": "2026-12-23T00:59:55Z"
+   "last_seen": "2026-12-29T07:15:18Z",
+   "missing_runs": 0
   },
   {
    "id": "opp-20ed194081a2",
@@ -1589,165 +1589,6 @@
    "content_hash": "c4ca803d667867cb",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T12:24:11Z",
-   "missing_runs": 0
-  },
-  {
-   "id": "opp-383c5addbc68",
-   "title": "PhD position in Responsible AI",
-   "institution": "University of Groningen",
-   "department": null,
-   "country": "NL",
-   "country_name": "Netherlands",
-   "city": null,
-   "region_priority": 1,
-   "type": "studentship",
-   "topics": [
-    "ai governance"
-   ],
-   "relevance": {
-    "score": 8.0,
-    "hits": [
-     {
-      "tier": "tier1",
-      "label": "ai governance",
-      "where": "title",
-      "points": 8
-     }
-    ]
-   },
-   "description": "PhD PhD position in Responsible AI We invite applications for a fully funded 4-year PhD position in Responsible AI, focusing on the development, evaluation, and governance of AI systems that are fair, transparent, accountable, and aligned with human values. The successful candidate will contribute to cutting-edge research that addresses the ethical, societal, and technical challenges of AI. Faculty of Science and Engineering 0.8 - 1 FTE 15 January 2027 €3.204 - €4.051 >",
-   "funding": {
-    "class": "unconfirmed",
-    "currency": "EUR",
-    "annual_amount": 24324,
-    "amount_basis": "starting figure of a range, from advert",
-    "international_eligible": null,
-    "international_fees_covered": null,
-    "mobility_rule": null,
-    "competitive": false,
-    "evidence": [
-     {
-      "field": "money",
-      "note": "cal challenges of AI. Faculty of Science and Engineering 0.8 - 1 FTE 15 January 2027 €3.204 - €4.051 >"
-     }
-    ],
-    "monthly_amount": 2027
-   },
-   "requirements": {},
-   "dates": {
-    "start": null,
-    "start_asap": false,
-    "start_flexible": false,
-    "start_text": null,
-    "earliest_utc": null,
-    "close_utc": null
-   },
-   "application": {
-    "vacancy_url": "https://werkenbij.rug.nl/vacature/phd-position-in-responsible-ai-2649/?lang=en",
-    "apply_url": "https://werkenbij.rug.nl/vacature/phd-position-in-responsible-ai-2649/?lang=en",
-    "documents": [],
-    "discovered_url": null
-   },
-   "supervisors": [],
-   "verification": {
-    "method": "automated",
-    "verified_at": null,
-    "sources": [
-     "https://werkenbij.rug.nl/vacature/phd-position-in-responsible-ai-2649/?lang=en"
-    ]
-   },
-   "discovered_via": "University of Groningen doctoral vacancies",
-   "source_ids": [
-    "globalopp-feed",
-    "gor-academictransfer-topic-searches",
-    "gor-university-of-groningen-doctoral-vacancies"
-   ],
-   "canonical_url": "https://werkenbij.rug.nl/vacature/phd-position-in-responsible-ai-2649?lang=en",
-   "link_quality": "official",
-   "published": "2026-12-28T12:06:04Z",
-   "own_project": false,
-   "status": "open",
-   "content_hash": "e857809ac11e0691",
-   "also_listed_at": [
-    "https://academictransfer.com/en/jobs/366105/phd-position-in-responsible-ai"
-   ],
-   "first_seen": "2026-12-18T13:03:31Z",
-   "changes": [
-    {
-     "at": "2026-12-18T22:04:27Z",
-     "fields": [
-      "funding/class",
-      "funding/annual_amount",
-      "funding/monthly_amount",
-      "funding/international_eligible",
-      "funding/international_fees_covered"
-     ],
-     "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
-    },
-    {
-     "at": "2026-12-23T00:59:55Z",
-     "fields": [
-      "funding/class",
-      "funding/annual_amount",
-      "funding/monthly_amount",
-      "funding/international_eligible",
-      "funding/international_fees_covered"
-     ],
-     "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
-    },
-    {
-     "at": "2026-12-23T23:03:37Z",
-     "fields": [
-      "funding/class",
-      "funding/annual_amount",
-      "funding/monthly_amount",
-      "funding/international_eligible",
-      "funding/international_fees_covered"
-     ],
-     "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
-    },
-    {
-     "at": "2026-12-24T06:13:52Z",
-     "fields": [
-      "funding/class",
-      "funding/annual_amount",
-      "funding/monthly_amount",
-      "funding/international_eligible",
-      "funding/international_fees_covered"
-     ],
-     "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
-    },
-    {
-     "at": "2026-12-25T13:55:53Z",
-     "fields": [
-      "funding/class",
-      "funding/annual_amount",
-      "funding/monthly_amount",
-      "funding/international_eligible",
-      "funding/international_fees_covered"
-     ],
-     "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
-    },
-    {
-     "at": "2026-12-28T06:46:22Z",
-     "fields": [
-      "funding/class",
-      "funding/annual_amount",
-      "funding/monthly_amount"
-     ],
-     "summary": "Changed: funding type, funding amount"
-    },
-    {
-     "at": "2026-12-28T12:24:11Z",
-     "fields": [
-      "funding/international_eligible",
-      "funding/international_fees_covered"
-     ],
-     "summary": "Changed: international eligibility, international fee cover"
-    }
-   ],
-   "material_change_at": "2026-12-28T12:24:11Z",
    "last_seen": "2026-12-28T12:24:11Z",
    "missing_runs": 0
   },
@@ -1834,7 +1675,7 @@
    "content_hash": "02d35fc5ca7461fc",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -1920,7 +1761,7 @@
    "content_hash": "40be829e0f5481c7",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -2006,7 +1847,7 @@
    "content_hash": "cc3fd6d510b0a27f",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -2086,7 +1927,7 @@
    "content_hash": "f6f0792b05e2a089",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -2173,7 +2014,177 @@
    "content_hash": "660ddd81e187dc2e",
    "first_seen": "2026-12-18T13:03:31Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
+   "missing_runs": 0
+  },
+  {
+   "id": "opp-383c5addbc68",
+   "title": "PhD position in Responsible AI",
+   "institution": "University of Groningen",
+   "department": null,
+   "country": "NL",
+   "country_name": "Netherlands",
+   "city": null,
+   "region_priority": 1,
+   "type": "salaried",
+   "topics": [
+    "ai governance"
+   ],
+   "relevance": {
+    "score": 8.0,
+    "hits": [
+     {
+      "tier": "tier1",
+      "label": "ai governance",
+      "where": "title",
+      "points": 8
+     }
+    ]
+   },
+   "description": "PhD position in Responsible AI Apply now PhD PhD position in Responsible AI This vacancy is only available in English We invite applications for a fully funded 4-year PhD position in Responsible AI, focusing on the development,...",
+   "funding": {
+    "class": "salaried",
+    "currency": "EUR",
+    "annual_amount": 38448,
+    "amount_basis": "from advert",
+    "international_eligible": true,
+    "international_fees_covered": true,
+    "mobility_rule": null,
+    "competitive": false,
+    "evidence": [
+     {
+      "field": "money",
+      "note": "y funded 4-year PhD position in Responsible AI, focusing on the development,... € 3.204 We invite applications for a fully funded 4-year PhD position in Responsible AI"
+     }
+    ],
+    "monthly_amount": 3204
+   },
+   "requirements": {},
+   "dates": {
+    "start": null,
+    "start_asap": false,
+    "start_flexible": false,
+    "start_text": null,
+    "earliest_utc": null,
+    "close_utc": null
+   },
+   "application": {
+    "vacancy_url": "https://werkenbij.rug.nl/vacature/phd-position-in-responsible-ai-2649?lang=en",
+    "apply_url": "https://werkenbij.rug.nl/vacature/phd-position-in-responsible-ai-2649?lang=en",
+    "documents": [],
+    "discovered_url": null
+   },
+   "supervisors": [],
+   "verification": {
+    "method": "automated",
+    "verified_at": null,
+    "sources": [
+     "https://werkenbij.rug.nl/vacature/phd-position-in-responsible-ai-2649?lang=en"
+    ]
+   },
+   "discovered_via": "GlobalOpp Radar: University of Groningen doctoral vacancies",
+   "source_ids": [
+    "globalopp-feed",
+    "gor-academictransfer-topic-searches",
+    "gor-university-of-groningen-doctoral-vacancies"
+   ],
+   "canonical_url": "https://werkenbij.rug.nl/vacature/phd-position-in-responsible-ai-2649?lang=en",
+   "link_quality": "official",
+   "published": "2026-12-29T01:00:05Z",
+   "own_project": false,
+   "status": "open",
+   "content_hash": "3bb1b8330751bd55",
+   "first_seen": "2026-12-18T13:03:31Z",
+   "changes": [
+    {
+     "at": "2026-12-18T22:04:27Z",
+     "fields": [
+      "funding/class",
+      "funding/annual_amount",
+      "funding/monthly_amount",
+      "funding/international_eligible",
+      "funding/international_fees_covered"
+     ],
+     "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
+    },
+    {
+     "at": "2026-12-23T00:59:55Z",
+     "fields": [
+      "funding/class",
+      "funding/annual_amount",
+      "funding/monthly_amount",
+      "funding/international_eligible",
+      "funding/international_fees_covered"
+     ],
+     "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
+    },
+    {
+     "at": "2026-12-23T23:03:37Z",
+     "fields": [
+      "funding/class",
+      "funding/annual_amount",
+      "funding/monthly_amount",
+      "funding/international_eligible",
+      "funding/international_fees_covered"
+     ],
+     "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
+    },
+    {
+     "at": "2026-12-24T06:13:52Z",
+     "fields": [
+      "funding/class",
+      "funding/annual_amount",
+      "funding/monthly_amount",
+      "funding/international_eligible",
+      "funding/international_fees_covered"
+     ],
+     "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
+    },
+    {
+     "at": "2026-12-25T13:55:53Z",
+     "fields": [
+      "funding/class",
+      "funding/annual_amount",
+      "funding/monthly_amount",
+      "funding/international_eligible",
+      "funding/international_fees_covered"
+     ],
+     "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
+    },
+    {
+     "at": "2026-12-28T06:46:22Z",
+     "fields": [
+      "funding/class",
+      "funding/annual_amount",
+      "funding/monthly_amount"
+     ],
+     "summary": "Changed: funding type, funding amount"
+    },
+    {
+     "at": "2026-12-28T12:24:11Z",
+     "fields": [
+      "funding/international_eligible",
+      "funding/international_fees_covered"
+     ],
+     "summary": "Changed: international eligibility, international fee cover"
+    },
+    {
+     "at": "2026-12-29T07:15:18Z",
+     "fields": [
+      "funding/class",
+      "funding/annual_amount",
+      "funding/monthly_amount",
+      "funding/international_eligible",
+      "funding/international_fees_covered"
+     ],
+     "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
+    }
+   ],
+   "material_change_at": "2026-12-29T07:15:18Z",
+   "also_listed_at": [
+    "https://academictransfer.com/en/jobs/366105/phd-position-in-responsible-ai"
+   ],
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -2945,7 +2956,7 @@
    "also_listed_at": [
     "https://jobbnorge.no/en/available-jobs/job/306662"
    ],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -3229,7 +3240,7 @@
    "content_hash": "80e50b5323bd770c",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -3408,7 +3419,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -3482,7 +3493,7 @@
      "https://www.jobs.ac.uk/job/DTB328/announcing-3-phd-studentships-within-royal-holloway-funded-by-the-ahrc-doctoral-landscape-awards"
     ]
    },
-   "discovered_via": "jobs.ac.uk Media & Communications PhDs",
+   "discovered_via": "jobs.ac.uk search: AHRC doctoral landscape award",
    "source_ids": [
     "globalopp-feed",
     "gor-jobs-ac-uk-media-communications-phds",
@@ -3512,7 +3523,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -3602,7 +3613,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -3702,7 +3713,7 @@
     }
    ],
    "material_change_at": "2026-12-23T01:23:40Z",
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -3797,7 +3808,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -3894,7 +3905,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -3981,7 +3992,7 @@
    "content_hash": "d8ac6bd07715067e",
    "first_seen": "2026-12-18T01:32:05Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -4068,7 +4079,7 @@
    "content_hash": "c9d9a48b0c90e119",
    "first_seen": "2026-12-23T13:55:19Z",
    "changes": [],
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -4162,7 +4173,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -4254,7 +4265,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -4348,7 +4359,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   },
   {
@@ -4442,7 +4453,7 @@
     }
    ],
    "material_change_at": "2026-12-23T00:59:55Z",
-   "last_seen": "2026-12-28T22:33:59Z",
+   "last_seen": "2026-12-29T07:15:18Z",
    "missing_runs": 0
   }
  ]
