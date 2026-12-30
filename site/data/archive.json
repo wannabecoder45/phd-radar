@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:37:56Z",
+ "generated_at": "2026-12-30T19:37:49Z",
  "count": 128,
  "items": [
   {
@@ -92,11 +92,11 @@
    "status": "closed",
    "content_hash": "ce628f761cd50930",
    "competition_id": "comp-senss-2028",
-   "first_seen": "2026-12-30T06:37:56Z",
-   "last_seen": "2026-12-30T06:37:56Z",
+   "first_seen": "2026-12-30T19:37:49Z",
+   "last_seen": "2026-12-30T19:37:49Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-30T06:37:56Z"
+   "archived_at": "2026-12-30T19:37:49Z"
   },
   {
    "id": "opp-a8c7e7c484fd",
@@ -188,11 +188,11 @@
    "own_project": false,
    "status": "expired",
    "content_hash": "595a5713e886e948",
-   "first_seen": "2026-12-26T06:00:19Z",
-   "last_seen": "2026-12-26T06:00:19Z",
+   "first_seen": "2026-12-30T19:37:49Z",
+   "last_seen": "2026-12-30T19:37:49Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-26T06:00:19Z"
+   "archived_at": "2026-12-30T19:37:49Z"
   },
   {
    "id": "opp-864627ed8084",
@@ -308,11 +308,11 @@
    "own_project": false,
    "status": "expired",
    "content_hash": "2682239dc02ea833",
-   "first_seen": "2026-12-26T06:00:19Z",
-   "last_seen": "2026-12-26T06:00:19Z",
+   "first_seen": "2026-12-30T19:37:49Z",
+   "last_seen": "2026-12-30T19:37:49Z",
    "missing_runs": 0,
    "changes": [],
-   "archived_at": "2026-12-26T06:00:19Z"
+   "archived_at": "2026-12-30T19:37:49Z"
   },
   {
    "id": "opp-1a3625bac63d",

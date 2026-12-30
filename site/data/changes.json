@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:37:56Z",
+ "generated_at": "2026-12-30T19:37:49Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -1917,6 +1917,95 @@
    "type": "new",
    "id": "opp-9ad80c905d1d",
    "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2026-12-30T19:37:49Z",
+   "type": "new",
+   "id": "opp-95c77937817d",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2026-12-30T19:37:49Z",
+   "type": "changed",
+   "id": "opp-383c5addbc68",
+   "title": "PhD position in Responsible AI",
+   "fields": [
+    "funding/international_eligible",
+    "funding/international_fees_covered"
+   ],
+   "summary": "Changed: international eligibility, international fee cover"
+  },
+  {
+   "at": "2026-12-30T19:37:49Z",
+   "type": "new",
+   "id": "opp-360c9047ce30",
+   "title": "Encyclopedia of Communication and Media Studies"
+  },
+  {
+   "at": "2026-12-30T19:37:49Z",
+   "type": "changed",
+   "id": "opp-5a8c1a5c4824",
+   "title": "Open positions (2x PhD) on the formation, projection, and reception of strategic narratives in Europe",
+   "fields": [
+    "status"
+   ],
+   "summary": "Changed: status"
+  },
+  {
+   "at": "2026-12-30T19:37:49Z",
+   "type": "reopened",
+   "id": "opp-5a8c1a5c4824",
+   "title": "Open positions (2x PhD) on the formation, projection, and reception of strategic narratives in Europe"
+  },
+  {
+   "at": "2026-12-30T19:37:49Z",
+   "type": "changed",
+   "id": "opp-4115807d5d02",
+   "title": "12 Predoctoral Contracts in ICT & Social Impact",
+   "fields": [
+    "status"
+   ],
+   "summary": "Changed: status"
+  },
+  {
+   "at": "2026-12-30T19:37:49Z",
+   "type": "reopened",
+   "id": "opp-4115807d5d02",
+   "title": "12 Predoctoral Contracts in ICT & Social Impact"
+  },
+  {
+   "at": "2026-12-30T19:37:49Z",
+   "type": "new",
+   "id": "opp-ca5e92a92b5b",
+   "title": "PhD fellowship with the title PAY4PLAY: Entrepreneurial Organizing in the Platform Society (5+3)"
+  },
+  {
+   "at": "2026-12-30T19:37:49Z",
+   "type": "new",
+   "id": "opp-bb4cdc82c4c8",
+   "title": "Research Associate/PhD Student (m/f/d)"
+  },
+  {
+   "at": "2026-12-30T19:37:49Z",
+   "type": "new",
+   "id": "opp-1acb2e34f9ad",
+   "title": "Call for Candidates for the PhD Projects 2027"
+  },
+  {
+   "at": "2026-12-30T19:37:49Z",
+   "type": "changed",
+   "id": "opp-842e5cc444aa",
+   "title": "Resident Academic Post in Mass Communication",
+   "fields": [
+    "status"
+   ],
+   "summary": "Changed: status"
+  },
+  {
+   "at": "2026-12-30T19:37:49Z",
+   "type": "reopened",
+   "id": "opp-842e5cc444aa",
+   "title": "Resident Academic Post in Mass Communication"
   }
  ]
 }
