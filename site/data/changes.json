@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:33:13Z",
+ "generated_at": "2026-12-31T19:55:09Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -2015,6 +2015,50 @@
   },
   {
    "at": "2026-12-31T06:33:13Z",
+   "type": "new",
+   "id": "opp-a5e8d368faa3",
+   "title": "PhD position in Responsible AI"
+  },
+  {
+   "at": "2026-12-31T19:55:09Z",
+   "type": "new",
+   "id": "opp-95c77937817d",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2026-12-31T19:55:09Z",
+   "type": "changed",
+   "id": "opp-383c5addbc68",
+   "title": "PhD position in Responsible AI",
+   "fields": [
+    "funding/class",
+    "funding/annual_amount",
+    "funding/monthly_amount",
+    "funding/international_eligible",
+    "funding/international_fees_covered"
+   ],
+   "summary": "Changed: funding type, funding amount, international eligibility, international fee cover"
+  },
+  {
+   "at": "2026-12-31T19:55:09Z",
+   "type": "new",
+   "id": "opp-b699d1bd6acf",
+   "title": "PhD fellowship with the title PAY4PLAY: Entrepreneurial Organizing in the Platform Society (5+3)"
+  },
+  {
+   "at": "2026-12-31T19:55:09Z",
+   "type": "new",
+   "id": "opp-82eb0f94471a",
+   "title": "Call for Candidates for the PhD Projects 2027"
+  },
+  {
+   "at": "2026-12-31T19:55:09Z",
+   "type": "new",
+   "id": "opp-f5e12ef13f8f",
+   "title": "Research Associate/PhD Student (m/f/d)"
+  },
+  {
+   "at": "2026-12-31T19:55:09Z",
    "type": "new",
    "id": "opp-a5e8d368faa3",
    "title": "PhD position in Responsible AI"

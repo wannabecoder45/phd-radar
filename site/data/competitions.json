@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:33:13Z",
+ "generated_at": "2026-12-31T19:55:09Z",
  "count": 18,
  "items": [
   {
@@ -68,7 +68,7 @@
    "next_check": "2027-09-15",
    "watch": {
     "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
-    "checked_at": "2026-12-30T19:37:49Z",
+    "checked_at": "2026-12-31T19:55:09Z",
     "changed": false,
     "new_dates": [],
     "opening_words": false,
@@ -227,7 +227,7 @@
    "next_check": "2027-10-15",
    "watch": {
     "url": "https://www.eui.eu/departmentsandcentres/politicalandsocialsciences/doctoralprogramme",
-    "checked_at": "2026-12-30T19:37:49Z",
+    "checked_at": "2026-12-31T19:55:09Z",
     "changed": false,
     "new_dates": [],
     "opening_words": false,
@@ -250,7 +250,7 @@
    "next_check": "2027-10-01",
    "watch": {
     "url": "https://liss-dtp.ac.uk/",
-    "checked_at": "2026-12-30T19:37:49Z",
+    "checked_at": "2026-12-31T19:55:09Z",
     "changed": false,
     "new_dates": [],
     "opening_words": false,
@@ -285,7 +285,15 @@
    "expected_deadline": "2028-03",
    "basis": "Annual call (prediction)",
    "url": "https://fwo.be/en/support-programmes/all-calls/phd/phd-fellowship-fundamental-research",
-   "next_check": "2027-11-15"
+   "next_check": "2027-11-15",
+   "watch": {
+    "url": "https://fwo.be/en/support-programmes/all-calls/phd/phd-fellowship-fundamental-research",
+    "checked_at": "2026-12-31T19:55:09Z",
+    "changed": false,
+    "new_dates": [],
+    "opening_words": false,
+    "deadline": null
+   }
   },
   {
    "id": "comp-msca-dn-2026-results",
