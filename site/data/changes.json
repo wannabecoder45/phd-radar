@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:37:49Z",
+ "generated_at": "2026-12-31T06:33:13Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -2006,6 +2006,18 @@
    "type": "reopened",
    "id": "opp-842e5cc444aa",
    "title": "Resident Academic Post in Mass Communication"
+  },
+  {
+   "at": "2026-12-31T06:33:13Z",
+   "type": "new",
+   "id": "opp-9ad80c905d1d",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2026-12-31T06:33:13Z",
+   "type": "new",
+   "id": "opp-a5e8d368faa3",
+   "title": "PhD position in Responsible AI"
   }
  ]
 }

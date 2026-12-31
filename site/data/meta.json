@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-30T19:37:49Z",
+ "generated_at": "2026-12-31T06:33:13Z",
  "mode": "refresh",
  "tracking_since": "2026-12-18T01:32:05Z",
  "rules_version": "2026-12-23.3",
  "pipeline_version": "1.0.0",
  "offline": false,
  "degraded": false,
- "last_success_at": "2026-12-30T19:37:49Z",
- "last_curated_merge_at": "2026-12-30T19:37:49Z",
+ "last_success_at": "2026-12-31T06:33:13Z",
+ "last_curated_merge_at": "2026-12-31T06:33:13Z",
  "refresh_cron": "17 */6 * * *",
  "weekly_cron": "41 3 * * 1",
- "next_refresh_utc": "2026-12-31T00:17:00Z",
+ "next_refresh_utc": "2026-12-31T12:17:00Z",
  "counts": {
   "opportunities": 45,
   "by_status": {
@@ -133,13 +133,13 @@
   }
  },
  "run": {
-  "attempted": 434,
-  "ok": 345,
-  "failed": 89,
-  "skipped": 606,
-  "duration_s": 844.4,
-  "requests": 1553,
-  "cache_hits": 51,
+  "attempted": 77,
+  "ok": 72,
+  "failed": 5,
+  "skipped": 963,
+  "duration_s": 202.2,
+  "requests": 210,
+  "cache_hits": 2,
   "opportunities_written": true
  }
 }
