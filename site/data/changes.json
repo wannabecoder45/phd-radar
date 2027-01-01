@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:01:51Z",
+ "generated_at": "2027-01-01T19:56:22Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -2068,6 +2068,24 @@
    "type": "new",
    "id": "opp-9ad80c905d1d",
    "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2027-01-01T19:56:22Z",
+   "type": "new",
+   "id": "opp-9aeaaee51482",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
+  },
+  {
+   "at": "2027-01-01T19:56:22Z",
+   "type": "new",
+   "id": "opp-82eb0f94471a",
+   "title": "Call for Candidates for the PhD Projects 2027"
+  },
+  {
+   "at": "2027-01-01T19:56:22Z",
+   "type": "new",
+   "id": "opp-bbe337c5e920",
+   "title": "Stipendiat i samfunnsvitenskap - Nye audiovisuelle offentligheter"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:01:51Z",
+ "generated_at": "2027-01-01T19:56:22Z",
  "count": 18,
  "items": [
   {
@@ -68,7 +68,7 @@
    "next_check": "2027-09-15",
    "watch": {
     "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/PhD-Studentships",
-    "checked_at": "2026-12-31T19:55:09Z",
+    "checked_at": "2027-01-01T19:56:22Z",
     "changed": false,
     "new_dates": [],
     "opening_words": false,
@@ -227,7 +227,7 @@
    "next_check": "2027-10-15",
    "watch": {
     "url": "https://www.eui.eu/departmentsandcentres/politicalandsocialsciences/doctoralprogramme",
-    "checked_at": "2026-12-31T19:55:09Z",
+    "checked_at": "2027-01-01T19:56:22Z",
     "changed": false,
     "new_dates": [],
     "opening_words": false,
@@ -250,7 +250,7 @@
    "next_check": "2027-10-01",
    "watch": {
     "url": "https://liss-dtp.ac.uk/",
-    "checked_at": "2026-12-31T19:55:09Z",
+    "checked_at": "2027-01-01T19:56:22Z",
     "changed": false,
     "new_dates": [],
     "opening_words": false,
@@ -288,7 +288,7 @@
    "next_check": "2027-11-15",
    "watch": {
     "url": "https://fwo.be/en/support-programmes/all-calls/phd/phd-fellowship-fundamental-research",
-    "checked_at": "2026-12-31T19:55:09Z",
+    "checked_at": "2027-01-01T19:56:22Z",
     "changed": false,
     "new_dates": [],
     "opening_words": false,
