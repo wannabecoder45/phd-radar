@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:56:22Z",
+ "generated_at": "2027-01-02T06:32:16Z",
  "events": [
   {
    "at": "2026-12-18T01:32:05Z",
@@ -2086,6 +2086,12 @@
    "type": "new",
    "id": "opp-bbe337c5e920",
    "title": "Stipendiat i samfunnsvitenskap - Nye audiovisuelle offentligheter"
+  },
+  {
+   "at": "2027-01-02T06:32:16Z",
+   "type": "new",
+   "id": "opp-9ad80c905d1d",
+   "title": "Doktorandtjänst i medie- och kommunikationsvetenskap"
   }
  ]
 }
